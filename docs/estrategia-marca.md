@@ -49,6 +49,19 @@ Consultoría para el sector de la construcción. Documento vivo, definido en con
 - **Plataforma de comunidad:** **Skool**.
 - **Software:** ERP/CRM propio (Supabase + Vercel, proyecto `crm-gruposolaso`). Se empieza con **una copia por cliente** ("Implantación del sistema Solaso"); se pasa a un sistema único cuando haya 15–20 clientes. Se trabaja en una sesión aparte.
 
+### Dos embudos y un sistema que los une
+
+| | Embudo de la comunidad | Embudo de la consultoría |
+|---|---|---|
+| Objetivo | Volumen y confianza | Filtrar al cliente correcto |
+| Etapas | Te descubre → descarga la guía → webinar → comunidad (47–197 €/mes) | Vídeo/anuncio para dueños → formulario de diagnóstico (filtro) → reunión de escucha (45 min) → diagnóstico y propuesta (300–500 €) → consultoría (desde 1.500 €/mes) |
+| Público | Los que empiezan y empresas pequeñas | Dueños que ya facturan, con equipo y urgencia |
+
+- **El CRM los une:** todo contacto entra con su nivel y su etapa. Cada semana se revisa quién sube de etapa; los miembros de la comunidad que crecen pasan a candidatos a consultoría.
+- **Preguntas de filtro del formulario:** facturación anual, personas en el equipo, obras al año, mayor problema, cuándo quiere empezar.
+- **Reparto:** empieza o factura poco → comunidad; ya factura, tiene equipo y urgencia → reunión de escucha; encaja pero sin urgencia → seguimiento en CRM.
+- Mapa visual: https://claude.ai/artifact/CThtfeh3niD3fA25yuA99Z
+
 ## 5. Consultoría
 
 **Principio:** no hacemos el trabajo por el cliente; **le ayudamos a hacerlo mejor**.

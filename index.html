@@ -305,14 +305,20 @@ footer a{color:var(--bg)}
   <div class="wrap">
     <div class="card hot" id="diagnostico">
       <h2>Pide tu diagnóstico</h2>
-      <p class="lead">Cuéntame en 30 segundos cómo está tu empresa y te escribo por WhatsApp para agendar la reunión de escucha.</p>
+      <p class="lead">Responde 5 preguntas rápidas sobre tu empresa y te escribo por WhatsApp para agendar la reunión de escucha.</p>
       <form id="f-diag" novalidate>
         <label for="d-nombre">Nombre</label><input id="d-nombre" name="nombre" autocomplete="name" required>
         <label for="d-empresa">Empresa y ciudad</label><input id="d-empresa" name="empresa" required>
-        <label for="d-nivel">¿En qué momento está tu empresa?</label>
-        <select id="d-nivel" name="nivel"><option>Quiero empezar</option><option selected>Ya tengo empresa y quiero consolidar</option><option>Quiero escalar</option></select>
+        <label for="d-fact">¿Cuánto factura tu empresa al año?</label>
+        <select id="d-fact" name="facturacion"><option>Estoy empezando</option><option>Menos de 150.000 €</option><option selected>150.000 – 500.000 €</option><option>500.000 € – 1 M€</option><option>Más de 1 M€</option></select>
+        <label for="d-equipo">¿Cuántas personas trabajan contigo?</label>
+        <select id="d-equipo" name="equipo"><option>Solo yo</option><option selected>2 – 5</option><option>6 – 15</option><option>Más de 15</option></select>
+        <label for="d-obras">¿Cuántas obras hacéis al año?</label>
+        <select id="d-obras" name="obras"><option>Menos de 5</option><option selected>5 – 15</option><option>15 – 40</option><option>Más de 40</option></select>
         <label for="d-reto">Tu mayor problema ahora</label>
         <select id="d-reto" name="reto"><option>Me faltan clientes</option><option>Presupuesto mucho y cierro poco</option><option>Las obras se me descontrolan</option><option>No sé lo que gano en cada obra</option><option>Todo depende de mí</option></select>
+        <label for="d-cuando">¿Cuándo quieres empezar?</label>
+        <select id="d-cuando" name="cuando"><option>Ahora mismo</option><option>En los próximos 3 meses</option><option>Solo estoy mirando</option></select>
         <button class="btn" type="submit">Enviar por WhatsApp</button>
         <p class="ok" id="ok-diag" role="status"></p>
       </form>
@@ -371,7 +377,7 @@ footer a{color:var(--bg)}
   };
 
   send('f-diag', 'ok-diag', d =>
-    `Hola Carlos, quiero un diagnóstico.\nNombre: ${d.get('nombre')}\nEmpresa: ${d.get('empresa')}\nMomento: ${d.get('nivel')}\nProblema: ${d.get('reto')}`);
+    `Hola Carlos, quiero un diagnóstico.\nNombre: ${d.get('nombre')}\nEmpresa: ${d.get('empresa')}\nFacturación: ${d.get('facturacion')}\nEquipo: ${d.get('equipo')}\nObras/año: ${d.get('obras')}\nProblema: ${d.get('reto')}\nCuándo: ${d.get('cuando')}`);
   send('f-guia', 'ok-guia', d =>
     `Hola Carlos, soy ${d.get('nombre')}. Quiero la guía «Los 7 sitios por donde se escapa el margen en una obra». ${d.get('quiero')}.`);
 }
