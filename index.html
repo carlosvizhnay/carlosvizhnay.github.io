@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carlos Vizhnay · Consultoría para empresas de reformas y construcción</title>
+<meta name="description" content="De ayudante a dueño de empresa. Ayudo a empresas de reformas y construcción a conseguir clientes, cerrar obras, gestionar mejor y proteger su margen con un sistema probado en Grupo Solaso.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--panel:light-dark(#fff,#211e1b);--ink:light-dark(#141210,#eeeae4);--mute:light-dark(#5b554e,#aaa29a);--line:light-dark(#cfc8bf,#3a3530);--brick:#c8371e;--brick-d:#a42b16}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+img,svg{max-width:100%}
+a{color:inherit}
+.band{padding:clamp(48px,7vw,104px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(38px,5.6vw,64px);line-height:1.03;margin:0 0 20px;font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(30px,4vw,46px);line-height:1.06;margin:0 0 16px;font-weight:800;letter-spacing:-.015em}
+h3{font-size:21px;line-height:1.2;margin:0 0 8px}
+p{margin:0 0 14px;max-width:62ch}
+.lead{font-size:clamp(18px,1.6vw,21px);color:var(--mute)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 24px;border-radius:6px;background:var(--brick);color:#fff;text-decoration:none;font-weight:700;border:2px solid var(--brick);font-size:17px;cursor:pointer;font-family:inherit}
+.btn:hover{background:var(--brick-d);border-color:var(--brick-d)}
+.btn.alt{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.alt:hover{background:var(--ink);color:var(--bg)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--brick);outline-offset:3px}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+
+/* nav */
+header.top{position:sticky;top:0;z-index:10;background:var(--ink);color:var(--bg)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(5vw,16px);max-width:none}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;text-decoration:none;font-size:19px;white-space:nowrap}
+.logo i{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--brick);color:#fff;font-style:normal;font-size:15px}
+nav.menu{display:flex;gap:4px;overflow-x:auto}
+nav.menu a{text-decoration:none;padding:8px 12px;border-radius:4px;font-size:15px;white-space:nowrap;flex:none}
+nav.menu a:hover{background:#ffffff1f}
+nav.menu a.cta{background:var(--brick);color:#fff}
+@media(max-width:860px){nav.menu a:not(.cta){display:none}}
+
+/* hero */
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+@media(max-width:880px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.hero .who{font-weight:500;margin-bottom:14px;color:var(--brick)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:0;margin-top:36px;border-top:2px solid var(--ink)}
+.facts div{padding:14px 12px 0 0}
+.facts b{display:block;font-size:clamp(26px,3.4vw,38px);line-height:1;font-weight:800}
+.facts span{font-size:14px;color:var(--mute)}
+.art{background:var(--panel);border-radius:10px;padding:8px;border:2px solid var(--ink)}
+.art svg{display:block;width:100%;height:auto}
+.art svg text{font-family:"Schibsted Grotesk",system-ui,sans-serif}
+
+/* story */
+.story{background:var(--ink);color:var(--bg)}
+.story .lead{color:light-dark(#c9c2b9,#8f877f)}
+.path{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:40px;align-items:end}
+@media(max-width:700px){.path{grid-template-columns:minmax(0,1fr)}}
+.step{border-top:6px solid var(--brick);padding-top:16px}
+.step:nth-child(1){height:auto}
+.step .lv{font-size:14px;color:light-dark(#c9c2b9,#8f877f)}
+.step h3{font-size:clamp(24px,3vw,32px);margin:4px 0 8px}
+.bars{display:grid;gap:10px;margin-top:36px}
+.bar{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:12px;align-items:center;font-size:15px}
+.bar div{height:16px;background:#ffffff1a;border-radius:2px;overflow:hidden}
+.bar div i{display:block;height:100%;background:var(--brick)}
+
+/* method */
+.steps5{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin-top:40px;counter-reset:s}
+@media(max-width:980px){.steps5{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 0}}
+@media(max-width:560px){.steps5{grid-template-columns:minmax(0,1fr)}}
+.m{padding:0 18px 0 0;border-left:2px solid var(--ink);padding-left:16px}
+.m .n{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--ink);color:var(--bg);font-weight:800;margin-bottom:12px}
+.m p{font-size:16px;color:var(--mute)}
+.promise{margin-top:48px;padding:28px clamp(20px,4vw,40px);background:var(--brick);color:#fff;border-radius:10px;font-size:clamp(20px,2.4vw,28px);line-height:1.3;font-weight:500}
+.promise p{max-width:none;margin:0}
+
+/* levels */
+.levels{background:var(--panel)}
+.lvls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:36px}
+@media(max-width:860px){.lvls{grid-template-columns:minmax(0,1fr)}}
+.lvl{background:var(--bg);border-radius:10px;padding:26px;display:flex;flex-direction:column}
+.lvl .tag{font-weight:700;color:var(--brick);margin-bottom:6px}
+.lvl dl{margin:12px 0 0;display:grid;gap:10px}
+.lvl dt{font-size:14px;color:var(--mute)}
+.lvl dd{margin:0}
+.floors{display:flex;gap:4px;margin-top:auto;padding-top:20px}
+.floors span{flex:1;height:10px;border-radius:2px;background:var(--line)}
+.floors span.on{background:var(--brick)}
+
+/* consultoría */
+.phases{margin-top:36px;display:grid;gap:0;border-top:2px solid var(--ink)}
+.ph{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) minmax(0,9em);gap:16px 28px;padding:20px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.ph h3{margin:0}
+.ph p{margin:0;color:var(--mute)}
+.ph .t{font-weight:700;text-align:right}
+@media(max-width:720px){.ph{grid-template-columns:minmax(0,1fr)}.ph .t{text-align:left;color:var(--brick)}}
+.notdo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:36px}
+@media(max-width:720px){.notdo{grid-template-columns:minmax(0,1fr)}}
+.notdo div{background:var(--panel);border-radius:10px;padding:22px 24px}
+.notdo s{color:var(--mute)}
+.notdo b{display:block;font-size:19px;margin-top:6px}
+
+/* offers */
+.offers{background:var(--ink);color:var(--bg)}
+.offers .lead{color:light-dark(#c9c2b9,#8f877f)}
+.ladder{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:40px;align-items:end}
+@media(max-width:980px){.ladder{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.ladder{grid-template-columns:minmax(0,1fr)}}
+.of{background:#ffffff10;border-radius:10px;padding:24px;display:flex;flex-direction:column;gap:6px}
+.of:nth-child(1){min-height:250px}.of:nth-child(2){min-height:290px}.of:nth-child(3){min-height:330px}.of:nth-child(4){min-height:370px;background:var(--brick)}
+@media(max-width:980px){.of{min-height:0!important}}
+.of .pr{font-size:clamp(26px,3vw,34px);font-weight:800;line-height:1.1}
+.of .pr small{font-size:15px;font-weight:500}
+.of ul{margin:8px 0 0;padding-left:1.1em;font-size:15px}
+.of .soon{font-size:13px;background:#ffffff26;align-self:flex-start;border-radius:999px;padding:3px 10px}
+.note{font-size:14px;color:light-dark(#c9c2b9,#8f877f);margin-top:20px}
+
+/* forms */
+.forms .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+@media(max-width:860px){.forms .wrap{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--panel);border-radius:12px;padding:clamp(22px,3vw,36px);border:2px solid var(--ink)}
+.card.hot{background:var(--brick);color:#fff;border-color:var(--brick)}
+.card.hot .lead{color:#ffe3dc}
+form{display:grid;gap:12px;margin-top:18px}
+label{font-size:15px;font-weight:500}
+input,select{width:100%;min-height:50px;font:16px "Schibsted Grotesk",system-ui,sans-serif;padding:10px 14px;border-radius:6px;border:2px solid var(--line);background:var(--bg);color:var(--ink)}
+.card.hot input,.card.hot select{border-color:#fff;background:#fff;color:#141210}
+.card.hot .btn{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.ok{font-weight:700;min-height:1.4em;margin:4px 0 0}
+.small{font-size:14px;opacity:.85}
+
+/* faq */
+details{border-bottom:1px solid var(--line);padding:18px 0}
+summary{cursor:pointer;font-weight:700;font-size:19px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";font-size:26px;line-height:1;color:var(--brick)}
+details[open] summary::after{content:"–"}
+details p{margin:12px 0 0;color:var(--mute)}
+.faq .wrap{max-width:860px}
+
+footer{background:var(--ink);color:var(--bg);padding:40px max(5vw,16px)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;font-size:15px}
+footer a{color:var(--bg)}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#inicio"><i>CV</i>Carlos Vizhnay</a>
+    <nav class="menu" aria-label="Principal">
+      <a href="#historia">Mi historia</a>
+      <a href="#metodo">Método</a>
+      <a href="#consultoria">Consultoría</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#guia">Guía gratis</a>
+      <a class="cta" href="#diagnostico">Pedir diagnóstico</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="band hero" id="inicio">
+  <div class="wrap">
+    <div>
+      <div class="who">Carlos Vizhnay · Consultor para empresas de reformas y construcción</div>
+      <h1>Consigue obras, ciérralas y protege tu margen con un sistema que ya funciona</h1>
+      <p class="lead">Empecé de ayudante, pasé a oficial y hoy dirijo mi propia empresa de reformas integrales. Te enseño a montar el mismo sistema que usamos en Grupo Solaso: captación, cierre comercial, gestión de obra y control del margen.</p>
+      <div class="acts">
+        <a class="btn" href="#diagnostico">Quiero un diagnóstico de mi empresa</a>
+        <a class="btn alt" href="#guia">Descargar la guía gratis</a>
+      </div>
+      <div class="facts">
+        <div><b>+7 años</b><span>en el sector, de ayudante a dueño</span></div>
+        <div><b>~50.000 €</b><span>ticket medio de reforma integral</span></div>
+        <div><b>ERP + CRM</b><span>propios, hechos para obra</span></div>
+      </div>
+    </div>
+    <div class="art" aria-hidden="true">
+      <svg viewBox="0 0 560 520" role="img">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3d7cc"/><stop offset="1" stop-color="#e7e4df"/></linearGradient>
+          <pattern id="brk" width="28" height="14" patternUnits="userSpaceOnUse"><rect width="28" height="14" fill="#c8371e"/><path d="M0 13.5H28M14 0V7M0 7H28M0 7V14M28 7V14" stroke="#a42b16" stroke-width="1.4"/></pattern>
+        </defs>
+        <rect width="560" height="520" rx="6" fill="url(#sky)"/>
+        <circle cx="460" cy="92" r="38" fill="#f6efe6"/>
+        <!-- crane -->
+        <rect x="96" y="60" width="12" height="400" fill="#141210"/>
+        <path d="M102 60 L102 40" stroke="#141210" stroke-width="6"/>
+        <rect x="40" y="56" width="370" height="10" fill="#141210"/>
+        <path d="M40 66 L102 40 L410 66" fill="none" stroke="#141210" stroke-width="3"/>
+        <rect x="44" y="66" width="34" height="26" fill="#5b554e"/>
+        <line x1="348" y1="66" x2="348" y2="150" stroke="#141210" stroke-width="2"/>
+        <rect x="326" y="150" width="44" height="18" fill="url(#brk)" stroke="#141210" stroke-width="2"/>
+        <!-- building floors -->
+        <g stroke="#141210" stroke-width="3">
+          <rect x="190" y="390" width="300" height="70" fill="url(#brk)"/>
+          <rect x="190" y="320" width="300" height="70" fill="url(#brk)"/>
+          <rect x="190" y="250" width="300" height="70" fill="url(#brk)"/>
+          <rect x="190" y="180" width="300" height="70" fill="#fff" fill-opacity=".55" stroke-dasharray="8 6"/>
+        </g>
+        <!-- windows -->
+        <g fill="#2a2522">
+          <rect x="214" y="406" width="40" height="38"/><rect x="426" y="406" width="40" height="38"/>
+          <rect x="214" y="336" width="40" height="38"/><rect x="426" y="336" width="40" height="38"/>
+          <rect x="214" y="266" width="40" height="38"/><rect x="426" y="266" width="40" height="38"/>
+        </g>
+        <!-- scaffolding -->
+        <g stroke="#5b554e" stroke-width="3">
+          <line x1="500" y1="180" x2="500" y2="460"/><line x1="528" y1="180" x2="528" y2="460"/>
+          <line x1="500" y1="250" x2="528" y2="250"/><line x1="500" y1="320" x2="528" y2="320"/><line x1="500" y1="390" x2="528" y2="390"/>
+          <line x1="500" y1="250" x2="528" y2="320"/><line x1="500" y1="320" x2="528" y2="390"/>
+        </g>
+        <rect x="0" y="460" width="560" height="60" fill="#141210"/>
+        <!-- floor labels -->
+        <g font-size="17" font-weight="700" fill="#fff">
+          <rect x="268" y="400" width="146" height="50" rx="4" fill="#141210"/><text x="341" y="430" text-anchor="middle">1 · Captación</text>
+          <rect x="268" y="330" width="146" height="50" rx="4" fill="#141210"/><text x="341" y="360" text-anchor="middle">2 · Cierre</text>
+          <rect x="268" y="260" width="146" height="50" rx="4" fill="#141210"/><text x="341" y="290" text-anchor="middle">3 · Gestión de obra</text>
+          <rect x="268" y="190" width="146" height="50" rx="4" fill="#c8371e"/><text x="341" y="220" text-anchor="middle">4 · Sistema</text>
+        </g>
+        <g font-size="15" font-weight="700" fill="#141210">
+          <text x="380" y="164">5 · Margen</text>
+        </g>
+        <text x="280" y="497" text-anchor="middle" font-size="15" fill="#e7e4df">El método, planta a planta</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="band story" id="historia">
+  <div class="wrap">
+    <h2>No te lo cuenta alguien que nunca ha pisado una obra</h2>
+    <p class="lead">Llevo más de 7 años en la construcción. Sé lo que es cargar sacos, lo que es dirigir una cuadrilla y lo que es no dormir porque una obra se come el margen.</p>
+    <div class="path">
+      <div class="step"><div class="lv">Primero</div><h3>Ayudante</h3><p>Aprendí el oficio desde abajo, en obra, viendo cómo se hacen bien y mal las cosas.</p></div>
+      <div class="step"><div class="lv">Después</div><h3>Oficial</h3><p>Llevé la ejecución, los tiempos y los equipos. Entendí dónde se pierde el dinero de verdad.</p></div>
+      <div class="step"><div class="lv">Hoy</div><h3>Dueño de empresa</h3><p>Fundé Grupo Solaso, empresa de reformas integrales. Empezamos de cero y lo construimos con un sistema.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="metodo">
+  <div class="wrap">
+    <h2>El método Solaso: el mismo camino que hicimos nosotros</h2>
+    <p class="lead">Cinco pasos, en este orden. Cada uno se apoya en el anterior.</p>
+    <div class="steps5">
+      <div class="m"><div class="n">1</div><h3>Captación</h3><p>Un sistema de anuncios de pago que trae contactos de clientes que quieren reformar, sin depender del boca a boca.</p></div>
+      <div class="m"><div class="n">2</div><h3>Cierre comercial</h3><p>Visita, presupuesto y seguimiento para que más contactos acaben en obra firmada.</p></div>
+      <div class="m"><div class="n">3</div><h3>Gestión de obra</h3><p>Planificación, subcontratas, compras y plazos bajo control.</p></div>
+      <div class="m"><div class="n">4</div><h3>Sistema</h3><p>Del papel y el Excel a un ERP y CRM con procesos claros que no dependen solo del dueño.</p></div>
+      <div class="m"><div class="n">5</div><h3>Margen</h3><p>Saber lo que ganas en cada obra mientras ocurre, no cuando ya es tarde.</p></div>
+    </div>
+    <div class="promise"><p>«Te ayudo a pasar de buscar obras y gestionarlas con papel y Excel a tener un sistema que te trae clientes, cierra obras y protege tu margen. Lo hice primero en mi propia empresa.»</p></div>
+  </div>
+</section>
+
+<section class="band levels" id="para-quien">
+  <div class="wrap">
+    <h2>¿En qué planta está tu empresa?</h2>
+    <p class="lead">Trabajo con empresas de reformas y construcción de toda España, en tres momentos distintos.</p>
+    <div class="lvls">
+      <div class="lvl"><div class="tag">Nivel 1 · Empezar</div><h3>Quieres montar tu empresa</h3><dl><dt>Quién</dt><dd>Oficial o autónomo que quiere dar el salto.</dd><dt>Qué te frena</dt><dd>No sabes por dónde empezar: estructura, precios y primeros clientes.</dd><dt>Qué trabajamos</dt><dd>Arranque y captación.</dd></dl><div class="floors"><span class="on"></span><span></span><span></span></div></div>
+      <div class="lvl"><div class="tag">Nivel 2 · Consolidar</div><h3>Ya tienes empresa, pero vas a golpes</h3><dl><dt>Quién</dt><dd>Empresa con años de trabajo, aún con papel y Excel.</dd><dt>Qué te frena</dt><dd>Meses buenos y meses vacíos, cierras pocas obras y el margen se escapa.</dd><dt>Qué trabajamos</dt><dd>Cierre comercial y gestión de obra.</dd></dl><div class="floors"><span class="on"></span><span class="on"></span><span></span></div></div>
+      <div class="lvl"><div class="tag">Nivel 3 · Escalar</div><h3>Quieres crecer sin que todo dependa de ti</h3><dl><dt>Quién</dt><dd>Empresa que ya factura bien y quiere el siguiente salto.</dd><dt>Qué te frena</dt><dd>Todo pasa por el dueño y falta sistema.</dd><dt>Qué trabajamos</dt><dd>ERP y CRM, procesos y control del margen.</dd></dl><div class="floors"><span class="on"></span><span class="on"></span><span class="on"></span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="consultoria">
+  <div class="wrap">
+    <h2>Cómo trabajo contigo</h2>
+    <p class="lead">Me meto dentro de tu empresa y en tu cabeza de dueño para entender cómo funciona, qué quieres y a dónde quieres llegar. Después atacamos tus dolores por orden.</p>
+    <div class="phases">
+      <div class="ph"><h3>1. Reunión de escucha</h3><p>Preguntas concretas sobre tus obras, tus números, tu equipo y tus objetivos.</p><div class="t">Primer paso</div></div>
+      <div class="ph"><h3>2. Diagnóstico</h3><p>Informe claro de dónde estás, qué te frena y qué hacer primero.</p><div class="t">1 semana</div></div>
+      <div class="ph"><h3>3. Implantación</h3><p>Ponemos en marcha el sistema Solaso, los procesos y las plantillas en tu empresa.</p><div class="t">Máx. 2 semanas</div></div>
+      <div class="ph"><h3>4. Acompañamiento</h3><p>Seguimiento, revisión de números y ayuda en ventas y gestión hasta que funcione solo.</p><div class="t">Mín. 3 meses</div></div>
+      <div class="ph"><h3>Extra · Marketing</h3><p>Si lo quieres, mi equipo crea tu contenido y gestiona tus anuncios en Meta.</p><div class="t">Opcional</div></div>
+    </div>
+    <div class="notdo">
+      <div><s>No vendo por ti</s><b>Te ayudo a vender mejor: presupuestos, guiones y seguimiento.</b></div>
+      <div><s>No llevo tus obras</s><b>Te ayudo a gestionarlas mejor: planificación, costes y control.</b></div>
+    </div>
+    <p class="lead" style="margin-top:24px">Online para toda España. Presencial, según acuerdo.</p>
+  </div>
+</section>
+
+<section class="band offers" id="servicios">
+  <div class="wrap">
+    <h2>Elige por dónde empezar</h2>
+    <p class="lead">De lo gratis a la consultoría completa. Cada escalón te prepara para el siguiente.</p>
+    <div class="ladder">
+      <div class="of"><h3>Guía y webinar</h3><div class="pr">Gratis</div><ul><li>Guía descargable</li><li>Webinar: cómo lo hicimos en Grupo Solaso</li><li>Contenido diario en redes</li></ul></div>
+      <div class="of"><span class="soon">Próximamente</span><h3>Comunidad</h3><div class="pr">47 € <small>/mes fundadores</small></div><ul><li>Formación: captación, cierre, obra, margen y mentalidad</li><li>Directo mensual de preguntas</li><li>Comunidad de empresarios del sector</li></ul></div>
+      <div class="of"><span class="soon">Próximamente</span><h3>Comunidad + Sistema</h3><div class="pr">197 € <small>/mes</small></div><ul><li>Todo lo de la comunidad</li><li>ERP y CRM Solaso para tu empresa</li></ul></div>
+      <div class="of"><h3>Consultoría</h3><div class="pr">Desde 1.500 € <small>/mes</small></div><ul><li>Diagnóstico e implantación</li><li>Acompañamiento mínimo 3 meses</li><li>Plazas limitadas cada mes</li></ul><a class="btn" style="margin-top:auto;background:#fff;color:#c8371e;border-color:#fff" href="#diagnostico">Pedir diagnóstico</a></div>
+    </div>
+    <p class="note">Precios orientativos, sin IVA. La comunidad se abrirá primero a la lista de fundadores.</p>
+  </div>
+</section>
+
+<section class="band forms">
+  <div class="wrap">
+    <div class="card hot" id="diagnostico">
+      <h2>Pide tu diagnóstico</h2>
+      <p class="lead">Cuéntame en 30 segundos cómo está tu empresa y te escribo por WhatsApp para agendar la reunión de escucha.</p>
+      <form id="f-diag" novalidate>
+        <label for="d-nombre">Nombre</label><input id="d-nombre" name="nombre" autocomplete="name" required>
+        <label for="d-empresa">Empresa y ciudad</label><input id="d-empresa" name="empresa" required>
+        <label for="d-nivel">¿En qué momento está tu empresa?</label>
+        <select id="d-nivel" name="nivel"><option>Quiero empezar</option><option selected>Ya tengo empresa y quiero consolidar</option><option>Quiero escalar</option></select>
+        <label for="d-reto">Tu mayor problema ahora</label>
+        <select id="d-reto" name="reto"><option>Me faltan clientes</option><option>Presupuesto mucho y cierro poco</option><option>Las obras se me descontrolan</option><option>No sé lo que gano en cada obra</option><option>Todo depende de mí</option></select>
+        <button class="btn" type="submit">Enviar por WhatsApp</button>
+        <p class="ok" id="ok-diag" role="status"></p>
+      </form>
+    </div>
+    <div class="card" id="guia">
+      <h2>Guía gratis: los 7 sitios por donde se escapa el margen en una obra</h2>
+      <p class="lead">Lo que aprendimos en Grupo Solaso para que una reforma de 50.000 € deje el dinero que tiene que dejar.</p>
+      <form id="f-guia" novalidate>
+        <label for="g-nombre">Nombre</label><input id="g-nombre" name="nombre" autocomplete="name" required>
+        <label for="g-quiero">También quiero</label>
+        <select id="g-quiero" name="quiero"><option>Solo la guía</option><option>La guía y aviso del próximo webinar</option><option>La guía y entrar en la lista de fundadores de la comunidad</option></select>
+        <button class="btn" type="submit">Pedir la guía por WhatsApp</button>
+        <p class="ok" id="ok-guia" role="status"></p>
+      </form>
+      <p class="small" style="margin-top:12px" id="webinar">Webinar de lanzamiento: «Cómo pasamos de cero a reformas integrales de 50.000 € con anuncios y un sistema propio». Fecha próximamente: apúntate y te aviso.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band faq" id="preguntas">
+  <div class="wrap">
+    <h2>Preguntas frecuentes</h2>
+    <details><summary>¿Trabajas con empresas de fuera de Madrid?</summary><p>Sí. La consultoría es online para toda España. Si necesitas que vaya en persona, lo acordamos aparte.</p></details>
+    <details><summary>¿Me vas a llevar las obras o las ventas?</summary><p>No. Te ayudo a que tú y tu equipo las hagáis mejor, para que la empresa funcione sin depender de nadie de fuera.</p></details>
+    <details><summary>¿Qué pasa si ya uso otro programa de gestión?</summary><p>Lo vemos en el diagnóstico. El sistema Solaso es una opción, no una obligación: lo importante es que tengas procesos y números claros.</p></details>
+    <details><summary>¿Cuánto tiempo hasta ver resultados?</summary><p>La implantación dura como máximo dos semanas. El acompañamiento es de un mínimo de tres meses, que es lo que tarda un cambio en verse en los números.</p></details>
+    <details><summary>¿Y si mi empresa es muy pequeña o estoy empezando?</summary><p>Empieza por la guía y el webinar, y entra en la comunidad cuando abra. La consultoría completa tiene más sentido cuando ya tienes obras en marcha.</p></details>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>Carlos Vizhnay</b> · Consultoría para reformas y construcción · Fundador de Grupo Solaso</div>
+    <div><a href="#diagnostico">Pedir diagnóstico</a></div>
+  </div>
+</footer>
+
+<script>
+{
+  // Número de WhatsApp en formato internacional sin "+" ni espacios, p. ej. 34600000000
+  const WHATSAPP = '';
+
+  const send = (formId, okId, build) => {
+    const f = document.getElementById(formId), ok = document.getElementById(okId);
+    f.addEventListener('submit', e => {
+      e.preventDefault();
+      const missing = [...f.querySelectorAll('[required]')].find(i => !i.value.trim());
+      if (missing) { ok.textContent = 'Rellena todos los campos, por favor.'; missing.focus(); return; }
+      const text = build(new FormData(f));
+      if (!WHATSAPP) { ok.textContent = 'El formulario aún no está conectado. Vuelve pronto.'; return; }
+      const url = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(text);
+      ok.textContent = 'Abriendo WhatsApp…';
+      location.href = url;
+    });
+  };
+
+  send('f-diag', 'ok-diag', d =>
+    `Hola Carlos, quiero un diagnóstico.\nNombre: ${d.get('nombre')}\nEmpresa: ${d.get('empresa')}\nMomento: ${d.get('nivel')}\nProblema: ${d.get('reto')}`);
+  send('f-guia', 'ok-guia', d =>
+    `Hola Carlos, soy ${d.get('nombre')}. Quiero la guía «Los 7 sitios por donde se escapa el margen en una obra». ${d.get('quiero')}.`);
+}
+</script>
+</body>
+</html>
