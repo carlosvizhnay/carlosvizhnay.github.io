@@ -1,0 +1,57 @@
+# Vídeo 1: «De ayudante de obra a dueño de mi empresa de reformas»
+
+- **Duración:** 8–12 minutos.
+- **Dónde:** empieza en una obra de Solaso y termina en la oficina.
+- **Cómo:** a cámara, de pie o sentado, hablando como a un colega. **No leas:** ten estos puntos en una hoja y cuéntalo con tus palabras.
+- Donde pone **[TU EJEMPLO]**, cuenta algo real tuyo. Si no lo recuerdas exacto, no inventes cifras: di «más o menos» o sáltalo.
+
+---
+
+## 0:00 – 0:30 · Gancho (en obra)
+
+> «Hace más de siete años yo estaba aquí, cargando sacos como ayudante. Hoy tengo mi propia empresa de reformas integrales y hacemos obras de unos 50.000 euros. En este vídeo te cuento cómo pasé de una cosa a la otra, los errores que me costaron dinero y el sistema que uso hoy. Si tienes una empresa de reformas, o quieres montarla, quédate.»
+
+## 0:30 – 2:30 · De dónde vengo
+
+- Empecé como **ayudante**. **[TU EJEMPLO: tu primer trabajo, qué hacías, qué aprendiste]**
+- Pasé a **oficial**. **[TU EJEMPLO: qué cambió, qué responsabilidades tenías]**
+- El momento en que decidí montar mi empresa. **[TU EJEMPLO: por qué, qué te empujó]**
+
+## 2:30 – 5:30 · Los errores (la parte más importante)
+
+Cuéntalos sin miedo: esto es lo que hace que la gente confíe en ti.
+
+1. **Empezar de cero sin clientes.** Dependía del boca a boca y había meses vacíos. **[TU EJEMPLO]**
+2. **Cerrar pocas obras.** Hacía presupuestos y muchos no se firmaban. **[TU EJEMPLO]**
+3. **Gestionar con papel y Excel.** No sabía lo que ganaba de verdad en cada obra hasta que terminaba. **[TU EJEMPLO: una obra en la que perdiste margen sin darte cuenta]**
+
+## 5:30 – 8:30 · Lo que cambiamos (en la oficina)
+
+Enseña la pantalla del CRM o del ERP si puedes, sin datos de clientes.
+
+1. **Captación:** montamos un sistema de anuncios de pago que trae contactos cada semana.
+2. **Cierre comercial:** aprendimos a hacer la visita, el presupuesto y el seguimiento para firmar más.
+3. **Gestión de obra:** planificación, subcontratas y plazos bajo control.
+4. **Sistema:** dejamos el papel y el Excel y construimos nuestro propio ERP y CRM.
+5. **Margen:** ahora sabemos lo que ganamos en cada obra mientras está en marcha.
+
+> «Somos unas cinco personas más subcontratas, y hacemos una reforma integral cada dos meses de unos 50.000 euros. No es magia: es un sistema.»
+
+## 8:30 – 10:00 · Cierre y llamada a la acción
+
+> «En este canal voy a enseñarte todo esto, paso a paso, con obras reales. Si tienes una empresa de reformas y sientes que trabajas mucho y te queda poco, he preparado una guía gratis: "Los 7 sitios por donde se escapa el margen en una obra". Tienes el enlace abajo. Y si tu empresa ya factura y quieres que la revisemos juntos, pide tu diagnóstico, también en la descripción. Suscríbete, que esto acaba de empezar.»
+
+---
+
+## Reels que salen de este vídeo
+
+1. «Hace 7 años cargaba sacos. Hoy tengo mi empresa de reformas.» (gancho 0:00)
+2. «El error que más dinero me costó como empresario de reformas.» (error 3)
+3. «Por qué tu empresa de reformas tiene meses vacíos.» (error 1)
+4. «Los 5 pasos que cambiaron mi empresa.» (5:30)
+5. «Deja el Excel: así controlamos el margen de cada obra.» (sistema)
+
+## Título y miniatura
+
+- **Título:** «De ayudante de obra a dueño de mi empresa de reformas (lo que nadie te cuenta)»
+- **Miniatura:** tú en obra con casco, texto grande «DE AYUDANTE A DUEÑO».
