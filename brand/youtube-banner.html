@@ -8,58 +8,22 @@
 *{box-sizing:border-box;margin:0}
 html,body{width:2560px;height:1440px;overflow:hidden}
 body{background:#141210;font-family:"Schibsted Grotesk",system-ui,sans-serif;position:relative}
-/* brick field across the full width (desktop strip) */
-.brick{position:absolute;left:0;right:0;top:470px;height:500px;
-  background:
-    repeating-linear-gradient(0deg,#a42b16 0 4px,transparent 4px 50px),
-    linear-gradient(#c8371e,#c8371e);}
-.brick::before{content:"";position:absolute;inset:0;
-  background:
-    repeating-linear-gradient(90deg,#a42b16 0 4px,transparent 4px 120px);
-  -webkit-mask:repeating-linear-gradient(0deg,#000 0 50px,transparent 50px 100px);
-          mask:repeating-linear-gradient(0deg,#000 0 50px,transparent 50px 100px)}
-.brick::after{content:"";position:absolute;inset:0;
-  background:
-    repeating-linear-gradient(90deg,transparent 0 60px,#a42b16 60px 64px,transparent 64px 120px);
-  -webkit-mask:repeating-linear-gradient(0deg,transparent 0 50px,#000 50px 100px);
-          mask:repeating-linear-gradient(0deg,transparent 0 50px,#000 50px 100px)}
-/* dark plate in the safe area */
-.plate{position:absolute;left:540px;top:530px;width:1480px;height:380px;background:#141210;border-radius:10px;
-  display:grid;grid-template-columns:1fr auto;align-items:center;padding:0 64px;gap:40px}
-.name{color:#fff;font-weight:800;font-size:104px;line-height:.95;letter-spacing:-2px}
-.tag{color:#e7e4df;font-weight:500;font-size:36px;margin-top:18px}
-.tag b{color:#ff6a4d;font-weight:700}
-.pills{display:flex;gap:14px;margin-top:26px}
-.pills span{border:3px solid #c8371e;color:#fff;border-radius:999px;padding:10px 24px;font-size:28px;font-weight:700}
-.right{text-align:right}
-.daily{display:inline-block;background:#c8371e;color:#fff;font-weight:800;font-size:46px;line-height:1.05;padding:26px 34px;border-radius:8px}
-.daily small{display:block;font-size:26px;font-weight:500;margin-top:8px;opacity:.9}
-.org{color:#aaa29a;font-size:26px;margin-top:18px}
-/* crane silhouettes on the outer edges (desktop only) */
-svg{position:absolute}
+/* thin brick line under the safe area, full width */
+.line{position:absolute;left:0;right:0;top:952px;height:14px;background:#c8371e}
+/* safe area: 1546 x 423 centred (x 507, y 508) */
+.safe{position:absolute;left:547px;top:540px;width:1466px;height:360px;display:flex;flex-direction:column;justify-content:center}
+.name{color:#c8371e;font-weight:700;font-size:40px;letter-spacing:.5px}
+h1{color:#fff;font-weight:800;font-size:86px;line-height:1.02;letter-spacing:-1.5px;margin-top:14px}
+.sub{color:#cfc8bf;font-weight:500;font-size:40px;margin-top:24px}
+.sub b{color:#fff;font-weight:700}
 </style>
 </head>
 <body>
-<div class="brick"></div>
-
-<svg style="left:110px;top:220px;transform:scaleX(-1)" width="300" height="750" viewBox="0 0 300 750"><g stroke="#141210" stroke-width="10" fill="none"><line x1="40" y1="250" x2="40" y2="750"/><line x1="160" y1="250" x2="160" y2="750"/><line x1="280" y1="250" x2="280" y2="750"/><line x1="40" y1="250" x2="280" y2="250"/><line x1="40" y1="420" x2="280" y2="420"/><line x1="40" y1="590" x2="280" y2="590"/><line x1="40" y1="250" x2="160" y2="420"/><line x1="160" y1="420" x2="280" y2="590"/><line x1="40" y1="590" x2="160" y2="750"/></g></svg>
-<svg style="right:110px;top:220px" width="300" height="750" viewBox="0 0 300 750">
-  <g stroke="#141210" stroke-width="10" fill="none">
-    <line x1="40" y1="250" x2="40" y2="750"/><line x1="160" y1="250" x2="160" y2="750"/><line x1="280" y1="250" x2="280" y2="750"/>
-    <line x1="40" y1="250" x2="280" y2="250"/><line x1="40" y1="420" x2="280" y2="420"/><line x1="40" y1="590" x2="280" y2="590"/>
-    <line x1="40" y1="250" x2="160" y2="420"/><line x1="160" y1="420" x2="280" y2="590"/><line x1="40" y1="590" x2="160" y2="750"/>
-  </g>
-</svg>
-
-<div class="plate">
-  <div>
-    <div class="name">Carlos Vizhnay</div>
-    <div class="tag">De ayudante de obra a dueño de empresa<br><b>Fundador de Grupo Solaso</b></div>
-    <div class="pills"><span>Consigue obras</span><span>Ciérralas</span><span>Gana más en cada una</span></div>
-  </div>
-  <div class="right">
-    <div class="daily">Nuevo vídeo<br>cada día<small>Todo real, nada de teoría</small></div>
-  </div>
+<div class="line"></div>
+<div class="safe">
+  <div class="name">Carlos Vizhnay · Fundador de Grupo Solaso</div>
+  <h1>Consultoría para empresas<br>de reformas y construcción</h1>
+  <div class="sub">Te ayudo a <b>conseguir clientes</b>, <b>cerrar más obras</b> y <b>controlar tu margen</b>.</div>
 </div>
 </body>
 </html>
