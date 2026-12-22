@@ -14,8 +14,8 @@ Todo lo demás (comunidad, banner) ayuda, pero no es la prioridad.
 | Día | Carlos | Claude |
 |---|---|---|
 | 1 | Grabar **Vídeo 1: Mi historia** (guion en `docs/guion-video-1-historia.md`). Hacerse la **foto en la oficina** para el banner. | Guion del vídeo 1 ✅. Borrador de la guía «Los 7 sitios por donde se escapa el margen». |
-| 2 | Revisar la guía y añadir 2–3 ejemplos reales de obras de Solaso (sin nombres de clientes). Dar **número de WhatsApp** para la web. | Guiones de los vídeos 2–7. Banner con la foto. |
-| 3 | **Día de grabación:** vídeos 2–7 (3–4 h, en obra y oficina). | Conectar formularios de la web. |
+| 2 | Revisar la guía y añadir 2–3 ejemplos reales de obras de Solaso (sin nombres de clientes). Dar **número de WhatsApp** para la web. | Guiones de los vídeos 2–7 ✅ (`docs/guiones-videos-2-7.md`). Banner con la foto. |
+| 3 | **Día de grabación:** vídeos 2–7 (3–4 h, en obra y oficina). | Conectar formularios de la web ✅. |
 | 4–5 | El equipo de marketing edita: 1 YouTube/día + 3 reels/día. Subir banner y descripción. Publicar vídeo 1. | Plantilla de la reunión de escucha (preguntas). |
 | 6–7 | Publicar a diario. **Contestar cada comentario y cada mensaje** el mismo día: de ahí salen las primeras llamadas. | Respuestas tipo para comentarios y mensajes. |
 
