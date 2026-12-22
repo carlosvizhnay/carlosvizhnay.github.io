@@ -17,19 +17,19 @@ Reels de los vídeos 1 a 10 (30 reels) y sistema de historias para los 30 días.
 
 **Desde el día 4 (jue 31 dic).**
 
-### Reel 1 · Hace 7 años cargaba sacos
+### Reel 1 · De ayudante de Pladur a dueño
 
-> Hace más de siete años yo cargaba sacos en una obra. Hoy tengo mi propia empresa de reformas integrales.
+> Empecé de ayudante de Pladur. Hoy tengo mi propia empresa de reformas integrales.
 >
-> No tuve un golpe de suerte: fui ayudante, fui oficial y después monté lo mío, con muchos errores por medio.
+> Pasé a oficial y trabajaba a pura producción: empezaba siempre en negativo. Si no hacía nada, perdía dinero.
 >
-> En mi canal cuento ese camino, también lo que salió mal.
+> Ahí aprendí lo que después me sirvió para llevar una empresa. En mi canal cuento el camino, también lo que salió mal.
 
 ### Reel 2 · El error que más dinero me costó
 
 > El error que más dinero me costó no fue en la obra. Fue en la mesa.
 >
-> Llevaba las cuentas con papel y Excel, y no sabía lo que ganaba hasta terminar. **[TU EJEMPLO en una frase]**
+> Llevaba las cuentas con papel y Excel, y no sabía lo que ganaba hasta terminar. En mi primera obra perdí dinero sin darme cuenta.
 >
 > Si haces cuentas al final, ya no puedes arreglar nada.
 

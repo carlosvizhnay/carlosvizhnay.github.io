@@ -75,7 +75,7 @@ El número del vídeo es el de su guion. No salen en orden: van antes los temas 
 | 1 | lun 28 dic | — | — | Presentación: quién eres y qué vas a contar |
 | 2 | mar 29 dic | — | — | Detrás de cámaras de la grabación |
 | 3 | mié 30 dic | — | — | «Mañana sale el primer vídeo» con cuenta atrás |
-| 4 | jue 31 dic | Hace 7 años cargaba sacos | Recorte del vídeo 1 | Encuesta: ¿empezaste de ayudante o directamente con tu empresa? |
+| 4 | jue 31 dic | De ayudante de Pladur a dueño | Recorte del vídeo 1 | Encuesta: ¿empezaste de ayudante o directamente con tu empresa? |
 | 5 | vie 1 ene | El error que más dinero me costó | Recorte del vídeo 1 | Encuesta: ¿cierras el precio por escrito con tus gremios? Sí / No |
 | 6 | sáb 2 ene | Los 5 pasos que cambiaron mi empresa | Recorte del vídeo 1 | Encuesta: ¿apuntas las horas por obra? Sí / No |
 | 7 | dom 3 ene | Deja de mandar presupuestos por correo | Las 4 preguntas que hago en cada visita | Encuesta: ¿vuelves a llamar después de mandar un presupuesto? Siempre / A veces |

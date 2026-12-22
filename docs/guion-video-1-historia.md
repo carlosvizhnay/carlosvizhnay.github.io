@@ -9,13 +9,20 @@
 
 ## 0:00 – 0:30 · Gancho
 
-> «Hace más de siete años yo estaba en una obra, cargando sacos como ayudante. Hoy tengo mi propia empresa de reformas integrales y hacemos obras de unos 50.000 euros. En este vídeo te cuento cómo pasé de una cosa a la otra, los errores que me costaron dinero y el sistema que uso hoy. Si tienes una empresa de reformas, o quieres montarla, quédate.»
+> «Hace más de siete años yo era ayudante de Pladur. Hoy tengo mi propia empresa de reformas integrales y hacemos obras de unos 50.000 euros. En este vídeo te cuento cómo pasé de una cosa a la otra, los errores que me costaron dinero y el sistema que uso hoy. Si tienes una empresa de reformas, o quieres montarla, quédate.»
 
 ## 0:30 – 2:30 · De dónde vengo
 
-- Empecé como **ayudante**. **[TU EJEMPLO: tu primer trabajo, qué hacías, qué aprendiste]**
-- Pasé a **oficial**. **[TU EJEMPLO: qué cambió, qué responsabilidades tenías]**
-- El momento en que decidí montar mi empresa. **[TU EJEMPLO: por qué, qué te empujó]**
+- Empecé como **ayudante de Pladur**. Con el tiempo pasé a **oficial**.
+- De oficial llegó la responsabilidad de verdad: trabajaba **a pura producción**. Si no hacía nada, perdía dinero, porque **empezaba siempre en negativo**.
+
+> «Mi primer trabajo en la construcción fue de ayudante de Pladur. Con el tiempo pasé a oficial y empecé a trabajar a pura producción. ¿Qué significa eso? Que yo empezaba siempre en negativo: si no hacía nada, perdía dinero. Ahí aprendí lo que es la responsabilidad.»
+
+- **Por qué monté mi empresa:** tenía que superarme, crecer como persona y como empresario.
+
+> «Nadie me obligó a montar una empresa. Me empujó la necesidad de superarme: quería crecer como persona y como empresario.»
+
+- **La idea que une todo el vídeo:** una empresa también empieza cada mes en negativo, con sueldos, furgoneta y seguros por pagar. Lo que viviste de oficial es lo que vive cualquier dueño.
 
 ## 2:30 – 5:30 · Los errores (la parte más importante)
 
@@ -23,7 +30,7 @@ Cuéntalos sin miedo: esto es lo que hace que la gente confíe en ti.
 
 1. **Empezar de cero sin clientes.** Dependía del boca a boca y había meses vacíos. **[TU EJEMPLO]**
 2. **Cerrar pocas obras.** Hacía presupuestos y muchos no se firmaban. **[TU EJEMPLO]**
-3. **Gestionar con papel y Excel.** No sabía lo que ganaba de verdad en cada obra hasta que terminaba. **[TU EJEMPLO: una obra en la que perdiste margen sin darte cuenta]**
+3. **Gestionar con papel y Excel.** No sabía lo que ganaba de verdad en cada obra hasta que terminaba. Me pasó **en mi primera obra**: perdí dinero sin darme cuenta. **[FALTA: qué obra era y en qué se fue el dinero]**
 
 ## 5:30 – 8:30 · Lo que cambiamos
 
@@ -45,7 +52,7 @@ Enseña la pantalla del CRM o del ERP si puedes, sin datos de clientes.
 
 ## Reels que salen de este vídeo
 
-1. «Hace 7 años cargaba sacos. Hoy tengo mi empresa de reformas.» (gancho 0:00)
+1. «Empecé de ayudante de Pladur. Hoy tengo mi empresa de reformas.» (gancho 0:00)
 2. «El error que más dinero me costó como empresario de reformas.» (error 3)
 3. «Por qué tu empresa de reformas tiene meses vacíos.» (error 1)
 4. «Los 5 pasos que cambiaron mi empresa.» (5:30)

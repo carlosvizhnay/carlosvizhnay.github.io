@@ -8,10 +8,10 @@ Contesta en notas de voz, sin preparar nada. Con una anécdota por vídeo ya se 
 
 **Vídeo 1**
 
-- [ ] ¿Cuál fue tu primer trabajo en la obra y qué hacías?
-- [ ] ¿Qué cambió al pasar a oficial?
-- [ ] ¿Qué día o qué motivo te hizo montar la empresa?
-- [ ] ¿En qué obra perdiste margen sin darte cuenta?
+- [x] ¿Cuál fue tu primer trabajo en la obra y qué hacías?
+- [x] ¿Qué cambió al pasar a oficial?
+- [x] ¿Qué día o qué motivo te hizo montar la empresa?
+- [ ] ¿En qué obra perdiste margen sin darte cuenta? La primera; falta saber qué obra era y en qué se fue el dinero.
 
 **Vídeo 2**
 
@@ -201,7 +201,7 @@ De ayudante de obra a dueño de mi empresa de reformas (lo que nadie te cuenta)
 ```
 
 ```text
-Empecé cargando sacos como ayudante. Hoy tengo mi propia empresa de reformas integrales. Te cuento el camino, los errores que me costaron dinero y el sistema que usamos ahora.
+Empecé de ayudante de Pladur. Hoy tengo mi propia empresa de reformas integrales. Te cuento el camino, los errores que me costaron dinero y el sistema que usamos ahora.
 
 Guía gratis «Los 7 sitios por donde se escapa el margen en una obra»:
 https://wa.me/34624285063?text=Hola%20Carlos%2C%20quiero%20la%20gu%C3%ADa%20de%20las%207%20fugas%20de%20margen
