@@ -20,11 +20,12 @@ Consultoría para el sector de la construcción. Documento vivo, definido en con
 | Marca | Qué es |
 |---|---|
 | **Carlos Vizhñay** | La marca personal: atrae al cliente. Contenido, comunidad y consultoría. |
-| **Vértice** | El software. **Negocio aparte**: no se vende dentro de la consultoría ni de la comunidad; tiene su propia web, su propia oferta y su propio canal. |
+| **Vértice** | El software. **Negocio aparte**: no se vende dentro de la consultoría ni de la comunidad; quien se interese habla con Carlos o escribe al correo de Vértice. |
 | **Grupo Solaso** | La empresa de reformas y el caso real. |
 
 - **Regla:** consultoría y Vértice van separados. La web, el embudo y los precios de este documento son solo de la marca personal (comunidad y consultoría).
-- **WhatsApp:** la web usa el +34 624 28 50 63 (Cloud API), que hoy está conectado a la cuenta Vértice del CRM. **Por decidir:** qué negocio se queda con ese número; el otro necesita una línea propia.
+- **WhatsApp:** el +34 624 28 50 63 (Cloud API) es la línea de la **marca personal**. Todo entra por ahí. Nombre visible: "Carlos Vizhñay Consultoría". Los mensajes se leen en el CRM.
+- **Vértice:** no tiene canal público propio. Se gestiona directamente con Carlos o por correo: gestión@verticepro.es.
 - **Pendiente:** comprobar en la OEPM que "Vértice" se puede registrar como marca para software antes de invertir en ella.
 
 ## 2. Tu método (el camino de Grupo Solaso)
