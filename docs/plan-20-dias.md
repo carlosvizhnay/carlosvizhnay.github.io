@@ -1,7 +1,7 @@
 # Plan de lanzamiento: 20 días hasta el primer cliente
 
 **Objetivo único:** cerrar el **primer cliente de consultoría (desde 1.500 €)** antes del día 20.
-Todo lo demás (comunidad, software, banner) ayuda, pero no es la prioridad.
+Todo lo demás (comunidad, banner) ayuda, pero no es la prioridad.
 
 **Canal:** solo contenido orgánico (sin prospección en frío).
 
@@ -46,7 +46,7 @@ Se empieza por **captación y cierre**, porque es lo que da dinero rápido y ret
 |---|---|
 | **1. Arranque** (quien empieza) | Mentalidad de dueño · Números básicos y precios · Primeros clientes |
 | **2. Consolidar** (empresa en marcha) | Captación con anuncios y contenido · Cierre comercial · Contratos y documentación · Gestión de obra |
-| **3. Escalar** (quiere crecer) | Control del margen · Sistema ERP y CRM · Equipo y delegación → puerta a la consultoría |
+| **3. Escalar** (quiere crecer) | Control del margen · Sistema de gestión y procesos · Equipo y delegación → puerta a la consultoría |
 
 ## Pendientes de Carlos
 

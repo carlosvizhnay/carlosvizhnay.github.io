@@ -20,10 +20,11 @@ Consultoría para el sector de la construcción. Documento vivo, definido en con
 | Marca | Qué es |
 |---|---|
 | **Carlos Vizhñay** | La marca personal: atrae al cliente. Contenido, comunidad y consultoría. |
-| **Vértice** | El software que usa el cliente. "Vértice, el sistema de Carlos Vizhñay". |
+| **Vértice** | El software. **Negocio aparte**: no se vende dentro de la consultoría ni de la comunidad; tiene su propia web, su propia oferta y su propio canal. |
 | **Grupo Solaso** | La empresa de reformas y el caso real. |
 
-- **WhatsApp de la marca:** +34 624 28 50 63 (Cloud API, conectado a la cuenta Vértice del CRM). Nombre visible recomendado: "Carlos Vizhñay Consultoría".
+- **Regla:** consultoría y Vértice van separados. La web, el embudo y los precios de este documento son solo de la marca personal (comunidad y consultoría).
+- **WhatsApp:** la web usa el +34 624 28 50 63 (Cloud API), que hoy está conectado a la cuenta Vértice del CRM. **Por decidir:** qué negocio se queda con ese número; el otro necesita una línea propia.
 - **Pendiente:** comprobar en la OEPM que "Vértice" se puede registrar como marca para software antes de invertir en ella.
 
 ## 2. Tu método (el camino de Grupo Solaso)
@@ -52,20 +53,19 @@ Consultoría para el sector de la construcción. Documento vivo, definido en con
 |---|---|---|
 | **0. Gratis** | Lead magnet (p. ej. plantilla de presupuesto de reforma integral / guía "Los 7 sitios por donde se escapa el margen"), webinar de lanzamiento, contenido diario | Gratis |
 | **1. Comunidad + formación** (Skool) | Módulos: captación, cierre, gestión de obra, márgenes, mentalidad de dueño + directo mensual | 47 €/mes fundadores (primeros 50–100), luego 97 €/mes |
-| **2. Comunidad + software** | Lo anterior + Vértice (ERP/CRM) | ~197 €/mes |
-| **3. Consultoría de gestión completa** | Ver punto 5 | Desde 1.500 €/mes |
+| **2. Consultoría de gestión completa** | Ver punto 5 | Desde 1.500 €/mes |
 | **Extra: Marketing** | Contenido con IA/pregrabado y gestión de anuncios Meta, hecho por tu equipo de marketing | Aparte, mensual |
 
 - **Webinar:** enseña el qué y el porqué (la historia de Solaso), no el método paso a paso; cierra invitando a la comunidad/diagnóstico.
 - **Plataforma de comunidad:** **Skool**.
-- **Software:** se llama **Vértice** (ERP/CRM propio; Supabase + Vercel, proyecto `crm-gruposolaso`). **Ya admite varias empresas**, cada una con su cuenta, su plan y su WhatsApp, así que no hace falta una copia por cliente. La puesta a punto para venderlo se trabaja en una sesión aparte.
+- **Software (Vértice):** fuera de este embudo. Es un negocio aparte y se trabaja en una sesión aparte. Dato técnico: ya admite varias empresas, cada una con su cuenta, su plan y su WhatsApp.
 
 ### Dos embudos y un sistema que los une
 
 | | Embudo de la comunidad | Embudo de la consultoría |
 |---|---|---|
 | Objetivo | Volumen y confianza | Filtrar al cliente correcto |
-| Etapas | Te descubre → descarga la guía → webinar → comunidad (47–197 €/mes) | Vídeo/anuncio para dueños → formulario de diagnóstico (filtro) → reunión de escucha (45 min) → diagnóstico y propuesta (300–500 €) → consultoría (desde 1.500 €/mes) |
+| Etapas | Te descubre → descarga la guía → webinar → comunidad (47–97 €/mes) | Vídeo/anuncio para dueños → formulario de diagnóstico (filtro) → reunión de escucha (45 min) → diagnóstico y propuesta (300–500 €) → consultoría (desde 1.500 €/mes) |
 | Público | Los que empiezan y empresas pequeñas | Dueños que ya facturan, con equipo y urgencia |
 
 - **El CRM los une:** todo contacto entra con su nivel y su etapa. Cada semana se revisa quién sube de etapa; los miembros de la comunidad que crecen pasan a candidatos a consultoría.
@@ -83,7 +83,7 @@ Consultoría para el sector de la construcción. Documento vivo, definido en con
 |---|---|---|
 | **1. Reunión de escucha** | Preguntas concretas: meterse en la empresa y en la cabeza del dueño (cómo funciona, qué quiere, a dónde quiere llegar) | — |
 | **2. Diagnóstico** | Informe de dolores y plan. Se puede cobrar (300–500 €) y descontar si contrata | 1 semana |
-| **3. Implantación** | Vértice, procesos y plantillas | Máx. 2 semanas |
+| **3. Implantación** | Procesos, plantillas y herramientas de gestión del cliente | Máx. 2 semanas |
 | **4. Acompañamiento** | Seguimiento, revisión de números, ayuda en venta y gestión | Mín. 3 meses, luego mes a mes |
 | **Extra: Marketing** | Contenido y anuncios con tu equipo | Opcional |
 
@@ -113,7 +113,7 @@ Formato: **online para toda España**; presencial con desplazamiento a acordar y
 | Mínimo | 1 | ~3 | ~4.500 € | ~54.000 € |
 | Objetivo | 2 | ~6 | ~9.000 € | ~108.000 € |
 
-Sin contar comunidad, software ni marketing (p. ej. 50 miembros × 47 € ≈ 2.350 €/mes).
+Sin contar comunidad ni marketing (p. ej. 50 miembros × 47 € ≈ 2.350 €/mes).
 
 - **Dedicación:** más de 8 h/día, lunes a sábado si hace falta.
 - **Plazo:** empezar a facturar en un máximo de **20 días**.

@@ -46,7 +46,7 @@ nav.menu a.cta{background:var(--brick);color:#fff}
 .hero .who{font-weight:500;margin-bottom:14px;color:var(--brick)}
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:0;margin-top:36px;border-top:2px solid var(--ink)}
 .facts div{padding:14px 12px 0 0}
-.facts b{display:block;font-size:clamp(26px,3.4vw,38px);line-height:1;font-weight:800}
+.facts b{display:block;white-space:nowrap;font-size:clamp(22px,2.6vw,34px);line-height:1;font-weight:800}
 .facts span{font-size:14px;color:var(--mute)}
 .art{background:var(--panel);border-radius:10px;padding:8px;border:2px solid var(--ink)}
 .art svg{display:block;width:100%;height:auto}
@@ -105,12 +105,11 @@ nav.menu a.cta{background:var(--brick);color:#fff}
 /* offers */
 .offers{background:var(--ink);color:var(--bg)}
 .offers .lead{color:light-dark(#c9c2b9,#8f877f)}
-.ladder{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:40px;align-items:end}
-@media(max-width:980px){.ladder{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.ladder{grid-template-columns:minmax(0,1fr)}}
+.ladder{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:40px;align-items:end}
+@media(max-width:760px){.ladder{grid-template-columns:minmax(0,1fr)}}
 .of{background:#ffffff10;border-radius:10px;padding:24px;display:flex;flex-direction:column;gap:6px}
-.of:nth-child(1){min-height:250px}.of:nth-child(2){min-height:290px}.of:nth-child(3){min-height:330px}.of:nth-child(4){min-height:370px;background:var(--brick)}
-@media(max-width:980px){.of{min-height:0!important}}
+.of:nth-child(1){min-height:250px}.of:nth-child(2){min-height:300px}.of:nth-child(3){min-height:350px;background:var(--brick)}
+@media(max-width:760px){.of{min-height:0!important}}
 .of .pr{font-size:clamp(26px,3vw,34px);font-weight:800;line-height:1.1}
 .of .pr small{font-size:15px;font-weight:500}
 .of ul{margin:8px 0 0;padding-left:1.1em;font-size:15px}
@@ -174,7 +173,7 @@ footer a{color:var(--bg)}
       <div class="facts">
         <div><b>+7 años</b><span>en el sector, de ayudante a dueño</span></div>
         <div><b>~50.000 €</b><span>ticket medio de reforma integral</span></div>
-        <div><b>ERP + CRM</b><span>propios, hechos para obra</span></div>
+        <div><b>5 pasos</b><span>un método probado en mi empresa</span></div>
       </div>
     </div>
     <div class="art" aria-hidden="true">
@@ -249,7 +248,7 @@ footer a{color:var(--bg)}
       <div class="m"><div class="n">1</div><h3>Captación</h3><p>Un sistema de anuncios de pago que trae contactos de clientes que quieren reformar, sin depender del boca a boca.</p></div>
       <div class="m"><div class="n">2</div><h3>Cierre comercial</h3><p>Visita, presupuesto y seguimiento para que más contactos acaben en obra firmada.</p></div>
       <div class="m"><div class="n">3</div><h3>Gestión de obra</h3><p>Planificación, subcontratas, compras y plazos bajo control.</p></div>
-      <div class="m"><div class="n">4</div><h3>Sistema</h3><p>Del papel y el Excel a un ERP y CRM con procesos claros que no dependen solo del dueño.</p></div>
+      <div class="m"><div class="n">4</div><h3>Sistema</h3><p>Del papel y el Excel a un programa de gestión y procesos claros que no dependen solo del dueño.</p></div>
       <div class="m"><div class="n">5</div><h3>Margen</h3><p>Saber lo que ganas en cada obra mientras ocurre, no cuando ya es tarde.</p></div>
     </div>
     <div class="promise"><p>«Te ayudo a pasar de buscar obras y gestionarlas con papel y Excel a tener un sistema que te trae clientes, cierra obras y protege tu margen. Lo hice primero en mi propia empresa.»</p></div>
@@ -263,7 +262,7 @@ footer a{color:var(--bg)}
     <div class="lvls">
       <div class="lvl"><div class="tag">Nivel 1 · Empezar</div><h3>Quieres montar tu empresa</h3><dl><dt>Quién</dt><dd>Oficial o autónomo que quiere dar el salto.</dd><dt>Qué te frena</dt><dd>No sabes por dónde empezar: estructura, precios y primeros clientes.</dd><dt>Qué trabajamos</dt><dd>Arranque y captación.</dd></dl><div class="floors"><span class="on"></span><span></span><span></span></div></div>
       <div class="lvl"><div class="tag">Nivel 2 · Consolidar</div><h3>Ya tienes empresa, pero vas a golpes</h3><dl><dt>Quién</dt><dd>Empresa con años de trabajo, aún con papel y Excel.</dd><dt>Qué te frena</dt><dd>Meses buenos y meses vacíos, cierras pocas obras y el margen se escapa.</dd><dt>Qué trabajamos</dt><dd>Cierre comercial y gestión de obra.</dd></dl><div class="floors"><span class="on"></span><span class="on"></span><span></span></div></div>
-      <div class="lvl"><div class="tag">Nivel 3 · Escalar</div><h3>Quieres crecer sin que todo dependa de ti</h3><dl><dt>Quién</dt><dd>Empresa que ya factura bien y quiere el siguiente salto.</dd><dt>Qué te frena</dt><dd>Todo pasa por el dueño y falta sistema.</dd><dt>Qué trabajamos</dt><dd>ERP y CRM, procesos y control del margen.</dd></dl><div class="floors"><span class="on"></span><span class="on"></span><span class="on"></span></div></div>
+      <div class="lvl"><div class="tag">Nivel 3 · Escalar</div><h3>Quieres crecer sin que todo dependa de ti</h3><dl><dt>Quién</dt><dd>Empresa que ya factura bien y quiere el siguiente salto.</dd><dt>Qué te frena</dt><dd>Todo pasa por el dueño y falta sistema.</dd><dt>Qué trabajamos</dt><dd>Sistema de gestión, procesos y control del margen.</dd></dl><div class="floors"><span class="on"></span><span class="on"></span><span class="on"></span></div></div>
     </div>
   </div>
 </section>
@@ -275,7 +274,7 @@ footer a{color:var(--bg)}
     <div class="phases">
       <div class="ph"><h3>1. Reunión de escucha</h3><p>Preguntas concretas sobre tus obras, tus números, tu equipo y tus objetivos.</p><div class="t">Primer paso</div></div>
       <div class="ph"><h3>2. Diagnóstico</h3><p>Informe claro de dónde estás, qué te frena y qué hacer primero.</p><div class="t">1 semana</div></div>
-      <div class="ph"><h3>3. Implantación</h3><p>Ponemos en marcha Vértice, nuestro software de gestión, los procesos y las plantillas en tu empresa.</p><div class="t">Máx. 2 semanas</div></div>
+      <div class="ph"><h3>3. Implantación</h3><p>Ponemos en marcha los procesos, las plantillas y las herramientas de gestión en tu empresa.</p><div class="t">Máx. 2 semanas</div></div>
       <div class="ph"><h3>4. Acompañamiento</h3><p>Seguimiento, revisión de números y ayuda en ventas y gestión hasta que funcione solo.</p><div class="t">Mín. 3 meses</div></div>
       <div class="ph"><h3>Extra · Marketing</h3><p>Si lo quieres, mi equipo crea tu contenido y gestiona tus anuncios en Meta.</p><div class="t">Opcional</div></div>
     </div>
@@ -294,7 +293,6 @@ footer a{color:var(--bg)}
     <div class="ladder">
       <div class="of"><h3>Guía y webinar</h3><div class="pr">Gratis</div><ul><li>Guía descargable</li><li>Webinar: cómo lo hicimos en Grupo Solaso</li><li>Contenido diario en redes</li></ul></div>
       <div class="of"><span class="soon">Próximamente</span><h3>Comunidad</h3><div class="pr">47 € <small>/mes fundadores</small></div><ul><li>Formación: captación, cierre, obra, margen y mentalidad</li><li>Directo mensual de preguntas</li><li>Comunidad de empresarios del sector</li></ul></div>
-      <div class="of"><span class="soon">Próximamente</span><h3>Comunidad + Vértice</h3><div class="pr">197 € <small>/mes</small></div><ul><li>Todo lo de la comunidad</li><li>Vértice, nuestro ERP y CRM, para tu empresa</li></ul></div>
       <div class="of"><h3>Consultoría</h3><div class="pr">Desde 1.500 € <small>/mes</small></div><ul><li>Diagnóstico e implantación</li><li>Acompañamiento mínimo 3 meses</li><li>Plazas limitadas cada mes</li></ul><a class="btn" style="margin-top:auto;background:#fff;color:#c8371e;border-color:#fff" href="#diagnostico">Pedir diagnóstico</a></div>
     </div>
     <p class="note">Precios orientativos, sin IVA. La comunidad se abrirá primero a la lista de fundadores.</p>
@@ -343,7 +341,7 @@ footer a{color:var(--bg)}
     <h2>Preguntas frecuentes</h2>
     <details><summary>¿Trabajas con empresas de fuera de Madrid?</summary><p>Sí. La consultoría es online para toda España. Si necesitas que vaya en persona, lo acordamos aparte.</p></details>
     <details><summary>¿Me vas a llevar las obras o las ventas?</summary><p>No. Te ayudo a que tú y tu equipo las hagáis mejor, para que la empresa funcione sin depender de nadie de fuera.</p></details>
-    <details><summary>¿Qué pasa si ya uso otro programa de gestión?</summary><p>Lo vemos en el diagnóstico. Vértice, nuestro software, es una opción, no una obligación: lo importante es que tengas procesos y números claros.</p></details>
+    <details><summary>¿Qué pasa si ya uso otro programa de gestión?</summary><p>No hace falta cambiarlo. Trabajamos con el programa que ya uses: lo importante es que tengas procesos y números claros.</p></details>
     <details><summary>¿Cuánto tiempo hasta ver resultados?</summary><p>La implantación dura como máximo dos semanas. El acompañamiento es de un mínimo de tres meses, que es lo que tarda un cambio en verse en los números.</p></details>
     <details><summary>¿Y si mi empresa es muy pequeña o estoy empezando?</summary><p>Empieza por la guía y el webinar, y entra en la comunidad cuando abra. La consultoría completa tiene más sentido cuando ya tienes obras en marcha.</p></details>
   </div>
