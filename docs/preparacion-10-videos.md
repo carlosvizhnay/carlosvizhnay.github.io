@@ -69,8 +69,8 @@ Contesta en notas de voz, sin preparar nada. Con una anécdota por vídeo ya se 
 
 | Sesión | Vídeos | Duración aproximada |
 |---|---|---|
-| A (día 2) | 1, 2, 3, 4 y 5, más los reels 1–15 | 5–6 h |
-| B (día 3) | 6, 7, 8, 9 y 10, más los reels 16–30 | 5–6 h |
+| A (mar 29 dic) | 1, 3, 6, 2 y 9, con sus reels | 5–6 h |
+| B (mié 30 dic) | 4, 7, 8, 5 y 10, con sus reels | 5–6 h |
 
 **Preparar:** micrófono de solapa cargado, móvil o cámara en trípode, espacio libre en la memoria, agua, cinco camisas o polos por sesión y esta hoja impresa.
 
@@ -192,7 +192,7 @@ Contesta en notas de voz, sin preparar nada. Con una anécdota por vídeo ya se 
 
 ## 4. Publicación: título y descripción para copiar
 
-Uno al día, del día 4 al 13, en este orden y con sus tres reels. No publiques el vídeo 1 hasta que la guía esté terminada y alguien conteste el WhatsApp: desde ese día habrá gente pidiéndola.
+Martes, jueves y domingo, desde el jueves 31 de diciembre, en este orden: 1, 3, 6, 2, 9, 4, 7, 8, 5, 10. No publiques el vídeo 1 hasta que la guía esté terminada y alguien conteste el WhatsApp: desde ese día habrá gente pidiéndola.
 
 ### Vídeo 1
 

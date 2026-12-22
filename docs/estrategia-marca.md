@@ -93,10 +93,10 @@ Formato: **online para toda España**; presencial con desplazamiento a acordar y
 ## 6. Contenido y marca personal
 
 - **Redes:** todas (YouTube, Instagram, TikTok, LinkedIn, Facebook…).
-- **Ritmo:** **1 YouTube al día, 3 reels al día, máximas historias** + **reels de prueba** de Instagram para testear ganchos con no seguidores.
+- **Ritmo:** **3 YouTube por semana (martes, jueves y domingo), 2 reels al día, 5–8 historias al día** + **reels de prueba** de Instagram para testear ganchos con no seguidores.
 - **Siempre sales tú** a cámara, a partir de contenido pregrabado.
-- **Sistema de producción:** 1 sesión de grabación a la semana (3–4 h), **siempre en la oficina y con el mismo encuadre**; la obra sale como imágenes de apoyo grabadas con el móvil en las visitas → 7 vídeos largos → el equipo de marketing saca 3 reels por vídeo, historias y posts de LinkedIn.
-- Regla: si no se llega, bajar a 3 YouTube/semana antes que bajar calidad.
+- **Sistema de producción:** 2 sesiones de grabación al principio de cada mes y una corta a mitad, **siempre en la oficina y con el mismo encuadre**; la obra sale como imágenes de apoyo grabadas con el móvil en las visitas → 12 vídeos largos al mes con 3 reels grabados cada uno → el equipo de marketing saca recortes, historias y posts de LinkedIn.
+- Regla: si no se llega, bajar a 2 YouTube/semana antes que bajar calidad.
 - **Fotos:** sesión sencilla en una obra de Solaso (casco, planos, equipo) hecha por tu equipo.
 
 ## 7. Web y embudo técnico

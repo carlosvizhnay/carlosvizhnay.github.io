@@ -15,7 +15,7 @@ Reels de los vídeos 1 a 10 (30 reels) y sistema de historias para los 30 días.
 
 ## Vídeo 1 · De ayudante de obra a dueño de mi empresa de reformas
 
-**Se publica el día 4.**
+**Desde el día 4 (jue 31 dic).**
 
 ### Reel 1 · Hace 7 años cargaba sacos
 
@@ -43,7 +43,7 @@ Reels de los vídeos 1 a 10 (30 reels) y sistema de historias para los 30 días.
 
 ## Vídeo 2 · Por qué tu empresa de reformas tiene meses vacíos
 
-**Se publica el día 5.**
+**Desde el día 11 (jue 7 ene).**
 
 ### Reel 4 · El boca a boca te está frenando
 
@@ -71,7 +71,7 @@ Reels de los vídeos 1 a 10 (30 reels) y sistema de historias para los 30 días.
 
 ## Vídeo 3 · Te piden presupuesto y desaparecen
 
-**Se publica el día 6.**
+**Desde el día 7 (dom 3 ene).**
 
 ### Reel 7 · Deja de mandar presupuestos por correo
 
@@ -99,7 +99,7 @@ Reels de los vídeos 1 a 10 (30 reels) y sistema de historias para los 30 días.
 
 ## Vídeo 4 · Los extras que no cobras
 
-**Se publica el día 7.**
+**Desde el día 16 (mar 12 ene).**
 
 ### Reel 10 · «Ya que estáis…»
 
@@ -127,7 +127,7 @@ Reels de los vídeos 1 a 10 (30 reels) y sistema de historias para los 30 días.
 
 ## Vídeo 5 · Así planifico una reforma integral de 50.000 €
 
-**Se publica el día 8.**
+**Desde el día 23 (mar 19 ene).**
 
 ### Reel 13 · El orden de los gremios
 
@@ -155,7 +155,7 @@ Reels de los vídeos 1 a 10 (30 reels) y sistema de historias para los 30 días.
 
 ## Vídeo 6 · Cómo sé lo que gano en cada obra
 
-**Se publica el día 9.**
+**Desde el día 9 (mar 5 ene).**
 
 ### Reel 16 · Los 4 números que miro cada semana
 
@@ -183,7 +183,7 @@ Reels de los vídeos 1 a 10 (30 reels) y sistema de historias para los 30 días.
 
 ## Vídeo 7 · 5 señales de que tu empresa depende demasiado de ti
 
-**Se publica el día 10.**
+**Desde el día 18 (jue 14 ene).**
 
 ### Reel 19 · No tienes una empresa, tienes un autoempleo
 
@@ -211,7 +211,7 @@ Reels de los vídeos 1 a 10 (30 reels) y sistema de historias para los 30 días.
 
 ## Vídeo 8 · El presupuesto con el que pierdes dinero
 
-**Se publica el día 11.**
+**Desde el día 21 (dom 17 ene).**
 
 ### Reel 22 · Las partidas que casi todos olvidan
 
@@ -239,7 +239,7 @@ Reels de los vídeos 1 a 10 (30 reels) y sistema de historias para los 30 días.
 
 ## Vídeo 9 · Tienes obras, pero no dinero en la cuenta
 
-**Se publica el día 12.**
+**Desde el día 14 (dom 10 ene).**
 
 ### Reel 25 · Agenda llena, cuenta vacía
 
@@ -267,7 +267,7 @@ Reels de los vídeos 1 a 10 (30 reels) y sistema de historias para los 30 días.
 
 ## Vídeo 10 · Si hoy montara mi empresa desde cero
 
-**Se publica el día 13.**
+**Desde el día 25 (jue 21 ene).**
 
 ### Reel 28 · Ser buen oficial no te hace buen empresario
 
