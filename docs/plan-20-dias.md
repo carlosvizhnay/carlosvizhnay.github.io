@@ -3,6 +3,8 @@
 **Objetivo único:** cerrar el **primer cliente de consultoría (desde 1.500 €)** antes del día 20.
 Todo lo demás (comunidad, software, banner) ayuda, pero no es la prioridad.
 
+**Canal:** solo contenido orgánico (sin prospección en frío).
+
 **Regla:** Carlos ejecuta, Claude prepara guiones, textos y páginas. Cada tarea tiene un responsable y un día.
 
 ---
@@ -15,7 +17,7 @@ Todo lo demás (comunidad, software, banner) ayuda, pero no es la prioridad.
 | 2 | Revisar la guía y añadir 2–3 ejemplos reales de obras de Solaso (sin nombres de clientes). Dar **número de WhatsApp** para la web. | Guiones de los vídeos 2–7. Banner con la foto. |
 | 3 | **Día de grabación:** vídeos 2–7 (3–4 h, en obra y oficina). | Conectar formularios de la web. |
 | 4–5 | El equipo de marketing edita: 1 YouTube/día + 3 reels/día. Subir banner y descripción. Publicar vídeo 1. | Plantilla de la reunión de escucha (preguntas). |
-| 6–7 | Publicar a diario. **Escribir a 20 contactos del sector** de tu agenda (proveedores, gremios, colegas) contándoles lo que haces. | Mensaje tipo para esos 20 contactos. |
+| 6–7 | Publicar a diario. **Contestar cada comentario y cada mensaje** el mismo día: de ahí salen las primeras llamadas. | Respuestas tipo para comentarios y mensajes. |
 
 ## Semana 2 (días 8–14): web, Skool y primeras llamadas
 
@@ -24,7 +26,7 @@ Todo lo demás (comunidad, software, banner) ayuda, pero no es la prioridad.
 | 8 | Aprobar la web y unir los cambios en GitHub → web online. | Ajustes finales de la web. |
 | 9 | Crear la cuenta de Skool (comunidad cerrada, lista de fundadores). | Textos de Skool y temario de módulos. |
 | 10 | Anunciar el webinar en todas las redes. Fecha: día 17. | Guion del webinar y página de registro. |
-| 11–14 | Publicar a diario. **Hacer las primeras reuniones de escucha** con quien rellene el diagnóstico o responda de los 20 contactos. | Plantilla de diagnóstico y propuesta comercial. |
+| 11–14 | Publicar a diario. **Hacer las primeras reuniones de escucha** con quien rellene el diagnóstico o escriba por redes. | Plantilla de diagnóstico y propuesta comercial. |
 
 ## Semana 3 (días 15–20): webinar y cierre
 
@@ -48,6 +50,6 @@ Se empieza por **captación y cierre**, porque es lo que da dinero rápido y ret
 
 ## Pendientes de Carlos
 
-- [ ] Número de WhatsApp para la web.
+- [x] Número de WhatsApp para la web.
 - [ ] Foto en la oficina (horizontal, tú a un lado, luz natural).
 - [ ] Grabar el vídeo 1.
