@@ -47,6 +47,7 @@ Para grabar los seis en **una sola sesión en la oficina** (3–4 h). Cada víde
 2. **Un canal que se pueda encender y apagar.** En nuestro caso, anuncios de pago. Si necesito más contactos, subo; si estoy lleno, bajo.
 3. **Un filtro antes de la visita.** No todos los contactos valen: unas preguntas por teléfono o formulario ahorran muchas visitas perdidas. **[TU EJEMPLO: una pregunta que hacéis siempre antes de ir a ver una obra]**
 4. **Contestar rápido.** El que contesta primero suele hacer la visita.
+5. **Es una habilidad, y se delega.** Tuviste que aprender a conseguir clientes; cuando ya sabes cómo funciona, lo puede llevar otra persona.
 
 **Cierre (6:00–7:00)**
 

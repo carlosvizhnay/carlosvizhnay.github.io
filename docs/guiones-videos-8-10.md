@@ -96,7 +96,7 @@ Puedes dibujar en una hoja o pizarra dos líneas, lo que entra y lo que sale, pa
 
 **Los seis pasos, en orden (1:30–8:00)**
 
-1. **Los papeles, con un buen gestor.** Alta, seguros y lo que haga falta para contratar y subcontratar. Pregunta antes de empezar, no cuando llega el problema.
+1. **Los papeles, con un buen gestor.** Alta, seguros y lo que haga falta para contratar y subcontratar. Pregunta antes de empezar, no cuando llega el problema. **Tu ejemplo:** en tu primera obra, un local para una óptica, el dinero se fue en impuestos por estar mal colocado fiscalmente.
 2. **Saber cuánto me cuesta abrir cada día.** Sueldos, furgoneta, seguros, herramienta y mi propio sueldo. Sin ese número no sabes poner precios.
 3. **Elegir un tipo de obra y una zona.** Mejor ser conocido por algo concreto que hacer de todo en todas partes. **[TU EJEMPLO: qué obras cogías al principio y cuáles no volverías a coger]**
 4. **Buscar clientes desde el primer día.** Fotos de cada obra, pedir reseñas y no depender solo de conocidos.

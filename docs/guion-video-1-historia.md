@@ -28,9 +28,15 @@
 
 Cuéntalos sin miedo: esto es lo que hace que la gente confíe en ti.
 
-1. **Empezar de cero sin clientes.** Dependía del boca a boca y había meses vacíos. **[TU EJEMPLO]**
-2. **Cerrar pocas obras.** Hacía presupuestos y muchos no se firmaban. **[TU EJEMPLO]**
-3. **Gestionar con papel y Excel.** No sabía lo que ganaba de verdad en cada obra hasta que terminaba. Me pasó **en mi primera obra**: perdí dinero sin darme cuenta. **[FALTA: qué obra era y en qué se fue el dinero]**
+1. **No mirar los impuestos.** Es el momento más fuerte del vídeo: va primero y despacio.
+
+> «Mi primera obra fue un local para una óptica. Hice el trabajo, cobré… y el dinero se me fue en impuestos. No fue por trabajar mal: fue porque fiscalmente estaba mal colocado y no lo sabía. Desde entonces lo tengo claro: antes de coger una obra, siéntate con un buen gestor.»
+
+2. **Creer que los clientes llegan solos.**
+
+> «Conseguir clientes no me salía solo. Es una habilidad y la tuve que aprender, igual que aprendí a poner Pladur. La buena noticia es que, cuando ya sabes cómo funciona, lo puedes delegar sin problema.»
+
+3. **Gestionar con papel y Excel.** No sabía lo que ganaba de verdad en cada obra hasta que terminaba.
 
 ## 5:30 – 8:30 · Lo que cambiamos
 
@@ -53,8 +59,8 @@ Enseña la pantalla del CRM o del ERP si puedes, sin datos de clientes.
 ## Reels que salen de este vídeo
 
 1. «Empecé de ayudante de Pladur. Hoy tengo mi empresa de reformas.» (gancho 0:00)
-2. «El error que más dinero me costó como empresario de reformas.» (error 3)
-3. «Por qué tu empresa de reformas tiene meses vacíos.» (error 1)
+2. «El error que más dinero me costó como empresario de reformas.» (error 1)
+3. «Por qué tu empresa de reformas tiene meses vacíos.» (error 2)
 4. «Los 5 pasos que cambiaron mi empresa.» (5:30)
 5. «Deja el Excel: así controlamos el margen de cada obra.» (sistema)
 

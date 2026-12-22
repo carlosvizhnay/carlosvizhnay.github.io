@@ -27,11 +27,11 @@ Reels de los vídeos 1 a 10 (30 reels) y sistema de historias para los 30 días.
 
 ### Reel 2 · El error que más dinero me costó
 
-> El error que más dinero me costó no fue en la obra. Fue en la mesa.
+> En mi primera obra se me fue el dinero, y no fue por trabajar mal.
 >
-> Llevaba las cuentas con papel y Excel, y no sabía lo que ganaba hasta terminar. En mi primera obra perdí dinero sin darme cuenta.
+> Era un local para una óptica. Se me fue en impuestos, porque fiscalmente estaba mal colocado y no lo sabía.
 >
-> Si haces cuentas al final, ya no puedes arreglar nada.
+> Antes de coger una obra, siéntate con un buen gestor. Es más barato que aprenderlo como yo.
 
 ### Reel 3 · Los 5 pasos que cambiaron mi empresa
 

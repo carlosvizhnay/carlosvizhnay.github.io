@@ -11,7 +11,7 @@ Contesta en notas de voz, sin preparar nada. Con una anécdota por vídeo ya se 
 - [x] ¿Cuál fue tu primer trabajo en la obra y qué hacías?
 - [x] ¿Qué cambió al pasar a oficial?
 - [x] ¿Qué día o qué motivo te hizo montar la empresa?
-- [ ] ¿En qué obra perdiste margen sin darte cuenta? La primera; falta saber qué obra era y en qué se fue el dinero.
+- [x] ¿En qué obra perdiste margen sin darte cuenta?
 
 **Vídeo 2**
 
@@ -90,8 +90,8 @@ Contesta en notas de voz, sin preparar nada. Con una anécdota por vídeo ya se 
 ### 1 · De ayudante de obra a dueño de mi empresa de reformas (lo que nadie te cuenta)
 
 1. De dónde vengo: ayudante, oficial, dueño
-2. Error 1: empezar sin clientes
-3. Error 2: cerrar pocas obras
+2. Error 1: los impuestos de la primera obra (la óptica)
+3. Error 2: creer que los clientes llegan solos
 4. Error 3: papel y Excel
 5. Lo que cambiamos: captación, cierre, obra, sistema y margen
 
