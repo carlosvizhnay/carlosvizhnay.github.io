@@ -1,6 +1,6 @@
 # Los 7 sitios por donde se escapa el margen en una obra
 
-**Guía gratuita de Carlos Vizhnay · Fundador de Grupo Solaso**
+**Guía gratuita de Carlos Vizhñay · Fundador de Grupo Solaso**
 
 > Borrador. Donde pone **[EJEMPLO SOLASO]**, Carlos añade un caso real de una obra de Grupo Solaso, sin nombres de clientes. No poner cifras que no se puedan defender.
 
@@ -173,4 +173,4 @@ En Grupo Solaso tapamos estas fugas con un sistema: plantillas, procesos y nuest
 - **Si estás empezando o quieres aprender a hacerlo tú:** apúntate al webinar gratuito y a la lista de fundadores de la comunidad.
 - **Si tu empresa ya factura y quieres que revisemos juntos tus números:** pide tu diagnóstico en **carlosvizhnay.github.io**.
 
-— Carlos Vizhnay
+— Carlos Vizhñay

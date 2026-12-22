@@ -1,4 +1,4 @@
-# Estrategia de marca personal: Carlos Vizhnay
+# Estrategia de marca personal: Carlos Vizhñay
 
 Consultoría para el sector de la construcción. Documento vivo, definido en conversación el 18/12/2026.
 
@@ -6,7 +6,7 @@ Consultoría para el sector de la construcción. Documento vivo, definido en con
 
 ## 1. Quién eres (tu historia)
 
-- **Marca:** con tu nombre, **Carlos Vizhnay**. Logo = tu cara + tu nombre siempre con la misma tipografía y colores.
+- **Marca:** con tu nombre, **Carlos Vizhñay**. Logo = tu cara + tu nombre siempre con la misma tipografía y colores.
 - **Trayectoria:** más de 7 años en el sector. Empezaste de **ayudante**, pasaste a **oficial** y hoy eres **dueño de empresa**.
 - **Tu empresa:** **Grupo Solaso**, reformas integrales.
   - ~5 personas en plantilla + subcontratas y oficios.
