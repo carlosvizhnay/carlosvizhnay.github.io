@@ -25,7 +25,7 @@ Consultoría para el sector de la construcción. Documento vivo, definido en con
 
 - **Regla:** consultoría y Vértice van separados. La web, el embudo y los precios de este documento son solo de la marca personal (comunidad y consultoría).
 - **WhatsApp:** el +34 624 28 50 63 (Cloud API) es la línea de la **marca personal**. Todo entra por ahí. Nombre visible: "Carlos Vizhñay Consultoría". Los mensajes se leen en el CRM.
-- **Vértice:** no tiene canal público propio. Se gestiona directamente con Carlos o por correo: gestión@verticepro.es.
+- **Vértice:** no tiene canal público propio. Se gestiona directamente con Carlos o por correo: gestion@verticepro.es.
 - **Pendiente:** comprobar en la OEPM que "Vértice" se puede registrar como marca para software antes de invertir en ella.
 
 ## 2. Tu método (el camino de Grupo Solaso)
