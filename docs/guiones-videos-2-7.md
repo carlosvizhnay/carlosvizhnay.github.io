@@ -1,6 +1,6 @@
 # Guiones de los vídeos 2 a 7
 
-Para grabar los seis en **un solo día** (3–4 h). Cada vídeo dura 6–10 minutos.
+Para grabar los seis en **una sola sesión en la oficina** (3–4 h). Cada vídeo dura 6–10 minutos.
 
 **Reglas para todos:**
 
@@ -10,14 +10,20 @@ Para grabar los seis en **un solo día** (3–4 h). Cada vídeo dura 6–10 minu
 - No se vende ningún programa. Puedes enseñar tu pantalla como ejemplo de cómo lo llevas tú, sin datos de clientes.
 - Cada vídeo termina con **una sola** llamada a la acción.
 
-**Orden de grabación recomendado:** primero los de obra (4 y 5), con luz de día; después los de oficina (2, 3, 6 y 7). Cámbiate de camiseta o camisa entre vídeos para que no parezcan grabados el mismo día.
+**Dónde se graba: todo en la oficina.** Es una consultoría y quien te contrata es el dueño de una empresa: tiene que verte como empresario con sistema. Un solo sitio fijo, siempre el mismo encuadre, para que se te reconozca y para poder grabar los seis vídeos seguidos sin desplazarte.
+
+- **Encuadre:** tú sentado o de pie, a un lado del plano, con la oficina detrás (mesa, pantalla, planos o muestras de material a la vista). Luz de ventana de frente o de lado, nunca detrás.
+- **Sonido:** micrófono de solapa. En una oficina vacía hay eco; se nota más que la imagen.
+- **Ropa:** cámbiate de camisa o polo entre vídeos para que no parezcan grabados el mismo día.
+
+**La obra sale como imágenes de apoyo, sin hablar.** Es la prueba de que vienes del oficio. Cada vez que visites una obra de Solaso, graba con el móvil en horizontal 10–15 clips de 10 segundos: el equipo trabajando, una estancia antes y después, material llegando, tú revisando un plano con un oficial. Sin caras de clientes ni direcciones. El equipo de marketing los monta encima de tu voz.
 
 | Vídeo | Tema | Paso del método | Dónde | Llamada a la acción |
 |---|---|---|---|---|
 | 2 | Meses vacíos | 1 · Captación | Oficina | Guía |
 | 3 | Presupuestos que no se firman | 2 · Cierre | Oficina | Guía |
-| 4 | Los extras que no cobras | 5 · Margen | Obra | Guía |
-| 5 | Cómo planifico una reforma integral | 3 · Gestión de obra | Obra | Guía |
+| 4 | Los extras que no cobras | 5 · Margen | Oficina | Guía |
+| 5 | Cómo planifico una reforma integral | 3 · Gestión de obra | Oficina | Guía |
 | 6 | Saber lo que ganas en cada obra | 4 · Sistema | Oficina | Diagnóstico |
 | 7 | Tu empresa depende de ti | Todo | Oficina | Diagnóstico |
 
@@ -79,7 +85,7 @@ Para grabar los seis en **un solo día** (3–4 h). Cada vídeo dura 6–10 minu
 
 ---
 
-## Vídeo 4: «Los extras que no cobras» (en obra)
+## Vídeo 4: «Los extras que no cobras»
 
 **Gancho (0:00–0:20)**
 
@@ -105,19 +111,19 @@ Para grabar los seis en **un solo día** (3–4 h). Cada vídeo dura 6–10 minu
 
 **Reels:** «"Ya que estáis…": la frase más cara de una reforma.» · «Tus operarios no deben aceptar cambios.» · «Cómo cobrar un extra sin discutir con el cliente.»
 
-**Título:** «Los extras que no cobras se están comiendo tu margen» · **Miniatura:** tú en obra señalando una pared, texto «¿Y ESTO QUIÉN LO PAGA?».
+**Título:** «Los extras que no cobras se están comiendo tu margen» · **Miniatura:** tú en la oficina con un presupuesto en la mano, texto «¿Y ESTO QUIÉN LO PAGA?».
 
 ---
 
-## Vídeo 5: «Cómo planifico una reforma integral de 50.000 €» (en obra)
+## Vídeo 5: «Cómo planifico una reforma integral de 50.000 €»
 
 **Gancho (0:00–0:20)**
 
 > «Una reforma integral son más de diez gremios pasando por el mismo piso. Si no la planificas, se pisan, se esperan y la obra se alarga. Te enseño cómo la organizo yo.»
 
-**Recorrido por la obra (0:20–6:30)**
+**Con el calendario delante (0:20–6:30)**
 
-Graba andando por una obra real y explica en qué fase está.
+Enseña en pantalla o en papel el calendario de una obra real, sin datos del cliente, y ve fase por fase. Aquí es donde más imágenes de apoyo de obra se montan.
 
 1. **Antes de empezar:** calendario por fases con fechas, y qué tiene que estar decidido por el cliente antes de cada fase (azulejos, sanitarios, cocina). **[TU EJEMPLO: una decisión del cliente que retrasó una obra]**
 2. **Material:** se pide por fases y con antelación, no cuando falta.
@@ -131,7 +137,7 @@ Graba andando por una obra real y explica en qué fase está.
 
 **Reels:** «El orden de los gremios en una reforma integral.» · «La fecha que pongo en todos mis contratos.» · «Por qué tu obra se alarga.»
 
-**Título:** «Así planifico una reforma integral de 50.000 € para que no se alargue» · **Miniatura:** tú en obra con un plano o el calendario, texto «REFORMA EN PLAZO».
+**Título:** «Así planifico una reforma integral de 50.000 € para que no se alargue» · **Miniatura:** tú en la oficina con el calendario de obra detrás, texto «REFORMA EN PLAZO».
 
 ---
 

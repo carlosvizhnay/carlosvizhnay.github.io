@@ -95,7 +95,7 @@ Formato: **online para toda España**; presencial con desplazamiento a acordar y
 - **Redes:** todas (YouTube, Instagram, TikTok, LinkedIn, Facebook…).
 - **Ritmo:** **1 YouTube al día, 3 reels al día, máximas historias** + **reels de prueba** de Instagram para testear ganchos con no seguidores.
 - **Siempre sales tú** a cámara, a partir de contenido pregrabado.
-- **Sistema de producción:** 1 día de grabación a la semana (3–4 h, en obra/oficina de Solaso) → 7 vídeos largos → el equipo de marketing saca 3 reels por vídeo, historias y posts de LinkedIn.
+- **Sistema de producción:** 1 sesión de grabación a la semana (3–4 h), **siempre en la oficina y con el mismo encuadre**; la obra sale como imágenes de apoyo grabadas con el móvil en las visitas → 7 vídeos largos → el equipo de marketing saca 3 reels por vídeo, historias y posts de LinkedIn.
 - Regla: si no se llega, bajar a 3 YouTube/semana antes que bajar calidad.
 - **Fotos:** sesión sencilla en una obra de Solaso (casco, planos, equipo) hecha por tu equipo.
 
@@ -115,6 +115,25 @@ Formato: **online para toda España**; presencial con desplazamiento a acordar y
 | Objetivo | 2 | ~6 | ~9.000 € | ~108.000 € |
 
 Sin contar comunidad ni marketing (p. ej. 50 miembros × 47 € ≈ 2.350 €/mes).
+
+### Meta: 20.000 €/mes
+
+Cálculo orientativo, no una garantía:
+
+| Fuente | Cuenta | Al mes |
+|---|---|---|
+| Consultoría | 9 clientes activos × 1.800 € de media | 16.200 € |
+| Comunidad | 60 miembros × 47 € | 2.820 € |
+| Diagnósticos | 3 × 400 € | 1.200 € |
+| **Total** | | **≈ 20.200 €** |
+
+Lo que tiene que pasar:
+
+1. **Cerrar 2 clientes nuevos al mes** de forma estable.
+2. **Que se queden 5 meses o más**, no solo los 3 de mínimo. Con 2 entradas al mes y 3 meses de permanencia nunca hay más de 6 a la vez (≈ 9.000 €).
+3. **Subir la media por cliente** de 1.500 a unos 1.800–2.000 €. Propuesta a decidir juntos cuando haya 3 clientes firmados.
+
+Con ese ritmo, la meta queda a unos **6–8 meses** del primer cliente. Capacidad: 9 clientes a unas 6–8 h al mes cada uno son 55–70 h, asumible con la dedicación prevista.
 
 - **Dedicación:** más de 8 h/día, lunes a sábado si hace falta.
 - **Plazo:** empezar a facturar en un máximo de **20 días**.
