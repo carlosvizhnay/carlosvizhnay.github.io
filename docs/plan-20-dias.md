@@ -5,6 +5,11 @@ Todo lo demás (comunidad, banner) ayuda, pero no es la prioridad.
 
 **Canal:** solo contenido orgánico (sin prospección en frío).
 
+**Web:** en pausa. Se rediseña más adelante para que funcione y se vea bien; no se publica hasta entonces. Mientras tanto, los enlaces de las descripciones van directos al WhatsApp de la marca:
+
+- Guía: `https://wa.me/34624285063?text=Hola%20Carlos%2C%20quiero%20la%20gu%C3%ADa%20de%20las%207%20fugas%20de%20margen`
+- Diagnóstico: `https://wa.me/34624285063?text=Hola%20Carlos%2C%20quiero%20un%20diagn%C3%B3stico%20de%20mi%20empresa`
+
 **Regla:** Carlos ejecuta, Claude prepara guiones, textos y páginas. Cada tarea tiene un responsable y un día.
 
 ---
@@ -23,7 +28,7 @@ Todo lo demás (comunidad, banner) ayuda, pero no es la prioridad.
 
 | Día | Carlos | Claude |
 |---|---|---|
-| 8 | Aprobar la web y unir los cambios en GitHub → web online. | Ajustes finales de la web. |
+| 8 | Sesión de diseño de la web con Claude (cuando Carlos diga). | Rediseño de la web. |
 | 9 | Crear la cuenta de Skool (comunidad cerrada, lista de fundadores). | Textos de Skool y temario de módulos. |
 | 10 | Anunciar el webinar en todas las redes. Fecha: día 17. | Guion del webinar y página de registro. |
 | 11–14 | Publicar a diario. **Hacer las primeras reuniones de escucha** con quien rellene el diagnóstico o escriba por redes. | Plantilla de diagnóstico y propuesta comercial. |
@@ -51,5 +56,6 @@ Se empieza por **captación y cierre**, porque es lo que da dinero rápido y ret
 ## Pendientes de Carlos
 
 - [x] Número de WhatsApp para la web.
+- [ ] Cambiar el nombre visible del WhatsApp en Meta a «Carlos Vizhñay Consultoría».
 - [ ] Foto en la oficina (horizontal, tú a un lado, luz natural).
 - [ ] Grabar el vídeo 1.
