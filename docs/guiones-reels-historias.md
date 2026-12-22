@@ -73,13 +73,13 @@ Reels de los vídeos 1 a 10 (30 reels) y sistema de historias para los 30 días.
 
 **Desde el día 7 (dom 3 ene).**
 
-### Reel 7 · Deja de mandar presupuestos por correo
+### Reel 7 · Deja de mandar presupuestos en PDF
 
-> Deja de mandar los presupuestos por correo y esperar.
+> Deja de mandar los presupuestos en PDF.
 >
-> El cliente abre el PDF, va a la última página y compara un número con otro número.
+> El cliente va a la última página, compara un número con otro, y tú no sabes ni si lo ha abierto.
 >
-> Preséntalo tú: qué incluye, qué no y por qué cuesta eso.
+> Yo lo mando por WhatsApp en un documento web: veo si lo ha abierto y qué ha mirado. Así, cuando llamo, sé de qué hablar.
 
 ### Reel 8 · Las 4 preguntas que hago en cada visita
 

@@ -78,7 +78,7 @@ El número del vídeo es el de su guion. No salen en orden: van antes los temas 
 | 4 | jue 31 dic | De ayudante de Pladur a dueño | Recorte del vídeo 1 | Encuesta: ¿empezaste de ayudante o directamente con tu empresa? |
 | 5 | vie 1 ene | El error que más dinero me costó | Recorte del vídeo 1 | Encuesta: ¿cierras el precio por escrito con tus gremios? Sí / No |
 | 6 | sáb 2 ene | Los 5 pasos que cambiaron mi empresa | Recorte del vídeo 1 | Encuesta: ¿apuntas las horas por obra? Sí / No |
-| 7 | dom 3 ene | Deja de mandar presupuestos por correo | Las 4 preguntas que hago en cada visita | Encuesta: ¿vuelves a llamar después de mandar un presupuesto? Siempre / A veces |
+| 7 | dom 3 ene | Deja de mandar presupuestos en PDF | Las 4 preguntas que hago en cada visita | Encuesta: ¿vuelves a llamar después de mandar un presupuesto? Siempre / A veces |
 | 8 | lun 4 ene | No te dicen que no: te dejan de contestar | Recorte del vídeo 3 | Pregunta: ¿qué es lo que más te cuesta en una visita? |
 | 9 | mar 5 ene | Los 4 números que miro cada semana | Hacer cuentas al final ya es tarde | Encuesta: ¿sabes hoy cuánto ganas en la obra que tienes en marcha? Sí / No |
 | 10 | mié 6 ene | Creía que ganaba dinero en esa obra | Recorte del vídeo 6 | Encuesta: ¿has probado los anuncios? Sí / No |

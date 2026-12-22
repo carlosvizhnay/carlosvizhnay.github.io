@@ -21,7 +21,7 @@ Contesta en notas de voz, sin preparar nada. Con una anécdota por vídeo ya se 
 
 **Vídeo 3**
 
-- [ ] ¿Cómo presentáis hoy un presupuesto?
+- [x] ¿Cómo presentáis hoy un presupuesto?
 - [ ] ¿Qué pregunta en una visita te cambió el presupuesto?
 - [ ] ¿Qué obra se firmó gracias a insistir?
 
@@ -109,7 +109,7 @@ Contesta en notas de voz, sin preparar nada. Con una anécdota por vídeo ya se 
 
 ### 3 · Te piden presupuesto y desaparecen: los 3 fallos que cometía
 
-1. Mandar el PDF y esperar
+1. Mandar un PDF y esperar a ciegas → documento web por WhatsApp
 2. No preguntar en la visita: plazo, presupuesto, quién decide, cuántas empresas
 3. No hacer seguimiento
 4. El cliente compra confianza
