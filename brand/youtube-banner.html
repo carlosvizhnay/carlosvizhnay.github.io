@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Banner YouTube · Carlos Vizhñay</title>
+<!-- Variantes: añade ?v=a, ?v=b o ?v=c a la URL -->
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{width:2560px;height:1440px;overflow:hidden}
+body{font-family:"Schibsted Grotesk",system-ui,sans-serif;position:relative}
+.safe{position:absolute;left:547px;top:540px;width:1466px;height:360px;display:flex;flex-direction:column;justify-content:center}
+.name{font-weight:700;font-size:38px;letter-spacing:.3px}
+h1{font-weight:800;font-size:84px;line-height:1.03;letter-spacing:-1.5px;margin-top:14px}
+.sub{font-weight:500;font-size:34px;margin-top:22px}
+svg.art{position:absolute}
+
+/* A · Blanco con plano técnico */
+.a{background:#f7f5f2;color:#141210}
+.a .grid{position:absolute;inset:0;background-image:linear-gradient(#e4dfd8 2px,transparent 2px),linear-gradient(90deg,#e4dfd8 2px,transparent 2px);background-size:80px 80px}
+.a .bar{position:absolute;left:507px;top:560px;width:12px;height:320px;background:#c8371e}
+.a .name{color:#c8371e}.a .sub{color:#4a443e}.a .sub b{color:#141210}
+
+/* B · Plano azul (blueprint) */
+.b{background:#163a5f;color:#fff}
+.b .grid{position:absolute;inset:0;background-image:linear-gradient(#ffffff14 2px,transparent 2px),linear-gradient(90deg,#ffffff14 2px,transparent 2px),linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:200px 200px,200px 200px,40px 40px,40px 40px}
+.b .name{color:#ffb8a8}.b .sub{color:#cfdbe8}.b .sub b{color:#fff}
+
+/* C · Piedra y ladrillo partido */
+.c{background:#e7e4df;color:#141210}
+.c .field{position:absolute;top:0;bottom:0;left:1900px;right:0;background:#c8371e}
+.c .name{color:#c8371e}.c .sub{color:#4a443e}.c .sub b{color:#141210}
+</style>
+</head>
+<body>
+<div id="bg"></div>
+<svg class="art" id="art"></svg>
+<div class="bar" id="bar"></div>
+<div class="safe">
+  <div class="name">Carlos Vizhñay · Fundador de Grupo Solaso</div>
+  <h1>Consultoría para empresas<br>de reformas y construcción</h1>
+  <div class="sub">Te ayudo a <b>conseguir clientes</b>, <b>cerrar más obras</b> y <b>controlar tu margen</b>.</div>
+</div>
+<script>
+{
+const v = new URLSearchParams(location.search).get('v') || 'a';
+document.body.className = v;
+const bg = document.getElementById('bg'), art = document.getElementById('art'), bar = document.getElementById('bar');
+if (v !== 'a') bar.remove();
+
+// Floor plan of a flat (reform drawing), drawn in a 900x700 box
+const plan = (stroke, w) => `
+  <g fill="none" stroke="${stroke}" stroke-width="${w}" stroke-linejoin="round">
+    <rect x="20" y="20" width="860" height="660"/>
+    <line x1="420" y1="20" x2="420" y2="300"/><line x1="420" y1="380" x2="420" y2="680"/>
+    <line x1="20" y1="360" x2="300" y2="360"/><line x1="360" y1="360" x2="420" y2="360"/>
+    <line x1="420" y1="420" x2="640" y2="420"/><line x1="700" y1="420" x2="880" y2="420"/>
+    <line x1="640" y1="420" x2="640" y2="680"/>
+    <path d="M300 360 A60 60 0 0 1 360 300"/>
+    <path d="M640 420 A60 60 0 0 0 700 480"/>
+    <rect x="480" y="60" width="160" height="90" rx="8"/>
+    <rect x="60" y="440" width="200" height="120" rx="10"/>
+    <rect x="700" y="500" width="140" height="70" rx="30"/>
+    <circle cx="760" cy="620" r="26"/>
+    <line x1="20" y1="720" x2="880" y2="720" stroke-dasharray="10 8"/>
+    <line x1="920" y1="20" x2="920" y2="680" stroke-dasharray="10 8"/>
+  </g>`;
+const label = (fill, size) => `<g fill="${fill}" font-family="Schibsted Grotesk" font-size="${size}" font-weight="700">
+    <text x="190" y="200">SALÓN</text><text x="560" y="250">COCINA</text><text x="100" y="620">DORMITORIO</text><text x="690" y="460" font-size="${size*0.8}">BAÑO</text>
+    <text x="410" y="760" font-weight="500">8,60 m</text><text x="960" y="360" font-weight="500">6,60 m</text></g>`;
+
+if (v === 'a') {
+  bg.className = 'grid';
+  art.setAttribute('style','left:1930px;top:520px');
+  art.setAttribute('width','760'); art.setAttribute('height','624'); art.setAttribute('viewBox','0 0 1000 820');
+  art.innerHTML = plan('#c8371e', 6) + label('#c8371e', 30);
+  art.style.opacity = .9;
+}
+if (v === 'b') {
+  bg.className = 'grid';
+  art.setAttribute('style','left:1930px;top:520px');
+  art.setAttribute('width','760'); art.setAttribute('height','624'); art.setAttribute('viewBox','0 0 1000 820');
+  art.innerHTML = plan('#ffffff', 5) + label('#ffffff', 30);
+  art.style.opacity = .55;
+}
+if (v === 'c') {
+  bg.className = 'field';
+  art.setAttribute('style','left:1990px;top:540px');
+  art.setAttribute('width','640'); art.setAttribute('height','525'); art.setAttribute('viewBox','0 0 1000 820');
+  art.innerHTML = plan('#ffffff', 6) + label('#ffffff', 30);
+  art.style.opacity = .8;
+}
+}
+</script>
+</body>
+</html>
