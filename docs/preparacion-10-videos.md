@@ -22,8 +22,8 @@ Contesta en notas de voz, sin preparar nada. Con una anécdota por vídeo ya se 
 **Vídeo 3**
 
 - [x] ¿Cómo presentáis hoy un presupuesto?
-- [ ] ¿Qué pregunta en una visita te cambió el presupuesto?
-- [ ] ¿Qué obra se firmó gracias a insistir?
+- [x] ¿Qué preguntas siempre en la primera visita?
+- [x] ¿Cómo haces el seguimiento?
 
 **Vídeo 4**
 
@@ -110,8 +110,8 @@ Contesta en notas de voz, sin preparar nada. Con una anécdota por vídeo ya se 
 ### 3 · Te piden presupuesto y desaparecen: los 3 fallos que cometía
 
 1. Mandar un PDF y esperar a ciegas → documento web por WhatsApp
-2. No preguntar en la visita: plazo, presupuesto, quién decide, cuántas empresas
-3. No hacer seguimiento
+2. No preguntar en la visita: qué, cómo, cuándo y con qué presupuesto
+3. No hacer seguimiento → el CRM te dice a quién llamar
 4. El cliente compra confianza
 
 **Cierre:** Guía

@@ -72,8 +72,13 @@ Para grabar los seis en **una sola sesión en la oficina** (3–4 h). Cada víde
    > «Yo no mando el presupuesto en PDF. Se lo mando al cliente por WhatsApp, pero es un documento web: lo abre en el móvil, y yo puedo ver si lo ha abierto y qué ha mirado. Si se ha parado en la cocina, ya sé de qué tenemos que hablar cuando le llame.»
 
    Enséñalo en pantalla con un presupuesto de prueba, sin datos de clientes. No digas qué programa es ni lo vendas: la idea es no quedarse a ciegas.
-2. **No preguntar en la visita.** Antes medía y me iba. Ahora pregunto: para cuándo lo quiere, qué presupuesto maneja, quién decide, con cuántas empresas está hablando. **[TU EJEMPLO: una visita en la que una pregunta te cambió el presupuesto]**
-3. **No hacer seguimiento.** La mayoría no dice que no: simplemente no contesta. Tener una fecha para volver a llamar marca la diferencia. Y si ves que ha abierto el presupuesto, ya sabes que es buen momento. **[TU EJEMPLO: una obra que se firmó gracias a insistir]**
+2. **No preguntar en la visita.** Si solo mides y te vas, presupuestas a ciegas.
+
+   > «En la primera visita necesito saberlo todo. Cuatro preguntas: qué quieres, cómo lo quieres, cuándo lo quieres hacer y qué presupuesto tienes previsto para la reforma. Con eso te preparo un presupuesto a medida, no uno cualquiera.»
+
+3. **No hacer seguimiento.** La mayoría no dice que no: simplemente no contesta. Tener una fecha para volver a llamar marca la diferencia. Y si ves que ha abierto el presupuesto, ya sabes que es buen momento.
+
+   > «Esto no lo llevo de memoria. Es la parte comercial y está en el CRM: cada cliente tiene su ficha, en qué punto está y cuándo toca volver a llamarle. Si depende de que te acuerdes, un día se te olvida.»
 
 **La idea de fondo (5:30–6:30)**
 

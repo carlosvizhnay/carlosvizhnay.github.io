@@ -85,9 +85,9 @@ Reels de los vídeos 1 a 10 (30 reels) y sistema de historias para los 30 días.
 
 > Cuatro preguntas que hago en cada visita.
 >
-> ¿Para cuándo lo quieres? ¿Qué presupuesto manejas? ¿Quién decide? ¿Con cuántas empresas estás hablando?
+> ¿Qué quieres? ¿Cómo lo quieres? ¿Cuándo lo quieres hacer? ¿Y qué presupuesto tienes previsto?
 >
-> Si no las haces, presupuestas a ciegas.
+> Con eso preparo un presupuesto a medida. Sin eso, presupuestas a ciegas.
 
 ### Reel 9 · No te dicen que no: te dejan de contestar
 
