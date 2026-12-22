@@ -136,7 +136,7 @@ Lo que tiene que pasar:
 Con ese ritmo, la meta queda a unos **6–8 meses** del primer cliente. Capacidad: 9 clientes a unas 6–8 h al mes cada uno son 55–70 h, asumible con la dedicación prevista.
 
 - **Dedicación:** más de 8 h/día, lunes a sábado si hace falta.
-- **Plazo:** empezar a facturar en un máximo de **20 días**.
+- **Plazo:** empezar a facturar en un máximo de **30 días**.
 
 ## 9. Pendientes
 

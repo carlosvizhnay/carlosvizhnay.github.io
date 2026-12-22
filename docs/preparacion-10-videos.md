@@ -1,6 +1,6 @@
 # Los 10 primeros vídeos: hoja de grabación y publicación
 
-Todo lo necesario para grabar y publicar los diez. Guiones completos: [vídeo 1](guion-video-1-historia.md) · [vídeos 2 a 7](guiones-videos-2-7.md) · [vídeos 8 a 10](guiones-videos-8-10.md).
+Todo lo necesario para grabar y publicar los diez. Guiones completos: [vídeo 1](guion-video-1-historia.md) · [vídeos 2 a 7](guiones-videos-2-7.md) · [vídeos 8 a 10](guiones-videos-8-10.md). Reels e historias: [guiones](guiones-reels-historias.md). Calendario: [plan de 30 días](plan-30-dias.md).
 
 ## 1. Antes de grabar: tus ejemplos
 
@@ -69,8 +69,8 @@ Contesta en notas de voz, sin preparar nada. Con una anécdota por vídeo ya se 
 
 | Sesión | Vídeos | Duración aproximada |
 |---|---|---|
-| A | 1, 2, 3, 4 y 5 | 3–4 h |
-| B | 6, 7, 8, 9 y 10 | 3–4 h |
+| A (día 2) | 1, 2, 3, 4 y 5, más los reels 1–15 | 5–6 h |
+| B (día 3) | 6, 7, 8, 9 y 10, más los reels 16–30 | 5–6 h |
 
 **Preparar:** micrófono de solapa cargado, móvil o cámara en trípode, espacio libre en la memoria, agua, cinco camisas o polos por sesión y esta hoja impresa.
 
@@ -81,7 +81,9 @@ Contesta en notas de voz, sin preparar nada. Con una anécdota por vídeo ya se 
 1. Prueba de 10 segundos y escucha el sonido.
 2. Graba el gancho tres veces seguidas; se elige el mejor.
 3. Graba el resto de corrido. Si te equivocas, calla dos segundos y repite la frase: se corta al editar.
-4. Graba el cierre y haz la foto de la miniatura antes de cambiarte de ropa.
+4. Graba el cierre.
+5. Gira la cámara a vertical y graba sus tres reels.
+6. Haz la foto de la miniatura antes de cambiarte de ropa.
 
 ## 3. Chuleta para tener delante
 
@@ -190,7 +192,7 @@ Contesta en notas de voz, sin preparar nada. Con una anécdota por vídeo ya se 
 
 ## 4. Publicación: título y descripción para copiar
 
-Uno al día, en este orden, con sus tres reels. No publiques el vídeo 1 hasta que la guía esté terminada y alguien conteste el WhatsApp: desde ese día habrá gente pidiéndola.
+Uno al día, del día 4 al 13, en este orden y con sus tres reels. No publiques el vídeo 1 hasta que la guía esté terminada y alguien conteste el WhatsApp: desde ese día habrá gente pidiéndola.
 
 ### Vídeo 1
 
