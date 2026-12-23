@@ -41,9 +41,26 @@
 1. **Ve el vídeo** y pulsa «Cuéntame tu caso».
 2. **WhatsApp:** le llegan cinco preguntas.
 3. **Se decide** según sus respuestas.
-4. **Reunión de escucha,** 45 minutos.
+4. **Reserva** en el calendario, solo si encaja, y **reunión de escucha,** 45 minutos.
 5. **Propuesta** con los tres paquetes y uno recomendado.
 6. **Consultoría.**
+
+### El calendario
+
+Página de reservas de Google Calendar, en la cuenta de Grupo Solaso y en el calendario «Carlos Vizhñay».
+
+| Ajuste | Valor |
+|---|---|
+| Nombre | Llamada con Carlos Vizhñay |
+| Duración | 45 minutos, con 15 libres entre llamadas |
+| Días y horas | Martes y jueves, de 17:00 a 20:00. Desde el jueves 7 de enero |
+| Antelación mínima | 24 horas |
+| Máximo al día | 3 |
+| Dónde | Google Meet |
+| Formulario | Nombre, correo y teléfono |
+| Recordatorios | 1 día antes y 1 hora antes |
+
+**El enlace no va en un botón de la web.** Se manda por WhatsApp a quien ya ha contestado las cinco preguntas y encaja. Así no se llena la agenda de particulares que buscan una reforma. Enlace corto previsto: `carlosvizhnay.pro/llamada`.
 
 ### Una sola página
 

@@ -15,7 +15,13 @@ Claro. Tengo tres programas: 30 días por 1.800 €, 8 semanas por 3.200 € y 1
 **Encaja**
 
 ```text
-Gracias, [nombre]. Por lo que me cuentas, creo que te puedo ayudar con [su problema]. El siguiente paso es una videollamada de 45 minutos, gratis. ¿Te va mejor [día y hora] o [día y hora]?
+Gracias, [nombre]. Por lo que me cuentas, creo que te puedo ayudar con [su problema]. El siguiente paso es una videollamada de 45 minutos, gratis. Elige aquí el día y la hora que mejor te vengan: [enlace de reserva]
+```
+
+**No ha reservado (al día siguiente, una sola vez)**
+
+```text
+Hola, [nombre]. ¿Encontraste hueco para la llamada? Si no te cuadra ninguno, dime qué día te viene bien y lo busco yo.
 ```
 
 **Encaja, pero no tiene prisa**
