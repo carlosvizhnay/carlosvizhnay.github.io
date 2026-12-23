@@ -38,7 +38,7 @@
 
 ## El embudo después del vídeo
 
-1. **Ve el vídeo** y pulsa «Pedir un diagnóstico».
+1. **Ve el vídeo** y pulsa «Cuéntame tu caso».
 2. **WhatsApp:** le llegan cinco preguntas.
 3. **Se decide** según sus respuestas.
 4. **Reunión de escucha,** 45 minutos.
