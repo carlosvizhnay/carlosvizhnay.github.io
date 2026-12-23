@@ -14,7 +14,7 @@
 
 **Si una semana no se llega,** se baja a 2 vídeos de YouTube. Los reels y las historias no paran.
 
-**Web:** en pausa hasta rediseñarla. Los enlaces van directos al WhatsApp de la marca:
+**Web:** `carlosvizhnay.pro`, registrada el 23/12/2026 y cerrada al público hasta tener foto, vídeo y textos legales. Mientras tanto, los enlaces van directos al WhatsApp de la marca. Al abrirla se cambian por `carlosvizhnay.pro/guia` y `carlosvizhnay.pro/diagnostico`:
 
 - Guía: `https://wa.me/34624285063?text=Hola%20Carlos%2C%20quiero%20la%20gu%C3%ADa%20de%20las%207%20fugas%20de%20margen`
 - Diagnóstico: `https://wa.me/34624285063?text=Hola%20Carlos%2C%20quiero%20un%20diagn%C3%B3stico%20de%20mi%20empresa`
@@ -30,7 +30,7 @@
 | Fecha | Carlos | Claude |
 |---|---|---|
 | mié 23 dic | — | Decidido: tres paquetes (1.800, 3.200 y 4.500 € + IVA) y web B, con edificios y la foto de Carlos |
-| del 24 al 27 dic | Notas de voz con los ejemplos: primero los vídeos 6, 2 y 9; después 4, 7, 8, 5 y 10. Registrar carlosvizhnay.pro | Meter los ejemplos en los guiones. [Propuesta y respuestas de WhatsApp](propuesta-y-respuestas.md): hechas |
+| del 24 al 27 dic | Notas de voz con los ejemplos: primero los vídeos 6, 2 y 9; después 4, 7, 8, 5 y 10. | Meter los ejemplos en los guiones. [Propuesta y respuestas de WhatsApp](propuesta-y-respuestas.md): hechas |
 | lun 28 dic | Foto en la oficina | Web con la foto, lista para revisar |
 
 **La web sale cuando esté el vídeo grabado y editado.** Si no llega al 31 de diciembre, el primer vídeo se publica igual, con el enlace directo a WhatsApp.
