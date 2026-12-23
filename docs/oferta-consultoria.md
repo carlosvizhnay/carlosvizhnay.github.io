@@ -32,7 +32,7 @@ Antes de cualquiera: **reunión de escucha gratis, 45 minutos.** El diagnóstico
 | Dudas por WhatsApp | Sí | Sí | Sí |
 | Problemas que se arreglan | **1**, el más urgente | **2** | **3** |
 | Plantilla de presupuesto y control de obra | Sí | Sí | Sí |
-| Captación: plan escrito para conseguir clientes (de dónde vienen, qué canales y qué hacer cada semana) | No | Sí | Sí |
+| Captación: primera campaña de anuncios en redes, montada con él en su cuenta, y preguntas para filtrar a quien escribe | No | Sí | Sí |
 | Cierre: visita, presupuesto y seguimiento | No | Sí | Sí |
 | Margen y extras por escrito, en una obra real | No | Sí | Sí |
 | Procesos escritos y un responsable de cada uno | No | No | Sí |
@@ -42,7 +42,7 @@ Antes de cualquiera: **reunión de escucha gratis, 45 minutos.** El diagnóstico
 
 **Lo que promete cada uno:**
 - **Arranque:** «En 30 días sabes qué falla y tienes arreglado lo más urgente.»
-- **Avance:** «En 8 semanas tienes un plan para conseguir clientes, vendes con orden y sabes lo que ganas en cada obra.»
+- **Avance:** «En 8 semanas tienes tu primera campaña de anuncios en marcha, vendes con orden y sabes lo que ganas en cada obra.»
 - **Completo:** «En 12 semanas tu empresa tiene un sistema y no depende todo de ti.»
 
 **Subir de paquete:** si lo decide antes de terminar el suyo, paga solo la diferencia. De Arranque a Completo: 2.700 €. De Arranque a Avance: 1.400 €. De Avance a Completo: 1.300 €.
@@ -53,7 +53,7 @@ Antes de cualquiera: **reunión de escucha gratis, 45 minutos.** El diagnóstico
 
 **Primeros 3 clientes:** dos meses más de continuidad gratis si contratan el Completo y dejan contar su caso. El precio no se rebaja.
 
-**No incluye ninguno:** hacerle el marketing ni los anuncios (se le enseña y se le deja el plan, lo ejecuta su empresa), programas, desplazamientos ni asesoría fiscal, laboral o legal, que lleva su gestor.
+**No incluye ninguno:** lo que se gasta en anuncios (lo paga el cliente a la red social), llevarle las campañas cada mes (extra de marketing, aparte), programas, desplazamientos ni asesoría fiscal, laboral o legal, que lleva su gestor.
 
 ## Cómo se trabaja, semana a semana
 
@@ -61,7 +61,7 @@ Antes de cualquiera: **reunión de escucha gratis, 45 minutos.** El diagnóstico
 |---|---|---|---|---|
 | **1** | Diagnóstico: presupuestos, últimas 3 obras y números | Sí | Sí | Sí |
 | **2–4** | Se montan las plantillas y se arregla lo más urgente | Sí | Sí | Sí |
-| **5–8** | Plan de captación, cierre comercial y margen, en una obra real | | Sí | Sí |
+| **5–8** | Campaña de anuncios, cierre comercial y margen, en una obra real | | Sí | Sí |
 | **9–12** | Procesos, equipo y reunión de resultados | | | Sí |
 
 El orden cambia según el diagnóstico: se empieza por donde más dinero se pierde.
@@ -94,8 +94,8 @@ Horas estimadas; se corrigen con los primeros clientes.
 | Paquete | Horas de trabajo | Sale a |
 |---|---|---|
 | Arranque | 9–10 | 180–200 € por hora |
-| Avance | 17–19, con el plan de captación | 170–190 € por hora |
-| Completo | 25–29, con el plan de captación y el mes de continuidad | 155–180 € por hora |
+| Avance | 19–21, con la primera campaña | 150–170 € por hora |
+| Completo | 27–31, con la primera campaña y el mes de continuidad | 145–165 € por hora |
 
 - El Completo sale algo más barato por hora, pero da más dinero por cliente y más tiempo para tener un caso que enseñar.
 - Máximo al principio: **3 clientes a la vez**.

@@ -18,7 +18,7 @@
 
 ### 0:50 – 1:35 · En qué te ayudo
 
-> «Miro cinco cosas, en este orden. Una: que te entren clientes sin depender solo del boca a boca. Dos: que firmes más de los presupuestos que haces. Tres: que las obras no se te alarguen. Cuatro: que tu empresa funcione con un sistema, y no todo en tu cabeza. Y cinco: que sepas lo que ganas en cada obra mientras está en marcha, no cuando ya ha terminado.»
+> «Miro cinco cosas, en este orden. Una: que te entren clientes con anuncios en redes sociales, que es como me entran a mí, sin depender del boca a boca. Dos: que firmes más de los presupuestos que haces. Tres: que las obras no se te alarguen. Cuatro: que tu empresa funcione con un sistema, y no todo en tu cabeza. Y cinco: que sepas lo que ganas en cada obra mientras está en marcha, no cuando ya ha terminado.»
 
 ### 1:35 – 2:15 · Para quién es y para quién no
 
