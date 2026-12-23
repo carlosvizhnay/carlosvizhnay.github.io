@@ -47,7 +47,7 @@
 
 ### El calendario
 
-Cal.com, plan gratuito, conectado al Google Calendar de Grupo Solaso. Las citas se guardan en el calendario «Carlos Vizhñay» y se miran los huecos ocupados del principal. Si algún ajuste no entra en el plan gratuito, se deja sin poner: no se paga por esto.
+El Cal.com propio de Grupo Solaso, que ya está instalado (sin cuota), conectado al Google Calendar de Grupo Solaso. Las citas se guardan en el calendario «Carlos Vizhñay» y se miran los huecos ocupados del principal.
 
 | Ajuste | Valor |
 |---|---|
