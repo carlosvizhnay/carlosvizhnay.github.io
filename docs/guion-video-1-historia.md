@@ -66,5 +66,5 @@ Enseña la pantalla del CRM o del ERP si puedes, sin datos de clientes.
 
 ## Título y miniatura
 
-- **Título:** «Lo que me costó mi primera obra (y cómo monté mi empresa) (lo que nadie te cuenta)»
+- **Título:** «Lo que me costó mi primera obra (y cómo monté mi empresa)»
 - **Miniatura:** tú en la oficina mirando a cámara, texto grande «DE AYUDANTE A DUEÑO». Si hay foto antigua tuya en obra, va pequeña a un lado.
