@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/guia",
+      "destination": "https://wa.me/34624285063?text=Hola%20Carlos%2C%20quiero%20la%20gu%C3%ADa%20de%20las%207%20fugas%20de%20margen",
+      "permanent": false
+    },
+    {
+      "source": "/diagnostico",
+      "destination": "https://wa.me/34624285063?text=Hola%20Carlos%2C%20quiero%20un%20diagn%C3%B3stico%20de%20mi%20empresa",
+      "permanent": false
+    }
+  ]
+}
