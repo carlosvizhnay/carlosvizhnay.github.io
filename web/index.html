@@ -13,6 +13,30 @@
 html{scroll-behavior:smooth}
 .velo{position:absolute;inset:0;background:rgba(13,18,26,.72);display:none}
 @media(max-width:760px){.velo{display:block}}
+.barra{display:none}
+@media(max-width:760px){
+#inicio h2{font-size:30px!important}
+#metodo,#consultoria,#programas{padding-top:72px!important}
+#metodo{gap:24px!important}
+#metodo li{padding:16px 0!important;gap:12px!important}
+#metodo li p{font-size:17px!important}
+#consultoria>div,#programas>div{margin-top:28px!important}
+#consultoria>div{gap:20px!important}
+#consultoria>div>div{flex-basis:100%!important;padding-top:14px!important;border-top-width:1px!important}
+#consultoria>div>div p{margin:2px 0 4px!important}
+#programas>div{gap:16px!important}
+#programas>div>div{padding:24px 20px!important}
+#programas>div>div p[style*="min-height"]{min-height:0!important;margin-bottom:16px!important}
+#programas li{padding:10px 0!important}
+#guia{margin-top:72px!important}
+#guia>div{padding-top:56px!important;padding-bottom:56px!important}
+#inicio a[href^="https://wa.me"]{width:100%;justify-content:center}
+footer{padding-bottom:104px!important}
+.barra{display:block;position:fixed;left:0;right:0;bottom:0;z-index:5;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid #dcdcd9;font-family:"Schibsted Grotesk",system-ui,sans-serif;transform:translateY(110%);visibility:hidden;transition:transform .2s,visibility .2s}
+.barra.ver{transform:none;visibility:visible}
+.barra a{display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:999px;background:#c8371e;color:#fff;font-size:17px;font-weight:600;text-decoration:none}
+}
+@media(prefers-reduced-motion:reduce){.barra{transition:none}}
 body{margin:0}
 a{color:#141414}
 a:hover{text-decoration:underline!important;text-underline-offset:4px}
@@ -34,7 +58,7 @@ header a:focus-visible{outline-color:#fff}
 <div class="velo" aria-hidden="true"></div>
 <div style="position: relative"><header style="max-width: 1120px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 32px; padding-top: 20px; padding-bottom: 20px">
 <a href="#inicio" style="color: #ffffff; text-decoration: none; font-size: 19px; font-weight: 700">Carlos Vizhñay</a>
-<nav aria-label="Principal" style="display: flex; flex-wrap: wrap; gap: 0 28px"><a href="#metodo" style="color: #ffffff; text-decoration: none; font-size: 16px; padding: 12px 0">Método</a><a href="#consultoria" style="color: #ffffff; text-decoration: none; font-size: 16px; padding: 12px 0">Consultoría</a><a href="#guia" style="color: #ffffff; text-decoration: none; font-size: 16px; padding: 12px 0">Guía gratis</a></nav>
+<nav aria-label="Principal" style="display: flex; flex-wrap: wrap; gap: 0 28px"><a href="#metodo" style="color: #ffffff; text-decoration: none; font-size: 16px; padding: 12px 0">Método</a><a href="#programas" style="color: #ffffff; text-decoration: none; font-size: 16px; padding: 12px 0">Programas</a><a href="#guia" style="color: #ffffff; text-decoration: none; font-size: 16px; padding: 12px 0">Guía gratis</a></nav>
 </header></div>
 <section style="max-width: 1120px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; width: 100%; position: relative; margin-top: auto; padding-top: 56px; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 40px 48px">
 <div style="flex: 1 1 340px; min-width: 0; max-width: 640px; padding-bottom: 72px">
@@ -67,5 +91,18 @@ header a:focus-visible{outline-color:#fff}
 </main>
 <footer style="max-width: 1120px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; padding-top: 32px; padding-bottom: 32px; display: flex; flex-wrap: wrap; gap: 4px 28px; font-size: 16px; color: #55554f"><span style="padding: 10px 0; margin-right: auto">© Carlos Vizhñay · Fundador de Grupo Solaso</span><!-- LEGAL: enlaces a aviso legal y privacidad, obligatorios antes de abrir la web --></footer>
 </div>
+<div class="barra"><a href="https://wa.me/34624285063?text=Hola%20Carlos%2C%20quiero%20un%20diagn%C3%B3stico%20de%20mi%20empresa">Pedir un diagnóstico</a></div>
+<script>
+// En móvil, el botón fijo aparece al pasar la portada y se quita cuando ya hay otro botón a la vista
+(function(){
+  var barra=document.querySelector(".barra"),vistos=new Set();
+  if(!("IntersectionObserver" in window)){barra.classList.add("ver");return}
+  var o=new IntersectionObserver(function(es){
+    es.forEach(function(e){e.isIntersecting?vistos.add(e.target):vistos.delete(e.target)});
+    barra.classList.toggle("ver",vistos.size===0);
+  });
+  document.querySelectorAll('#inicio a[href^="https://wa.me"]').forEach(function(a){o.observe(a)});
+})();
+</script>
 </body>
 </html>
