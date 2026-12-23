@@ -76,6 +76,8 @@ Consultoría para el sector de la construcción. Documento vivo, definido en con
 
 ## 5. Consultoría
 
+Precios, plan de 90 días y seguimiento: [oferta de consultoría](oferta-consultoria.md).
+
 **Principio:** no hacemos el trabajo por el cliente; **le ayudamos a hacerlo mejor**.
 - ❌ No vendemos por él → ✅ le ayudamos a vender mejor.
 - ❌ No gestionamos sus obras → ✅ le ayudamos a gestionarlas mejor.

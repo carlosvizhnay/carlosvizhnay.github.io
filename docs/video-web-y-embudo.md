@@ -26,7 +26,7 @@
 
 ### 2:15 – 2:45 · Cómo trabajamos
 
-> «Primero te escucho, 45 minutos. Después hago un diagnóstico de tu empresa y te digo qué arreglar primero. Si los dos lo vemos claro, lo ponemos en marcha y te acompaño como mínimo tres meses. La consultoría empieza en 1.500 euros al mes. Te lo digo ya, para que ninguno de los dos pierda el tiempo.»
+> «Primero te escucho, 45 minutos. Después hago un diagnóstico de tu empresa y te digo qué arreglar primero. Si los dos lo vemos claro, lo ponemos en marcha y te acompaño como mínimo tres meses. La consultoría empieza en 1.500 euros al mes, más IVA. Te lo digo ya, para que ninguno de los dos pierda el tiempo.»
 
 ### 2:45 – 3:00 · Qué hacer ahora
 
