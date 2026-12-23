@@ -29,8 +29,8 @@
 
 | Fecha | Carlos | Claude |
 |---|---|---|
-| mié 23 dic | Aprobar los precios. Elegir la web: A o B | — |
-| del 24 al 27 dic | Notas de voz con los ejemplos: primero los vídeos 6, 2 y 9; después 4, 7, 8, 5 y 10. Registrar carlosvizhnay.com | Meter los ejemplos en los guiones. Plantilla de propuesta y respuestas de WhatsApp |
+| mié 23 dic | — | Decidido: tres paquetes (1.800, 3.200 y 4.500 € + IVA) y web B, con edificios y la foto de Carlos |
+| del 24 al 27 dic | Notas de voz con los ejemplos: primero los vídeos 6, 2 y 9; después 4, 7, 8, 5 y 10. Registrar carlosvizhnay.com | Meter los ejemplos en los guiones. [Propuesta y respuestas de WhatsApp](propuesta-y-respuestas.md): hechas |
 | lun 28 dic | Foto en la oficina | Web con la foto, lista para revisar |
 
 **La web sale cuando esté el vídeo grabado y editado.** Si no llega al 31 de diciembre, el primer vídeo se publica igual, con el enlace directo a WhatsApp.

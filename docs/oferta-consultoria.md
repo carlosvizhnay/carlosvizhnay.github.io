@@ -1,6 +1,6 @@
 # Oferta de consultoría: precio, cómo trabajamos y seguimiento
 
-Propuesta del 23/12/2026, pendiente del visto bueno de Carlos. Precios **más IVA**.
+**Decidido el 23/12/2026.** Precios **más IVA**. Se revisan después de los 3 primeros clientes.
 
 ## Qué hay en el mercado
 
