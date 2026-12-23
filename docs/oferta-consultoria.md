@@ -48,7 +48,7 @@ Antes de cualquiera: **reunión de escucha gratis, 45 minutos.** El diagnóstico
 
 **Al terminar:** continuidad opcional por **750 € al mes**, sin permanencia: una llamada de 90 minutos, revisión de números y WhatsApp. Ningún paquete se renueva solo.
 
-**Cómo se enseñan:** los tres solo en la propuesta, después de la reunión de escucha, y con **uno recomendado** según lo que haya contado. En el vídeo y en la web, solo «desde 1.800 €».
+**Cómo se enseñan:** el cliente ve **siempre los tres**, en la web y en la propuesta, de menor a mayor. Cada uno lleva todo lo del anterior y algo más, y el Completo va marcado como recomendado. En el vídeo se dicen los tres con su precio.
 
 **Primeros 3 clientes:** dos meses más de continuidad gratis si contratan el Completo y dejan contar su caso. El precio no se rebaja.
 
