@@ -47,7 +47,7 @@
 
 ### El calendario
 
-Página de reservas de Google Calendar, en la cuenta de Grupo Solaso y en el calendario «Carlos Vizhñay».
+Cal.com, plan gratuito, conectado al Google Calendar de Grupo Solaso. Las citas se guardan en el calendario «Carlos Vizhñay» y se miran los huecos ocupados del principal. Si algún ajuste no entra en el plan gratuito, se deja sin poner: no se paga por esto.
 
 | Ajuste | Valor |
 |---|---|
