@@ -47,7 +47,9 @@
 
 ### El calendario
 
-El Cal.com propio de Grupo Solaso, que ya está instalado (sin cuota), conectado al Google Calendar de Grupo Solaso. Las citas se guardan en el calendario «Carlos Vizhñay» y se miran los huecos ocupados del principal.
+La página de citas del CRM de Vértice (cuenta Vértice), que ya está conectada a su calendario y manda recordatorios. Falta crear en ella la cita de consultoría: hoy solo tiene la demostración del CRM y una llamada de 15 minutos.
+
+**Ojo con el WhatsApp de la web:** el 624 28 50 63 lo atiende el asistente de Vértice, que ofrece el CRM y la compra de clientes y no conoce la consultoría. Hay que enseñárselo antes de abrir la web.
 
 | Ajuste | Valor |
 |---|---|
@@ -56,8 +58,8 @@ El Cal.com propio de Grupo Solaso, que ya está instalado (sin cuota), conectado
 | Días y horas | Martes y jueves, de 17:00 a 20:00. Desde el jueves 7 de enero |
 | Antelación mínima | 24 horas |
 | Máximo al día | 3 |
-| Dónde | Google Meet |
-| Formulario | Nombre, correo y teléfono |
+| Dónde | Videollamada |
+| Formulario | El del CRM |
 | Recordatorios | 1 día antes y 1 hora antes |
 
 **El enlace no va en un botón de la web.** Se manda por WhatsApp a quien ya ha contestado las cinco preguntas y encaja. Así no se llena la agenda de particulares que buscan una reforma. Enlace corto previsto: `carlosvizhnay.pro/llamada`.
