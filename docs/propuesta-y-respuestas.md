@@ -65,7 +65,7 @@ Si no encaja, se le dice en ese momento.
 | | **Arranque** | **Avance** | **Completo** |
 |---|---|---|---|
 | **Duración** | 30 días | 8 semanas | 12 semanas |
-| **Qué incluye** | Diagnóstico y plan, llamada semanal, WhatsApp, plantilla de presupuesto y control de obra. 1 problema | Todo lo de Arranque, más cierre de ventas y margen en una obra real. 2 problemas | Todo lo de Avance, más procesos, sesión con el equipo, reunión de resultados y un mes más de seguimiento. 3 problemas |
+| **Qué incluye** | Diagnóstico y plan, llamada semanal, WhatsApp, plantilla de presupuesto y control de obra. 1 problema | Todo lo de Arranque, más plan de captación, cierre de ventas y margen en una obra real. 2 problemas | Todo lo de Avance, más procesos, sesión con el equipo, reunión de resultados y un mes más de seguimiento. 3 problemas |
 | **Precio + IVA** | 1.800 € | 3.200 € (2 de 1.600 €) | 4.500 € (3 de 1.500 €) o 4.200 € en un pago |
 
 > **Lo que necesito de ti:** una hora a la semana, los números de tus tres últimas obras y hacer las tareas que acordemos.

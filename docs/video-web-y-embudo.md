@@ -26,7 +26,7 @@
 
 ### 2:15 – 2:45 · Cómo trabajamos
 
-> «Primero te escucho, 45 minutos. Si los dos lo vemos claro, empezamos con un diagnóstico de tu empresa y te digo qué arreglar primero. Después lo ponemos en marcha en tu empresa y hablamos cada semana. Tienes tres programas. Arranque, 30 días, para arreglar lo más urgente: 1.800 euros. Avance, ocho semanas, para vender con orden y controlar el margen: 3.200. Y Completo, doce semanas, para que tu empresa no dependa de ti: 4.500. Todo más IVA. Te lo digo ya, para que ninguno de los dos pierda el tiempo.»
+> «Primero te escucho, 45 minutos. Si los dos lo vemos claro, empezamos con un diagnóstico de tu empresa y te digo qué arreglar primero. Después lo ponemos en marcha en tu empresa y hablamos cada semana. Tienes tres programas. Arranque, 30 días, para arreglar lo más urgente: 1.800 euros. Avance, ocho semanas, para conseguir más clientes, cerrar más obras y controlar el margen: 3.200. Y Completo, doce semanas, para que tu empresa no dependa de ti: 4.500. Todo más IVA. Te lo digo ya, para que ninguno de los dos pierda el tiempo.»
 
 ### 2:45 – 3:00 · Qué hacer ahora
 
