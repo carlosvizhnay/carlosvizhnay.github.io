@@ -13,7 +13,7 @@ Reels de los vídeos 1 a 10 (30 reels) y sistema de historias para los 30 días.
 
 ---
 
-## Vídeo 1 · De ayudante de obra a dueño de mi empresa de reformas
+## Vídeo 1 · Lo que me costó mi primera obra (y cómo monté mi empresa)
 
 **Desde el día 4 (jue 31 dic).**
 

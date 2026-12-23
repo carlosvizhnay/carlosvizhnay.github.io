@@ -45,6 +45,20 @@
 5. **Propuesta** con los tres paquetes y uno recomendado.
 6. **Consultoría.**
 
+### Una sola página
+
+La página principal hace de landing: vídeo, método, los tres paquetes y el botón. **No se hace otra** hasta que haya anuncios o una oferta distinta. El webinar sí lleva su propia página de registro.
+
+### Dónde se habla de precios
+
+| Momento | Qué se dice |
+|---|---|
+| Reels, historias y YouTube | Nada de precios. Se manda a la web o a WhatsApp |
+| Vídeo de la web y página | Los tres paquetes con su precio |
+| WhatsApp | Si pregunta, se le contesta claro y se le mandan las cinco preguntas |
+| Reunión de escucha | Se escucha. Al final se le dice qué paquete encaja |
+| Propuesta, en 48 horas y por llamada | Los tres, con uno recomendado. **Aquí se cierra** |
+
 ### Mensaje de WhatsApp con las cinco preguntas
 
 ```text

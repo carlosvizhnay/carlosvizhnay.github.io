@@ -1,4 +1,4 @@
-# Vídeo 1: «De ayudante de obra a dueño de mi empresa de reformas»
+# Vídeo 1: «Lo que me costó mi primera obra (y cómo monté mi empresa)»
 
 - **Duración:** 8–12 minutos.
 - **Dónde:** todo en la oficina, en el mismo sitio que el resto de vídeos. Encima se montan imágenes de apoyo de obra (ver `docs/guiones-videos-2-7.md`). Si tienes fotos tuyas antiguas trabajando en obra, pásalas: van aquí.
@@ -66,5 +66,5 @@ Enseña la pantalla del CRM o del ERP si puedes, sin datos de clientes.
 
 ## Título y miniatura
 
-- **Título:** «De ayudante de obra a dueño de mi empresa de reformas (lo que nadie te cuenta)»
+- **Título:** «Lo que me costó mi primera obra (y cómo monté mi empresa) (lo que nadie te cuenta)»
 - **Miniatura:** tú en la oficina mirando a cámara, texto grande «DE AYUDANTE A DUEÑO». Si hay foto antigua tuya en obra, va pequeña a un lado.

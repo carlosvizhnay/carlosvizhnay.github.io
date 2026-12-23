@@ -87,7 +87,7 @@ Contesta en notas de voz, sin preparar nada. Con una anécdota por vídeo ya se 
 
 ## 3. Chuleta para tener delante
 
-### 1 · De ayudante de obra a dueño de mi empresa de reformas (lo que nadie te cuenta)
+### 1 · Lo que me costó mi primera obra (y cómo monté mi empresa) (lo que nadie te cuenta)
 
 1. De dónde vengo: ayudante, oficial, dueño
 2. Error 1: los impuestos de la primera obra (la óptica)
@@ -197,7 +197,7 @@ Martes, jueves y domingo, desde el jueves 31 de diciembre, en este orden: 1, 3, 
 ### Vídeo 1
 
 ```text
-De ayudante de obra a dueño de mi empresa de reformas (lo que nadie te cuenta)
+Lo que me costó mi primera obra (y cómo monté mi empresa) (lo que nadie te cuenta)
 ```
 
 ```text
