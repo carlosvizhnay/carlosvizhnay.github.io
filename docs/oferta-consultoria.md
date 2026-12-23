@@ -12,39 +12,56 @@ Precios vistos en buscador el 23/12/2026. Conviene confirmarlos en cada web ante
 | [Plan Reforma PRO · A Plomo](https://planreforma.pro/a-plomo-mentoria-para-empresas-de-reformas/) | Para gerentes de reformas, 12 semanas, 6 sesiones de 2 h y Telegram | Grupo: 1.500 €. Individual (1:1): 4.500 €. No indica si lleva IVA |
 | [Dirección financiera externa para pymes](https://periodistas-es.com/cuanto-cuesta-un-cfo-externo-en-espana-precios-modalidades-y-cuando-compensa-220790) | Acompañamiento periódico al gerente | 800–3.000 € al mes, orientativo |
 
-**Qué sacamos en claro:** nuestros tres meses cuestan 4.500 €, **lo mismo que la mentoría individual de A Plomo**, el competidor más parecido. No somos caros ni baratos: estamos en precio de mercado.
+**Qué sacamos en claro:** nuestro paquete de 12 semanas cuesta 4.500 €, **lo mismo que la mentoría individual de A Plomo**, el competidor más parecido y también de 12 semanas. Estamos en precio de mercado.
 
-**En qué nos diferenciamos:** ellos hacen 6 sesiones en 12 semanas; nosotros, una llamada cada semana, y además dejamos la gestión montada en la empresa del cliente. Y Carlos tiene su propia empresa de reformas en marcha. Pymeros también lo impulsa el dueño de una constructora, así que ese argumento por sí solo no basta.
+**En qué nos diferenciamos:** ellos hacen 6 sesiones en 12 semanas; nosotros, una llamada cada semana, y además dejamos la gestión montada en la empresa del cliente. Pymeros también lo impulsa el dueño de una constructora, así que tener empresa propia no basta como argumento.
 
-## Nuestra oferta: un paquete cerrado de 90 días
+## Los tres paquetes
 
-No se venden meses sueltos: se vende un **programa de 90 días con principio, final y resultado**. En 30 días no da tiempo a cambiar una empresa, y el cliente se iría antes de verlo.
+Antes de cualquiera: **reunión de escucha gratis, 45 minutos.** El diagnóstico va dentro de los tres; no se cobra aparte.
 
-| Paso | Precio | Qué se lleva el cliente |
-|---|---|---|
-| **1. Reunión de escucha** | Gratis, 45 minutos | Saber si le podemos ayudar |
-| **2. Diagnóstico** | **490 €** | Informe con sus tres problemas principales y un plan de 90 días. Se descuenta del programa si contrata en 15 días |
-| **3. Programa de 90 días** | **4.500 €** | Diagnóstico aplicado, gestión montada y acompañamiento semanal |
-| **4. Continuidad (opcional)** | **750 € al mes**, sin permanencia | Una llamada de 90 minutos al mes, revisión de números y WhatsApp |
+| | **Arranque** | **Avance** | **Completo** (recomendado) |
+|---|---|---|---|
+| **Duración** | 30 días | 8 semanas | 12 semanas |
+| **Precio + IVA** | **1.800 €** | **3.200 €** | **4.500 €** |
+| **Pago** | Uno, al empezar | 2 de 1.600 € | 3 de 1.500 €, o uno de 4.200 € |
+| **Para quién** | Quiere saber qué falla y probar cómo trabajamos | Quiere firmar más y controlar el margen | Quiere que la empresa funcione sin depender de él |
+| Diagnóstico con sus tres problemas principales | Sí | Sí | Sí |
+| Plan de trabajo por escrito | Sí | Sí | Sí |
+| Videollamada semanal de 45 min | 4 | 8 | 12 |
+| Dudas por WhatsApp | Sí | Sí | Sí |
+| Problemas que se arreglan | **1**, el más urgente | **2** | **3** |
+| Plantilla de presupuesto y control de obra | Sí | Sí | Sí |
+| Cierre: visita, presupuesto y seguimiento | No | Sí | Sí |
+| Margen y extras por escrito, en una obra real | No | Sí | Sí |
+| Procesos escritos y un responsable de cada uno | No | No | Sí |
+| Trabajo con su equipo (una sesión) | No | No | Sí |
+| Reunión de resultados: antes y después | No | No | Sí |
+| Un mes de continuidad después | No | No | Sí |
 
-- **Formas de pago del programa:** 3 pagos de 1.500 € (día 1, 30 y 60) o un solo pago de 4.200 €.
-- **No se renueva solo.** El día 90 se ven los resultados y el cliente decide: termina, pasa a continuidad o contrata otro programa con un objetivo nuevo.
-- **Si paga a plazos,** los 3 pagos son del programa completo, no una cuota que se pueda dejar a mitad. Tiene que quedar así en el contrato.
-- **Primeros 3 clientes:** diagnóstico sin coste a cambio de poder contar su caso. El programa no se rebaja.
-- **Subida:** con 3 clientes contentos y resultados que enseñar, 5.400 € para los nuevos.
+**Lo que promete cada uno:**
+- **Arranque:** «En 30 días sabes qué falla y tienes arreglado lo más urgente.»
+- **Avance:** «En 8 semanas vendes con orden y sabes lo que ganas en cada obra.»
+- **Completo:** «En 12 semanas tu empresa tiene un sistema y no depende todo de ti.»
 
-**No incluye:** marketing y anuncios, programas, desplazamientos ni asesoría fiscal, laboral o legal, que lleva su gestor.
+**Subir de paquete:** si lo decide antes de terminar el suyo, paga solo la diferencia. De Arranque a Completo: 2.700 €. De Arranque a Avance: 1.400 €. De Avance a Completo: 1.300 €.
 
-## Cómo lo hacemos: 90 días
+**Al terminar:** continuidad opcional por **750 € al mes**, sin permanencia: una llamada de 90 minutos, revisión de números y WhatsApp. Ningún paquete se renueva solo.
 
-| Cuándo | Qué se hace | Qué queda hecho |
-|---|---|---|
-| **Semana 0** | Diagnóstico: presupuestos, últimas 3 obras, números y forma de trabajar | Plan de 90 días con un máximo de 3 prioridades |
-| **Semanas 1–2** | Implantación | Plantilla de presupuesto, control de obra y seguimiento de clientes funcionando |
-| **Semanas 3–4** | Usarlo en una obra real | Primera obra con los números al día |
-| **Mes 2** | Cierre comercial y margen | Visita, presupuesto y seguimiento ordenados. Extras por escrito |
-| **Mes 3** | Que funcione sin el dueño | Procesos escritos y una persona responsable de cada uno |
-| **Día 90** | Reunión de resultados | Antes y después. El cliente decide: termina, continuidad u otro programa |
+**Cómo se enseñan:** los tres solo en la propuesta, después de la reunión de escucha, y con **uno recomendado** según lo que haya contado. En el vídeo y en la web, solo «desde 1.800 €».
+
+**Primeros 3 clientes:** dos meses más de continuidad gratis si contratan el Completo y dejan contar su caso. El precio no se rebaja.
+
+**No incluye ninguno:** marketing y anuncios, programas, desplazamientos ni asesoría fiscal, laboral o legal, que lleva su gestor.
+
+## Cómo se trabaja, semana a semana
+
+| Semanas | Qué se hace | Arranque | Avance | Completo |
+|---|---|---|---|---|
+| **1** | Diagnóstico: presupuestos, últimas 3 obras y números | Sí | Sí | Sí |
+| **2–4** | Se montan las plantillas y se arregla lo más urgente | Sí | Sí | Sí |
+| **5–8** | Cierre comercial y margen, en una obra real | | Sí | Sí |
+| **9–12** | Procesos, equipo y reunión de resultados | | | Sí |
 
 El orden cambia según el diagnóstico: se empieza por donde más dinero se pierde.
 
@@ -55,7 +72,7 @@ El orden cambia según el diagnóstico: se empieza por donde más dinero se pier
 | **Cada semana** | Videollamada de 45 minutos: qué se hizo, qué se atascó y tres tareas para la semana |
 | **Entre llamadas** | Dudas por WhatsApp, con respuesta en 24 horas laborables |
 | **Cada mes** | Una de las llamadas se alarga a 90 minutos para revisar los números |
-| **Día 30, 60 y 90** | Se compara con el punto de partida |
+| **Al terminar cada mes** | Se compara con el punto de partida |
 
 **Los cinco números que se miran siempre:**
 
@@ -71,8 +88,14 @@ El orden cambia según el diagnóstico: se empieza por donde más dinero se pier
 
 ## Cuentas para Carlos
 
-- Tiempo por cliente: **de 6 a 8 horas al mes** (llamadas, preparación y mensajes).
-- Programa: entre 18 y 24 horas en 90 días, es decir, entre 190 y 250 € por hora.
-- Máximo recomendado al principio: **3 clientes a la vez**, unas 24 horas al mes. Son 13.500 € en 90 días.
-- Continuidad: unas 3 horas al mes por cliente.
-- **Para la meta de 20.000 € al mes:** hay que rehacer la cuenta de la estrategia, que suponía clientes pagando 1.500 € o más durante 5 meses.
+Horas estimadas; se corrigen con los primeros clientes.
+
+| Paquete | Horas de trabajo | Sale a |
+|---|---|---|
+| Arranque | 9–10 | 180–200 € por hora |
+| Avance | 15–17 | 190–210 € por hora |
+| Completo | 23–27, con el mes de continuidad | 165–195 € por hora |
+
+- El Completo sale algo más barato por hora, pero da más dinero por cliente y más tiempo para tener un caso que enseñar.
+- Máximo al principio: **3 clientes a la vez**.
+- **Meta de 20.000 € al mes:** hay que rehacer la cuenta de la estrategia, que suponía clientes pagando 1.500 € o más durante 5 meses.

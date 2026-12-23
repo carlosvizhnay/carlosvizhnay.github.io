@@ -2,7 +2,7 @@
 
 **Del lunes 28 de diciembre de 2026 al martes 26 de enero de 2027.**
 
-**Objetivo único:** cerrar el **primer cliente de consultoría (desde 1.500 €)** antes del día 30.
+**Objetivo único:** cerrar el **primer cliente de consultoría (paquetes desde 1.800 €)** antes del día 30.
 
 **Canal:** solo contenido orgánico (sin prospección en frío).
 

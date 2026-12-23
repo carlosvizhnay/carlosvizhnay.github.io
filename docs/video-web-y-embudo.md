@@ -26,7 +26,7 @@
 
 ### 2:15 – 2:45 · Cómo trabajamos
 
-> «Primero te escucho, 45 minutos. Después hago un diagnóstico de tu empresa y te digo qué arreglar primero. Si los dos lo vemos claro, empezamos un programa de 90 días: lo ponemos en marcha en tu empresa y hablamos cada semana. Cuesta 4.500 euros más IVA, en tres pagos. Te lo digo ya, para que ninguno de los dos pierda el tiempo.»
+> «Primero te escucho, 45 minutos. Si los dos lo vemos claro, empezamos con un diagnóstico de tu empresa y te digo qué arreglar primero. Después lo ponemos en marcha en tu empresa y hablamos cada semana. Hay programas de 30 días a 12 semanas, desde 1.800 euros más IVA. Te lo digo ya, para que ninguno de los dos pierda el tiempo.»
 
 ### 2:45 – 3:00 · Qué hacer ahora
 
@@ -42,7 +42,7 @@
 2. **WhatsApp:** le llegan cinco preguntas.
 3. **Se decide** según sus respuestas.
 4. **Reunión de escucha,** 45 minutos.
-5. **Diagnóstico y propuesta.**
+5. **Propuesta** con los tres paquetes y uno recomendado.
 6. **Consultoría.**
 
 ### Mensaje de WhatsApp con las cinco preguntas

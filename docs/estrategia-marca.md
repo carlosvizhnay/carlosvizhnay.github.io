@@ -54,7 +54,7 @@ Consultoría para el sector de la construcción. Documento vivo, definido en con
 |---|---|---|
 | **0. Gratis** | Lead magnet (p. ej. plantilla de presupuesto de reforma integral / guía "Los 7 sitios por donde se escapa el margen"), webinar de lanzamiento, contenido diario | Gratis |
 | **1. Comunidad + formación** (Skool) | Módulos: captación, cierre, gestión de obra, márgenes, mentalidad de dueño + directo mensual | 47 €/mes fundadores (primeros 50–100), luego 97 €/mes |
-| **2. Consultoría de gestión completa** | Ver punto 5 | Desde 1.500 €/mes |
+| **2. Consultoría de gestión completa** | Ver punto 5 | Paquetes desde 1.800 € |
 | **Extra: Marketing** | Contenido con IA/pregrabado y gestión de anuncios Meta, hecho por tu equipo de marketing | Aparte, mensual |
 
 - **Webinar:** enseña el qué y el porqué (la historia de Solaso), no el método paso a paso; cierra invitando a la comunidad/diagnóstico.
@@ -76,7 +76,7 @@ Consultoría para el sector de la construcción. Documento vivo, definido en con
 
 ## 5. Consultoría
 
-Precios, plan de 90 días y seguimiento: [oferta de consultoría](oferta-consultoria.md).
+Los tres paquetes, precios y seguimiento: [oferta de consultoría](oferta-consultoria.md). **Si algo de aquí no coincide, vale la oferta.**
 
 **Principio:** no hacemos el trabajo por el cliente; **le ayudamos a hacerlo mejor**.
 - ❌ No vendemos por él → ✅ le ayudamos a vender mejor.
