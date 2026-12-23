@@ -37,7 +37,7 @@ El número del vídeo es el de su guion. No salen en orden: van antes los temas 
 |---|---|---|---|
 | 1 | lun 28 dic | — | Foto en la oficina. Terminar la guía conmigo. Preparar material de grabación. |
 | 2 | mar 29 dic | — | **Grabar sesión A:** vídeos 1, 3, 6, 2 y 9 con sus reels. |
-| 3 | mié 30 dic | — | **Grabar sesión B:** vídeos 4, 7, 8, 5 y 10 con sus reels. |
+| 3 | mié 30 dic | — | **Grabar sesión B:** vídeos 4, 7, 8, 5 y 10 con sus reels. Al final, el [vídeo de la web](video-web-y-embudo.md) (3 min). |
 | 4 | jue 31 dic | **Vídeo 1:** De ayudante de obra a dueño de mi empresa de reformas | Primer vídeo. Contestar todo. |
 | 5 | vie 1 ene | — | Contestar mensajes. Reuniones de escucha. |
 | 6 | sáb 2 ene | — | Contestar mensajes. Reuniones de escucha. |

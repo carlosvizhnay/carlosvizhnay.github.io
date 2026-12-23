@@ -1,0 +1,71 @@
+# Vídeo de la web (3 minutos) y embudo
+
+**Para qué sirve:** que el dueño de una empresa sepa de qué hablamos, qué hacemos y en qué le podemos ayudar, y que solo escriba quien encaja.
+
+**Dónde va:** en la web, debajo de la portada. **Se graba:** el 30 de diciembre, al terminar la sesión B, en horizontal y en la oficina.
+
+---
+
+## Guion
+
+### 0:00 – 0:20 · Su problema
+
+> «Tienes una empresa de reformas. Tienes obras, tienes gente y trabajas todo el día. Pero llega final de mes y no sabes dónde está el dinero. Si te suena, quédate tres minutos. Y si al terminar ves que esto no es para ti, también te habrá servido.»
+
+### 0:20 – 0:50 · Quién soy
+
+> «Soy Carlos Vizhñay, fundador de Grupo Solaso. Hacemos reformas integrales. En mi primera obra, el dinero se me fue en impuestos, porque estaba mal colocado y no lo sabía. Aprendí a conseguir clientes, a cerrar obras y a controlar los números en mi propia empresa. Lo que te voy a contar lo uso yo.»
+
+### 0:50 – 1:35 · En qué te ayudo
+
+> «Miro cinco cosas, en este orden. Una: que te entren clientes sin depender solo del boca a boca. Dos: que firmes más de los presupuestos que haces. Tres: que las obras no se te alarguen. Cuatro: que tu empresa funcione con un sistema, y no todo en tu cabeza. Y cinco: que sepas lo que ganas en cada obra mientras está en marcha, no cuando ya ha terminado.»
+
+### 1:35 – 2:15 · Para quién es y para quién no
+
+> «Esto es para ti si ya tienes una empresa de reformas o construcción, con obras en marcha, y quieres ordenarla y crecer. No es para ti si buscas a alguien que venda por ti o que te lleve las obras: eso lo sigues haciendo tú, y yo te ayudo a hacerlo mejor. Tampoco si buscas un truco para la semana que viene. Y si estás empezando, descarga primero la guía gratis: te va a venir mejor.»
+
+### 2:15 – 2:45 · Cómo trabajamos
+
+> «Primero te escucho, 45 minutos. Después hago un diagnóstico de tu empresa y te digo qué arreglar primero. Si los dos lo vemos claro, lo ponemos en marcha y te acompaño como mínimo tres meses. La consultoría empieza en 1.500 euros al mes. Te lo digo ya, para que ninguno de los dos pierda el tiempo.»
+
+### 2:45 – 3:00 · Qué hacer ahora
+
+> «Si encaja contigo, pulsa el botón de aquí abajo y escríbeme por WhatsApp. Te haré cinco preguntas rápidas y vemos si te puedo ayudar.»
+
+**Reglas:** subtítulos siempre, que no arranque solo con sonido y ninguna promesa de cifras. Primera pantalla del vídeo: tú, mirando a cámara.
+
+---
+
+## El embudo después del vídeo
+
+1. **Ve el vídeo** y pulsa «Pedir un diagnóstico».
+2. **WhatsApp:** le llegan cinco preguntas.
+3. **Se decide** según sus respuestas.
+4. **Reunión de escucha,** 45 minutos.
+5. **Diagnóstico y propuesta.**
+6. **Consultoría.**
+
+### Mensaje de WhatsApp con las cinco preguntas
+
+```text
+¡Hola! Soy Carlos. Gracias por escribirme. Para ver si te puedo ayudar, contéstame a esto, con un audio si te va mejor:
+
+1. ¿Qué tipo de obras hacéis y en qué zona?
+2. ¿Cuántas personas sois?
+3. ¿Cuánto facturáis al año, más o menos?
+4. ¿Qué es lo que más te preocupa ahora de tu empresa?
+5. ¿Para cuándo quieres empezar a cambiarlo?
+```
+
+### Qué se hace con cada uno
+
+| Lo que responde | Qué hacemos |
+|---|---|
+| Ya factura, tiene equipo y quiere empezar pronto | **Reunión de escucha** esa misma semana |
+| Encaja, pero sin prisa | Guía, y volver a escribirle en 2 o 3 semanas |
+| Está empezando o factura poco | Guía, webinar y comunidad |
+| Busca que le vendan o le lleven las obras | Se le agradece y se le dice que no es lo nuestro |
+
+### Qué se mira cada semana
+
+Personas que escriben → que contestan las cinco preguntas → reuniones hechas → propuestas enviadas → clientes. Donde más gente se pierda es lo que se arregla primero.
