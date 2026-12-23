@@ -2,7 +2,7 @@
 
 **Para qué sirve:** que el dueño de una empresa sepa de qué hablamos, qué hacemos y en qué le podemos ayudar, y que solo escriba quien encaja.
 
-**Dónde va:** en la web, debajo de la portada. **Se graba:** el 30 de diciembre, al terminar la sesión B, en horizontal y en la oficina.
+**Dónde va:** en la portada de la web, visible sin bajar en móvil y en ordenador. Su imagen de portada es la foto de Carlos con los edificios detrás. **Se graba:** el 30 de diciembre, al terminar la sesión B, en horizontal y en la oficina.
 
 ---
 
