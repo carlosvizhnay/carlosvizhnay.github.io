@@ -16,18 +16,22 @@ Precios vistos en buscador el 23/12/2026. Conviene confirmarlos en cada web ante
 
 **En qué nos diferenciamos:** ellos hacen 6 sesiones en 12 semanas; nosotros, una llamada cada semana, y además dejamos la gestión montada en la empresa del cliente. Y Carlos tiene su propia empresa de reformas en marcha. Pymeros también lo impulsa el dueño de una constructora, así que ese argumento por sí solo no basta.
 
-## Nuestros precios
+## Nuestra oferta: un paquete cerrado de 90 días
+
+No se venden meses sueltos: se vende un **programa de 90 días con principio, final y resultado**. En 30 días no da tiempo a cambiar una empresa, y el cliente se iría antes de verlo.
 
 | Paso | Precio | Qué se lleva el cliente |
 |---|---|---|
 | **1. Reunión de escucha** | Gratis, 45 minutos | Saber si le podemos ayudar |
-| **2. Diagnóstico** | **490 €** | Informe con sus tres problemas principales y un plan de 90 días. Se descuenta de la primera cuota si contrata en 15 días |
-| **3. Consultoría** | **1.500 € al mes, mínimo 3 meses** | Implantación y acompañamiento |
-| **4. Después de los 3 meses** | 1.500 € al mes, mes a mes | Sigue mientras le compense |
+| **2. Diagnóstico** | **490 €** | Informe con sus tres problemas principales y un plan de 90 días. Se descuenta del programa si contrata en 15 días |
+| **3. Programa de 90 días** | **4.500 €** | Diagnóstico aplicado, gestión montada y acompañamiento semanal |
+| **4. Continuidad (opcional)** | **750 € al mes**, sin permanencia | Una llamada de 90 minutos al mes, revisión de números y WhatsApp |
 
-- **Pago:** cada mes por adelantado.
-- **Primeros 3 clientes:** diagnóstico sin coste a cambio de poder contar su caso. La cuota mensual no se rebaja.
-- **Subida:** con 3 clientes contentos y resultados que enseñar, 1.800 € para los nuevos.
+- **Formas de pago del programa:** 3 pagos de 1.500 € (día 1, 30 y 60) o un solo pago de 4.200 €.
+- **No se renueva solo.** El día 90 se ven los resultados y el cliente decide: termina, pasa a continuidad o contrata otro programa con un objetivo nuevo.
+- **Si paga a plazos,** los 3 pagos son del programa completo, no una cuota que se pueda dejar a mitad. Tiene que quedar así en el contrato.
+- **Primeros 3 clientes:** diagnóstico sin coste a cambio de poder contar su caso. El programa no se rebaja.
+- **Subida:** con 3 clientes contentos y resultados que enseñar, 5.400 € para los nuevos.
 
 **No incluye:** marketing y anuncios, programas, desplazamientos ni asesoría fiscal, laboral o legal, que lleva su gestor.
 
@@ -40,7 +44,7 @@ Precios vistos en buscador el 23/12/2026. Conviene confirmarlos en cada web ante
 | **Semanas 3–4** | Usarlo en una obra real | Primera obra con los números al día |
 | **Mes 2** | Cierre comercial y margen | Visita, presupuesto y seguimiento ordenados. Extras por escrito |
 | **Mes 3** | Que funcione sin el dueño | Procesos escritos y una persona responsable de cada uno |
-| **Día 90** | Reunión de resultados | Antes y después, y decidir si sigue |
+| **Día 90** | Reunión de resultados | Antes y después. El cliente decide: termina, continuidad u otro programa |
 
 El orden cambia según el diagnóstico: se empieza por donde más dinero se pierde.
 
@@ -68,5 +72,7 @@ El orden cambia según el diagnóstico: se empieza por donde más dinero se pier
 ## Cuentas para Carlos
 
 - Tiempo por cliente: **de 6 a 8 horas al mes** (llamadas, preparación y mensajes).
-- Con 1.500 €: entre 190 y 250 € por hora de trabajo.
-- Máximo recomendado al principio: **3 clientes a la vez**, unas 24 horas al mes y 4.500 € al mes.
+- Programa: entre 18 y 24 horas en 90 días, es decir, entre 190 y 250 € por hora.
+- Máximo recomendado al principio: **3 clientes a la vez**, unas 24 horas al mes. Son 13.500 € en 90 días.
+- Continuidad: unas 3 horas al mes por cliente.
+- **Para la meta de 20.000 € al mes:** hay que rehacer la cuenta de la estrategia, que suponía clientes pagando 1.500 € o más durante 5 meses.
