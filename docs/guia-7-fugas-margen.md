@@ -171,6 +171,6 @@ Esta guía te enseña dónde están, cómo detectarlas y qué hacemos en Grupo S
 En Grupo Solaso tapamos estas fugas con un sistema: plantillas, procesos y nuestro propio ERP y CRM, que nos dice lo que ganamos en cada obra **mientras está en marcha**, no cuando ya es tarde.
 
 - **Si estás empezando o quieres aprender a hacerlo tú:** apúntate al webinar gratuito y a la lista de fundadores de la comunidad.
-- **Si tu empresa ya factura y quieres que revisemos juntos tus números:** pide tu diagnóstico en **carlosvizhnay.github.io**.
+- **Si tu empresa ya factura y quieres que revisemos juntos tus números:** pide tu diagnóstico por WhatsApp: [+34 624 28 50 63](https://wa.me/34624285063?text=Hola%20Carlos%2C%20quiero%20un%20diagn%C3%B3stico%20de%20mi%20empresa).
 
 — Carlos Vizhñay

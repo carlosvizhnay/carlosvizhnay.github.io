@@ -54,7 +54,7 @@ Consultoría para el sector de la construcción. Documento vivo, definido en con
 |---|---|---|
 | **0. Gratis** | Lead magnet (p. ej. plantilla de presupuesto de reforma integral / guía "Los 7 sitios por donde se escapa el margen"), webinar de lanzamiento, contenido diario | Gratis |
 | **1. Comunidad + formación** (Skool) | Módulos: captación, cierre, gestión de obra, márgenes, mentalidad de dueño + directo mensual | 47 €/mes fundadores (primeros 50–100), luego 97 €/mes |
-| **2. Consultoría de gestión completa** | Ver punto 5 | Desde 1.500 €/mes |
+| **2. Consultoría de gestión completa** | Ver punto 5 | Paquetes desde 1.800 € |
 | **Extra: Marketing** | Contenido con IA/pregrabado y gestión de anuncios Meta, hecho por tu equipo de marketing | Aparte, mensual |
 
 - **Webinar:** enseña el qué y el porqué (la historia de Solaso), no el método paso a paso; cierra invitando a la comunidad/diagnóstico.
@@ -76,6 +76,8 @@ Consultoría para el sector de la construcción. Documento vivo, definido en con
 
 ## 5. Consultoría
 
+Los tres paquetes, precios y seguimiento: [oferta de consultoría](oferta-consultoria.md). **Si algo de aquí no coincide, vale la oferta.**
+
 **Principio:** no hacemos el trabajo por el cliente; **le ayudamos a hacerlo mejor**.
 - ❌ No vendemos por él → ✅ le ayudamos a vender mejor.
 - ❌ No gestionamos sus obras → ✅ le ayudamos a gestionarlas mejor.
@@ -93,10 +95,10 @@ Formato: **online para toda España**; presencial con desplazamiento a acordar y
 ## 6. Contenido y marca personal
 
 - **Redes:** todas (YouTube, Instagram, TikTok, LinkedIn, Facebook…).
-- **Ritmo:** **1 YouTube al día, 3 reels al día, máximas historias** + **reels de prueba** de Instagram para testear ganchos con no seguidores.
+- **Ritmo:** **3 YouTube por semana (martes, jueves y domingo), 2 reels al día, 5–8 historias al día** + **reels de prueba** de Instagram para testear ganchos con no seguidores.
 - **Siempre sales tú** a cámara, a partir de contenido pregrabado.
-- **Sistema de producción:** 1 sesión de grabación a la semana (3–4 h), **siempre en la oficina y con el mismo encuadre**; la obra sale como imágenes de apoyo grabadas con el móvil en las visitas → 7 vídeos largos → el equipo de marketing saca 3 reels por vídeo, historias y posts de LinkedIn.
-- Regla: si no se llega, bajar a 3 YouTube/semana antes que bajar calidad.
+- **Sistema de producción:** 2 sesiones de grabación al principio de cada mes y una corta a mitad, **siempre en la oficina y con el mismo encuadre**; la obra sale como imágenes de apoyo grabadas con el móvil en las visitas → 12 vídeos largos al mes con 3 reels grabados cada uno → el equipo de marketing saca recortes, historias y posts de LinkedIn.
+- Regla: si no se llega, bajar a 2 YouTube/semana antes que bajar calidad.
 - **Fotos:** sesión sencilla en una obra de Solaso (casco, planos, equipo) hecha por tu equipo.
 
 ## 7. Web y embudo técnico
@@ -136,7 +138,7 @@ Lo que tiene que pasar:
 Con ese ritmo, la meta queda a unos **6–8 meses** del primer cliente. Capacidad: 9 clientes a unas 6–8 h al mes cada uno son 55–70 h, asumible con la dedicación prevista.
 
 - **Dedicación:** más de 8 h/día, lunes a sábado si hace falta.
-- **Plazo:** empezar a facturar en un máximo de **20 días**.
+- **Plazo:** empezar a facturar en un máximo de **30 días**.
 
 ## 9. Pendientes
 

@@ -47,6 +47,7 @@ Para grabar los seis en **una sola sesión en la oficina** (3–4 h). Cada víde
 2. **Un canal que se pueda encender y apagar.** En nuestro caso, anuncios de pago. Si necesito más contactos, subo; si estoy lleno, bajo.
 3. **Un filtro antes de la visita.** No todos los contactos valen: unas preguntas por teléfono o formulario ahorran muchas visitas perdidas. **[TU EJEMPLO: una pregunta que hacéis siempre antes de ir a ver una obra]**
 4. **Contestar rápido.** El que contesta primero suele hacer la visita.
+5. **Es una habilidad, y se delega.** Tuviste que aprender a conseguir clientes; cuando ya sabes cómo funciona, lo puede llevar otra persona.
 
 **Cierre (6:00–7:00)**
 
@@ -66,9 +67,18 @@ Para grabar los seis en **una sola sesión en la oficina** (3–4 h). Cada víde
 
 **Los tres fallos (0:20–5:30)**
 
-1. **Mandar el presupuesto por correo y esperar.** Un PDF con un número al final se compara solo por precio. Nosotros lo presentamos y lo explicamos. **[TU EJEMPLO: cómo presentáis hoy un presupuesto]**
-2. **No preguntar en la visita.** Antes medía y me iba. Ahora pregunto: para cuándo lo quiere, qué presupuesto maneja, quién decide, con cuántas empresas está hablando. **[TU EJEMPLO: una visita en la que una pregunta te cambió el presupuesto]**
-3. **No hacer seguimiento.** La mayoría no dice que no: simplemente no contesta. Tener una fecha para volver a llamar marca la diferencia. **[TU EJEMPLO: una obra que se firmó gracias a insistir]**
+1. **Mandar un PDF y esperar a ciegas.** Un PDF con un número al final se compara solo por precio, y no sabes ni si lo han abierto.
+
+   > «Yo no mando el presupuesto en PDF. Se lo mando al cliente por WhatsApp, pero es un documento web: lo abre en el móvil, y yo puedo ver si lo ha abierto y qué ha mirado. Si se ha parado en la cocina, ya sé de qué tenemos que hablar cuando le llame.»
+
+   Enséñalo en pantalla con un presupuesto de prueba, sin datos de clientes. No digas qué programa es ni lo vendas: la idea es no quedarse a ciegas.
+2. **No preguntar en la visita.** Si solo mides y te vas, presupuestas a ciegas.
+
+   > «En la primera visita necesito saberlo todo. Cuatro preguntas: qué quieres, cómo lo quieres, cuándo lo quieres hacer y qué presupuesto tienes previsto para la reforma. Con eso te preparo un presupuesto a medida, no uno cualquiera.»
+
+3. **No hacer seguimiento.** La mayoría no dice que no: simplemente no contesta. Tener una fecha para volver a llamar marca la diferencia. Y si ves que ha abierto el presupuesto, ya sabes que es buen momento.
+
+   > «Esto no lo llevo de memoria. Es la parte comercial y está en el CRM: cada cliente tiene su ficha, en qué punto está y cuándo toca volver a llamarle. Si depende de que te acuerdes, un día se te olvida.»
 
 **La idea de fondo (5:30–6:30)**
 
@@ -79,7 +89,7 @@ Para grabar los seis en **una sola sesión en la oficina** (3–4 h). Cada víde
 
 > «Cerrar más obras no es rebajar el precio: es hacer bien la visita, presentar bien el presupuesto y hacer seguimiento. Y ojo: firmar una obra con el presupuesto mal hecho es peor que no firmarla. En la guía gratis te cuento los 7 sitios por donde se escapa el margen. Enlace abajo.»
 
-**Reels:** «Deja de mandar presupuestos por correo.» · «Las 4 preguntas que hago en cada visita.» · «No te dicen que no: te dejan de contestar.»
+**Reels:** «Deja de mandar presupuestos en PDF.» · «Las 4 preguntas que hago en cada visita.» · «No te dicen que no: te dejan de contestar.»
 
 **Título:** «Te piden presupuesto y desaparecen: los 3 fallos que cometía» · **Miniatura:** móvil en la mano sin mensajes, texto «¿Y EL CLIENTE?».
 

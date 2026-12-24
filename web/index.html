@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carlos Vizhñay · Consultoría para empresas de reformas</title>
+<meta name="description" content="Ayudo a empresarios de la reforma y la construcción a conseguir más clientes, cerrar más obras y saber lo que ganan en cada una.">
+<meta name="theme-color" content="#141b26">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23c8371e'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='700' font-size='30' fill='%23fff' text-anchor='middle'%3ECV%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="/fuente.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Schibsted Grotesk";src:url(/fuente.woff2) format("woff2");font-weight:400 900;font-display:swap}
+html{scroll-behavior:smooth}
+.velo{position:absolute;inset:0;background:rgba(13,18,26,.35)}
+.portada{min-height:min(760px,100svh)}
+.hero{position:relative;box-sizing:border-box;width:100%;max-width:1120px;margin:auto;padding:48px 24px;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);grid-template-areas:"t v" "a v";grid-template-rows:auto auto;align-content:center;gap:20px 40px}
+.hero h1{grid-area:t;align-self:end;margin:0;font-size:clamp(25px,3.1vw,39px);line-height:1.08;letter-spacing:-.025em;font-weight:600;text-wrap:balance}
+.accion{grid-area:a;align-self:start}
+.accion p{margin:0 0 24px;font-size:19px;line-height:1.45;max-width:36ch}
+.botones{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px}
+.boton{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:999px;background:#c8371e;color:#fff;font-size:17px;font-weight:600;text-decoration:none}
+.enlace{display:inline-flex;align-items:center;min-height:44px;color:#fff;font-size:17px;font-weight:600;text-underline-offset:4px}
+.video{grid-area:v;align-self:center;aspect-ratio:16/9;width:100%;max-width:calc((100svh - 190px)*16/9);justify-self:end;box-sizing:border-box;border-radius:14px;background:#56657a;border:1px solid rgba(255,255,255,.25);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:12px;text-align:center;font-size:16px;color:#fff}
+@media(max-width:760px){
+.velo{background:rgba(13,18,26,.72)}
+.portada{min-height:0}
+.portada nav{gap:0 16px!important;flex-wrap:nowrap!important}
+.portada nav a[href="#metodo"],.portada nav a[href="#guia"]{display:none}
+.hero{display:flex;flex-direction:column;gap:14px;padding:32px 24px 28px}
+.hero h1{align-self:stretch;font-size:clamp(20px,6.9vw,31px)}
+.video{align-self:stretch;max-width:none}
+.video svg{width:56px;height:56px}
+.accion p{font-size:17px;margin-bottom:16px;max-width:none}
+.botones{flex-direction:column;gap:4px}
+}
+@media(min-width:761px) and (max-height:480px){.hero{padding:20px 24px 16px;gap:10px 32px}.hero h1{font-size:25px}.accion p{font-size:16px;margin-bottom:12px}.video{max-width:calc((100svh - 90px)*16/9)}}
+@media(max-width:760px) and (max-height:600px){.hero{gap:10px}.accion p{font-size:16px;margin-bottom:12px}}
+.sec{max-width:1120px;margin:0 auto;padding:128px 24px 0;box-sizing:border-box}
+#suena{padding-top:104px}
+.sec h2{margin:0;font-size:clamp(32px,4.4vw,52px);line-height:1.08;letter-spacing:-.025em;font-weight:600;text-wrap:balance}
+.dos{display:flex;flex-wrap:wrap;gap:40px 64px}
+.dos>h2{flex:1 1 300px}.dos>:last-child{flex:2 1 340px;min-width:0}
+.lista{list-style:none;margin:0;padding:0}
+.lista li{padding:18px 0;border-top:1px solid #dcdcd9;font-size:20px;line-height:1.4}
+.texto p{margin:0 0 20px;font-size:20px;line-height:1.5;max-width:56ch}
+.columnas{display:flex;flex-wrap:wrap;gap:40px 64px;margin-top:48px}
+.columnas>div{flex:1 1 300px;min-width:0}
+.columnas h3{margin:0 0 16px;font-size:22px;font-weight:600}
+.columnas .lista li{font-size:18px;padding:14px 0}
+.dudas details{border-top:1px solid #dcdcd9}
+.dudas summary{padding:18px 0;font-size:20px;font-weight:600;line-height:1.35;cursor:pointer}
+.dudas summary:focus-visible{outline:3px solid #c8371e;outline-offset:4px}
+.dudas p{margin:0 0 20px;font-size:18px;line-height:1.5;color:#55554f;max-width:60ch}
+.accion .aval{margin:14px 0 0;font-size:16px;line-height:1.4;color:#fff}
+.aval strong{font-weight:600}
+.barra{display:none}
+@media(max-width:760px){
+#inicio h2{font-size:30px!important}
+#metodo,#consultoria,#programas,.sec{padding-top:72px!important}
+#suena{padding-top:56px!important}
+.dos{gap:24px}
+.lista li,.texto p{font-size:18px}
+.lista li{padding:14px 0}
+.columnas{gap:32px;margin-top:28px}
+.dudas summary{font-size:18px;padding:16px 0}
+#metodo{gap:24px!important}
+#metodo li{padding:16px 0!important;gap:12px!important}
+#metodo li p{font-size:17px!important}
+#consultoria>div,#programas>div{margin-top:28px!important}
+#consultoria>div{gap:20px!important}
+#consultoria>div>div{flex-basis:100%!important;padding-top:14px!important;border-top-width:1px!important}
+#consultoria>div>div p{margin:2px 0 4px!important}
+#programas>div{gap:16px!important}
+#programas>div>div{padding:24px 20px!important}
+#programas>div>div p[style*="min-height"]{min-height:0!important;margin-bottom:16px!important}
+#programas li{padding:10px 0!important}
+#guia{margin-top:72px!important}
+#guia>div{padding-top:56px!important;padding-bottom:56px!important}
+#inicio a[href^="https://wa.me"]:not(.enlace){width:100%;justify-content:center;box-sizing:border-box}
+footer{padding-bottom:104px!important;justify-content:center;text-align:center}
+footer span{margin-right:0!important}
+.hero,#inicio h2,.texto,.columnas h3,#consultoria,#guia{text-align:center}
+#suena li,#consultoria p{text-align:center;text-wrap:balance}
+#inicio h2{margin-left:auto!important;margin-right:auto!important}
+.accion p,.texto p,#guia p{margin-left:auto!important;margin-right:auto!important;text-wrap:balance}
+#programas>div:last-child p{width:100%;text-align:center;text-wrap:balance}
+.barra{display:block;position:fixed;left:0;right:0;bottom:0;z-index:5;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid #dcdcd9;font-family:"Schibsted Grotesk",system-ui,sans-serif;transform:translateY(110%);visibility:hidden;transition:transform .2s,visibility .2s}
+.barra.ver{transform:none;visibility:visible}
+.barra a{display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:999px;background:#c8371e;color:#fff;font-size:17px;font-weight:600;text-decoration:none}
+}
+@media(prefers-reduced-motion:reduce){.barra{transition:none}}
+body{margin:0}
+a{color:#141414}
+a:hover{text-decoration:underline!important;text-underline-offset:4px}
+a:focus-visible{outline:3px solid #c8371e;outline-offset:4px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div id="inicio" style="container-type: inline-size; background: #ffffff; color: #141414; font-family: 'Schibsted Grotesk', system-ui, sans-serif">
+<div class="portada" style="position: relative; background: #141b26; color: #ffffff; display: flex; flex-direction: column">
+<svg aria-hidden="true" viewBox="0 0 1600 900" preserveAspectRatio="xMaxYMax slice" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block">
+<defs><linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#141b26"></stop><stop offset="0.55" stop-color="#37475b"></stop><stop offset="1" stop-color="#8d949c"></stop></linearGradient>
+<linearGradient id="sombra" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0d121a" stop-opacity="0.88"></stop><stop offset="0.45" stop-color="#0d121a" stop-opacity="0.75"></stop><stop offset="0.75" stop-color="#0d121a" stop-opacity="0"></stop></linearGradient></defs>
+<rect width="1600" height="900" fill="url(#cielo)"></rect>
+<path fill="#3a4859" d="M520 500h90v401h-90zM661 430h28v91h-28zM652 520h46v131h-46zM640 650h70v251h-70zM667 430L672 384L673 370V280h4V370L678 384L683 430zM740 520h110v381h-110zM880 900V470L960 400V900zM985 470h100v431h-100zM1110 380h70v521h-70zM1210 500h120v401h-120zM1374 420h32v91h-32zM1364 510h53v131h-53zM1350 640h80v261h-80zM1380 420L1386 374L1388 360V270h4V360L1394 374L1400 420zM1460 480h150v421h-150zM300 600h120v301h-120zM150 640h100v261h-100zM0 610h140v291h-140zM420 570h90v331h-90z"></path><path fill="#d9c7a3" fill-opacity="0.35" d="M533 546h4v6h-4zM545 562h4v6h-4zM581 562h4v6h-4zM533 626h4v6h-4zM569 642h4v6h-4zM533 786h4v6h-4zM581 818h4v6h-4zM593 850h4v6h-4zM569 866h4v6h-4zM661 630h4v6h-4zM661 776h4v6h-4zM685 776h4v6h-4zM673 792h4v6h-4zM673 808h4v6h-4zM685 808h4v6h-4zM673 840h4v6h-4zM799 582h4v6h-4zM823 582h4v6h-4zM823 646h4v6h-4zM811 694h4v6h-4zM835 774h4v6h-4zM775 806h4v6h-4zM799 838h4v6h-4zM811 854h4v6h-4zM918 526h4v6h-4zM906 574h4v6h-4zM942 622h4v6h-4zM906 686h4v6h-4zM930 750h4v6h-4zM942 830h4v6h-4zM930 846h4v6h-4zM894 862h4v6h-4zM1021 612h4v6h-4zM1045 740h4v6h-4zM1045 788h4v6h-4zM1069 804h4v6h-4zM997 852h4v6h-4zM1167 442h4v6h-4zM1167 458h4v6h-4zM1131 586h4v6h-4zM1143 602h4v6h-4zM1167 746h4v6h-4zM1155 778h4v6h-4zM1155 810h4v6h-4zM1256 562h4v6h-4zM1256 578h4v6h-4zM1268 578h4v6h-4zM1232 674h4v6h-4zM1280 690h4v6h-4zM1304 738h4v6h-4zM1268 754h4v6h-4zM1316 770h4v6h-4zM1304 802h4v6h-4zM1268 818h4v6h-4zM1244 834h4v6h-4zM1292 850h4v6h-4zM1388 556h4v6h-4zM1400 620h4v6h-4zM1364 670h4v6h-4zM1400 670h4v6h-4zM1364 734h4v6h-4zM1376 830h4v6h-4zM1364 862h4v6h-4zM1473 510h4v6h-4zM1533 510h4v6h-4zM1593 510h4v6h-4zM1557 606h4v6h-4zM1545 622h4v6h-4zM1581 622h4v6h-4zM1509 638h4v6h-4zM1509 670h4v6h-4zM1497 718h4v6h-4zM1593 718h4v6h-4zM1485 734h4v6h-4zM1533 750h4v6h-4zM1545 782h4v6h-4zM1533 846h4v6h-4zM310 646h4v6h-4zM358 646h4v6h-4zM394 678h4v6h-4zM358 790h4v6h-4zM334 854h4v6h-4zM382 854h4v6h-4zM198 686h4v6h-4zM186 702h4v6h-4zM162 718h4v6h-4zM162 766h4v6h-4zM234 782h4v6h-4zM174 798h4v6h-4zM186 862h4v6h-4zM198 878h4v6h-4zM98 656h4v6h-4zM26 736h4v6h-4zM74 752h4v6h-4zM110 768h4v6h-4zM62 848h4v6h-4zM481 584h4v6h-4zM433 616h4v6h-4zM469 632h4v6h-4zM433 648h4v6h-4zM445 648h4v6h-4zM445 664h4v6h-4zM457 680h4v6h-4zM493 792h4v6h-4zM457 872h4v6h-4z"></path><path fill="#222d3b" d="M690 560h110v341h-110zM875 330h60v91h-60zM856 420h99v131h-99zM830 550h150v351h-150zM887 330L898 284L903 270V180h4V270L912 284L923 330zM1010 470h90v431h-90zM1330 900L1351 300H1439L1460 900zM1393 300v-120h4v120zM1480 520h130v381h-130zM560 650h110v251h-110zM1120 590h80v311h-80zM200 720h150v181h-150zM380 700h140v201h-140zM0 700h170v201h-170z"></path><path fill="#ecd5a3" fill-opacity="0.6" d="M756 574h5v7h-5zM782 608h5v7h-5zM716 625h5v7h-5zM782 625h5v7h-5zM768 642h5v7h-5zM768 727h5v7h-5zM742 829h5v7h-5zM742 846h5v7h-5zM890 344h5v7h-5zM890 395h5v7h-5zM916 395h5v7h-5zM909 468h5v7h-5zM870 502h5v7h-5zM883 564h5v7h-5zM948 581h5v7h-5zM961 581h5v7h-5zM857 615h5v7h-5zM870 615h5v7h-5zM896 615h5v7h-5zM909 615h5v7h-5zM948 615h5v7h-5zM896 700h5v7h-5zM883 717h5v7h-5zM948 785h5v7h-5zM870 819h5v7h-5zM922 870h5v7h-5zM948 870h5v7h-5zM1046 484h5v7h-5zM1020 501h5v7h-5zM1046 501h5v7h-5zM1059 535h5v7h-5zM1033 603h5v7h-5zM1085 603h5v7h-5zM1072 637h5v7h-5zM1033 671h5v7h-5zM1046 671h5v7h-5zM1085 671h5v7h-5zM1033 722h5v7h-5zM1085 722h5v7h-5zM1046 756h5v7h-5zM1059 756h5v7h-5zM1020 773h5v7h-5zM1072 790h5v7h-5zM1059 824h5v7h-5zM1033 858h5v7h-5zM1085 858h5v7h-5zM1059 875h5v7h-5zM1380 341h5v7h-5zM1406 341h5v7h-5zM1380 375h5v7h-5zM1392 375h5v7h-5zM1406 375h5v7h-5zM1418 375h5v7h-5zM1392 392h5v7h-5zM1366 409h5v7h-5zM1418 443h5v7h-5zM1392 460h5v7h-5zM1392 494h5v7h-5zM1392 579h5v7h-5zM1380 630h5v7h-5zM1392 630h5v7h-5zM1406 630h5v7h-5zM1392 647h5v7h-5zM1418 698h5v7h-5zM1366 732h5v7h-5zM1380 732h5v7h-5zM1418 749h5v7h-5zM1366 766h5v7h-5zM1392 766h5v7h-5zM1406 817h5v7h-5zM1406 834h5v7h-5zM1516 534h5v7h-5zM1542 534h5v7h-5zM1568 551h5v7h-5zM1530 568h5v7h-5zM1594 568h5v7h-5zM1542 585h5v7h-5zM1490 602h5v7h-5zM1582 602h5v7h-5zM1556 619h5v7h-5zM1594 738h5v7h-5zM1542 755h5v7h-5zM1582 755h5v7h-5zM1504 772h5v7h-5zM1582 823h5v7h-5zM1504 857h5v7h-5zM1530 857h5v7h-5zM612 664h5v7h-5zM652 664h5v7h-5zM586 732h5v7h-5zM626 732h5v7h-5zM638 732h5v7h-5zM586 749h5v7h-5zM612 766h5v7h-5zM638 834h5v7h-5zM626 851h5v7h-5zM586 868h5v7h-5zM600 868h5v7h-5zM1132 604h5v7h-5zM1132 621h5v7h-5zM1184 621h5v7h-5zM1132 638h5v7h-5zM1132 655h5v7h-5zM1132 706h5v7h-5zM1170 723h5v7h-5zM1132 757h5v7h-5zM1158 774h5v7h-5zM1158 791h5v7h-5zM1170 859h5v7h-5zM1158 876h5v7h-5zM266 768h5v7h-5zM318 768h5v7h-5zM331 768h5v7h-5zM331 785h5v7h-5zM318 802h5v7h-5zM292 819h5v7h-5zM240 836h5v7h-5zM266 836h5v7h-5zM253 853h5v7h-5zM331 853h5v7h-5zM331 870h5v7h-5zM467 731h5v7h-5zM428 748h5v7h-5zM402 765h5v7h-5zM467 782h5v7h-5zM389 816h5v7h-5zM467 816h5v7h-5zM493 816h5v7h-5zM415 833h5v7h-5zM441 833h5v7h-5zM402 867h5v7h-5zM467 867h5v7h-5zM493 867h5v7h-5zM76 714h5v7h-5zM24 731h5v7h-5zM63 731h5v7h-5zM50 748h5v7h-5zM89 748h5v7h-5zM115 748h5v7h-5zM89 765h5v7h-5zM24 782h5v7h-5zM37 799h5v7h-5zM50 799h5v7h-5zM128 799h5v7h-5zM11 816h5v7h-5zM76 833h5v7h-5zM50 850h5v7h-5zM50 867h5v7h-5zM128 867h5v7h-5z"></path><path fill="#121923" d="M1080 250h160v651h-160zM1250 610h70v291h-70zM960 900V710L1070 640V900zM1450 640h170v261h-170zM760 740h170v161h-170zM480 800h240v101h-240zM0 830h460v71h-460z"></path><path fill="#f6dda6" fill-opacity="0.85" d="M1172 264h7v9h-7zM1108 284h7v9h-7zM1140 284h7v9h-7zM1188 304h7v9h-7zM1140 324h7v9h-7zM1092 344h7v9h-7zM1140 344h7v9h-7zM1156 344h7v9h-7zM1188 344h7v9h-7zM1172 384h7v9h-7zM1092 444h7v9h-7zM1124 484h7v9h-7zM1204 484h7v9h-7zM1204 544h7v9h-7zM1220 544h7v9h-7zM1092 584h7v9h-7zM1188 604h7v9h-7zM1220 604h7v9h-7zM1092 664h7v9h-7zM1156 724h7v9h-7zM1188 724h7v9h-7zM1204 724h7v9h-7zM1092 744h7v9h-7zM1156 744h7v9h-7zM1188 744h7v9h-7zM1204 744h7v9h-7zM1124 784h7v9h-7zM1172 784h7v9h-7zM1204 784h7v9h-7zM1220 784h7v9h-7zM1124 824h7v9h-7zM1172 824h7v9h-7zM1188 824h7v9h-7zM1266 704h7v9h-7zM1266 824h7v9h-7zM1282 824h7v9h-7zM1298 824h7v9h-7zM1298 844h7v9h-7zM1282 864h7v9h-7zM972 734h7v9h-7zM1020 734h7v9h-7zM1004 754h7v9h-7zM988 814h7v9h-7zM1476 654h7v9h-7zM1476 674h7v9h-7zM1492 674h7v9h-7zM1572 674h7v9h-7zM1604 674h7v9h-7zM1556 694h7v9h-7zM1492 734h7v9h-7zM1572 734h7v9h-7zM1524 754h7v9h-7zM1540 794h7v9h-7zM1572 814h7v9h-7zM1460 834h7v9h-7zM1492 834h7v9h-7zM1460 874h7v9h-7zM1556 874h7v9h-7zM1572 874h7v9h-7zM802 754h7v9h-7zM866 754h7v9h-7zM898 754h7v9h-7zM850 774h7v9h-7zM802 794h7v9h-7zM818 814h7v9h-7zM802 834h7v9h-7zM818 834h7v9h-7zM834 834h7v9h-7zM770 874h7v9h-7zM524 814h7v9h-7zM652 814h7v9h-7zM588 834h7v9h-7zM556 854h7v9h-7zM524 874h7v9h-7zM684 874h7v9h-7zM26 844h7v9h-7zM106 844h7v9h-7zM202 844h7v9h-7zM266 844h7v9h-7zM346 844h7v9h-7zM426 844h7v9h-7zM234 864h7v9h-7z"></path>
+<rect width="1600" height="900" fill="url(#sombra)"></rect>
+</svg>
+<div class="velo" aria-hidden="true"></div>
+<section class="hero">
+<h1>Haz crecer tu empresa de reformas sin perder dinero</h1>
+<!-- VIDEO: sustituir este hueco por el vídeo de 3 minutos (sin arranque automático, con subtítulos). La portada del vídeo es la foto de Carlos con los edificios detrás -->
+<div class="video"><svg aria-hidden="true" width="72" height="72" viewBox="0 0 72 72"><circle cx="36" cy="36" r="36" fill="#c8371e"></circle><path d="M29 23v26l21-13z" fill="#fff"></path></svg><span>Tu vídeo de 3 minutos, con tu foto de portada</span></div>
+<div class="accion">
+<p>Ayudo a empresarios de la reforma y la construcción a conseguir más clientes, cerrar más obras y saber lo que ganan en cada una.</p>
+<div class="botones"><a class="boton" href="https://wa.me/34624285063?text=Hola%20Carlos%2C%20tengo%20una%20empresa%20de%20reformas%20y%20quiero%20contarte%20mi%20caso">Cuéntame tu caso</a><a class="enlace" href="https://wa.me/34624285063?text=Hola%20Carlos%2C%20quiero%20la%20gu%C3%ADa%20de%20las%207%20fugas%20de%20margen">Guía gratis</a></div>
+<p class="aval"><strong>+7 años en la construcción</strong></p>
+</div>
+</section></div>
+<main>
+<section id="suena" class="sec dos">
+<h2>¿Te suena alguna?</h2>
+<ul class="lista"><li>Hay meses en los que no entra ningún cliente nuevo.</li><li>Te piden presupuesto, dedicas horas a hacerlo y no vuelven a contestar.</li><li>Una obra que parecía buena acaba sin dejarte casi nada.</li><li>Haces extras por el camino y al final no los cobras.</li><li>Si tú no estás encima, las cosas se paran.</li></ul>
+</section>
+<section id="metodo" style="max-width: 1120px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; padding-top: 128px; display: flex; flex-wrap: wrap; gap: 40px 64px">
+<h2 style="margin: 0; font-size: clamp(32px, 4.4cqw, 52px); line-height: 1.08; letter-spacing: -0.025em; font-weight: 600; text-wrap: balance; flex: 1 1 300px">Cinco cosas que ordenar, en este orden</h2>
+<ol style="flex: 2 1 340px; min-width: 0; list-style: none; margin: 0; padding: 0"><li style="display: flex; gap: 24px; padding: 24px 0; border-top: 1px solid #dcdcd9"><span style="flex: 0 0 24px; font-size: 18px; font-weight: 600; color: #c8371e; line-height: 1.4">1</span><div><h3 style="margin: 0 0 4px; font-size: 22px; font-weight: 600; line-height: 1.25">Captación</h3><p style="margin: 0; font-size: 18px; line-height: 1.5; color: #55554f">Anuncios en redes sociales para que te escriban clientes sin depender del boca a boca.</p></div></li><li style="display: flex; gap: 24px; padding: 24px 0; border-top: 1px solid #dcdcd9"><span style="flex: 0 0 24px; font-size: 18px; font-weight: 600; color: #c8371e; line-height: 1.4">2</span><div><h3 style="margin: 0 0 4px; font-size: 22px; font-weight: 600; line-height: 1.25">Cierre</h3><p style="margin: 0; font-size: 18px; line-height: 1.5; color: #55554f">Qué preguntar en la visita, cómo presentar el presupuesto y cuándo volver a llamar.</p></div></li><li style="display: flex; gap: 24px; padding: 24px 0; border-top: 1px solid #dcdcd9"><span style="flex: 0 0 24px; font-size: 18px; font-weight: 600; color: #c8371e; line-height: 1.4">3</span><div><h3 style="margin: 0 0 4px; font-size: 22px; font-weight: 600; line-height: 1.25">Gestión de obra</h3><p style="margin: 0; font-size: 18px; line-height: 1.5; color: #55554f">Plazos, gremios y material cerrados antes de dar el primer golpe.</p></div></li><li style="display: flex; gap: 24px; padding: 24px 0; border-top: 1px solid #dcdcd9"><span style="flex: 0 0 24px; font-size: 18px; font-weight: 600; color: #c8371e; line-height: 1.4">4</span><div><h3 style="margin: 0 0 4px; font-size: 22px; font-weight: 600; line-height: 1.25">Sistema</h3><p style="margin: 0; font-size: 18px; line-height: 1.5; color: #55554f">Que tu equipo sepa qué hacer sin llamarte para todo.</p></div></li><li style="display: flex; gap: 24px; padding: 24px 0; border-top: 1px solid #dcdcd9"><span style="flex: 0 0 24px; font-size: 18px; font-weight: 600; color: #c8371e; line-height: 1.4">5</span><div><h3 style="margin: 0 0 4px; font-size: 22px; font-weight: 600; line-height: 1.25">Margen</h3><p style="margin: 0; font-size: 18px; line-height: 1.5; color: #55554f">Saber cuánto ganas en cada obra cuando todavía puedes corregirlo.</p></div></li></ol>
+</section>
+<section id="quien" class="sec dos">
+<h2>Yo también tengo una empresa de reformas</h2>
+<div class="texto">
+<p>Soy Carlos Vizhñay, fundador de Grupo Solaso.</p>
+<p>En mi primera obra, el dinero se me fue en impuestos, porque estaba mal colocado fiscalmente y no lo sabía.</p>
+<p>Conseguir clientes también lo tuve que aprender. Hoy me llegan con anuncios en redes sociales. Lo que uso en mi empresa es lo que te enseño a montar en la tuya.</p>
+</div>
+</section>
+<section id="consultoria" style="max-width: 1120px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; padding-top: 128px">
+<h2 style="margin: 0; font-size: clamp(32px, 4.4cqw, 52px); line-height: 1.08; letter-spacing: -0.025em; font-weight: 600; text-wrap: balance; max-width: 22ch">No llevo tus obras.<br>Te ayudo a conseguir más y a llevarlas mejor.</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 40px 32px; margin-top: 56px"><div style="flex: 1 1 220px; min-width: 0; border-top: 2px solid #141414; padding-top: 20px"><h3 style="margin: 0; font-size: 22px; font-weight: 600">Te escucho</h3><p style="margin: 4px 0 12px; font-size: 16px; color: #b02e18; font-weight: 500">45 minutos</p><p style="margin: 0; font-size: 17px; line-height: 1.5; color: #55554f">Una videollamada gratis. Me cuentas qué te preocupa y te digo si te puedo ayudar.</p></div><div style="flex: 1 1 220px; min-width: 0; border-top: 2px solid #141414; padding-top: 20px"><h3 style="margin: 0; font-size: 22px; font-weight: 600">Diagnóstico</h3><p style="margin: 4px 0 12px; font-size: 16px; color: #b02e18; font-weight: 500">1 semana</p><p style="margin: 0; font-size: 17px; line-height: 1.5; color: #55554f">Miramos de dónde vienen tus clientes, qué presupuestos cierras y qué ganas. Sabrás qué arreglar primero.</p></div><div style="flex: 1 1 220px; min-width: 0; border-top: 2px solid #141414; padding-top: 20px"><h3 style="margin: 0; font-size: 22px; font-weight: 600">Implantación</h3><p style="margin: 4px 0 12px; font-size: 16px; color: #b02e18; font-weight: 500">2 semanas como máximo</p><p style="margin: 0; font-size: 17px; line-height: 1.5; color: #55554f">Ponemos en marcha lo que más falta te hace: conseguir clientes, cerrar obras o controlar los números.</p></div><div style="flex: 1 1 220px; min-width: 0; border-top: 2px solid #141414; padding-top: 20px"><h3 style="margin: 0; font-size: 22px; font-weight: 600">Acompañamiento</h3><p style="margin: 4px 0 12px; font-size: 16px; color: #b02e18; font-weight: 500">De 30 días a 12 semanas</p><p style="margin: 0; font-size: 17px; line-height: 1.5; color: #55554f">Una llamada cada semana y tres tareas concretas. Entre medias, me escribes por WhatsApp.</p></div></div>
+</section>
+<section id="programas" style="max-width: 1120px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; padding-top: 128px">
+<h2 style="margin: 0; font-size: clamp(32px, 4.4cqw, 52px); line-height: 1.08; letter-spacing: -0.025em; font-weight: 600; text-wrap: balance">Tres programas. Todos empiezan por saber qué falla.</h2>
+<div style="display: flex; flex-wrap: wrap; align-items: stretch; gap: 24px; margin-top: 56px"><div style="flex: 1 1 290px; min-width: 0; box-sizing: border-box; border-radius: 16px; border: 1px solid #dcdcd9; background: #ffffff; color: #141414; padding: 32px 28px"><div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; min-height: 32px"><h3 style="margin: 0; font-size: 24px; font-weight: 600">Arranque</h3></div><p style="margin: 4px 0 24px; font-size: 17px; color: #55554f">30 días</p><p style="margin: 0; font-size: 40px; line-height: 1.1; font-weight: 600; letter-spacing: -0.02em">1.800 €</p><p style="margin: 6px 0 24px; font-size: 16px; color: #55554f">+ IVA. Un pago al empezar</p><p style="margin: 0 0 24px; font-size: 18px; line-height: 1.4; min-height: 50px">Para saber qué falla y arreglar lo más urgente.</p><ul style="list-style: none; margin: 0; padding: 0"><li style="padding: 12px 0; border-top: 1px solid #dcdcd9; font-size: 17px; line-height: 1.4; font-weight: 400">Diagnóstico y plan por escrito</li><li style="padding: 12px 0; border-top: 1px solid #dcdcd9; font-size: 17px; line-height: 1.4; font-weight: 400">Llamada cada semana y dudas por WhatsApp</li><li style="padding: 12px 0; border-top: 1px solid #dcdcd9; font-size: 17px; line-height: 1.4; font-weight: 400">Plantilla de presupuesto y control de obra</li><li style="padding: 12px 0; border-top: 1px solid #dcdcd9; font-size: 17px; line-height: 1.4; font-weight: 400">Nos centramos en 1 problema: el más urgente</li></ul></div><div style="flex: 1 1 290px; min-width: 0; box-sizing: border-box; border-radius: 16px; border: 1px solid #dcdcd9; background: #ffffff; color: #141414; padding: 32px 28px"><div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; min-height: 32px"><h3 style="margin: 0; font-size: 24px; font-weight: 600">Avance</h3></div><p style="margin: 4px 0 24px; font-size: 17px; color: #55554f">8 semanas</p><p style="margin: 0; font-size: 40px; line-height: 1.1; font-weight: 600; letter-spacing: -0.02em">3.200 €</p><p style="margin: 6px 0 24px; font-size: 16px; color: #55554f">+ IVA. 2 pagos de 1.600 €</p><p style="margin: 0 0 24px; font-size: 18px; line-height: 1.4; min-height: 50px">Para conseguir más clientes, cerrar más obras y saber lo que ganas.</p><ul style="list-style: none; margin: 0; padding: 0"><li style="padding: 12px 0; border-top: 1px solid #dcdcd9; font-size: 17px; line-height: 1.4; font-weight: 600">Todo lo de Arranque</li><li style="padding: 12px 0; border-top: 1px solid #dcdcd9; font-size: 17px; line-height: 1.4; font-weight: 400">Captación: tu primera campaña de anuncios</li><li style="padding: 12px 0; border-top: 1px solid #dcdcd9; font-size: 17px; line-height: 1.4; font-weight: 400">Cierre: visita, presupuesto y seguimiento</li><li style="padding: 12px 0; border-top: 1px solid #dcdcd9; font-size: 17px; line-height: 1.4; font-weight: 400">Margen controlado en una obra real</li><li style="padding: 12px 0; border-top: 1px solid #dcdcd9; font-size: 17px; line-height: 1.4; font-weight: 400">Nos centramos en 2 problemas</li></ul></div><div style="flex: 1 1 290px; min-width: 0; box-sizing: border-box; border-radius: 16px; border: 1px solid #141414; background: #141414; color: #ffffff; padding: 32px 28px"><div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; min-height: 32px"><h3 style="margin: 0; font-size: 24px; font-weight: 600">Completo</h3><span style="font-size: 15px; font-weight: 600; background: #c8371e; color: #ffffff; border-radius: 999px; padding: 4px 12px">Recomendado</span></div><p style="margin: 4px 0 24px; font-size: 17px; color: #d2d2ce">12 semanas</p><p style="margin: 0; font-size: 40px; line-height: 1.1; font-weight: 600; letter-spacing: -0.02em">4.500 €</p><p style="margin: 6px 0 24px; font-size: 16px; color: #d2d2ce">+ IVA. 3 pagos de 1.500 €</p><p style="margin: 0 0 24px; font-size: 18px; line-height: 1.4; min-height: 50px">Para que tu empresa funcione sin depender de ti para todo.</p><ul style="list-style: none; margin: 0; padding: 0"><li style="padding: 12px 0; border-top: 1px solid #4a4a47; font-size: 17px; line-height: 1.4; font-weight: 600">Todo lo de Avance</li><li style="padding: 12px 0; border-top: 1px solid #4a4a47; font-size: 17px; line-height: 1.4; font-weight: 400">Procesos escritos, con un responsable</li><li style="padding: 12px 0; border-top: 1px solid #4a4a47; font-size: 17px; line-height: 1.4; font-weight: 400">Sesión de trabajo con tu equipo</li><li style="padding: 12px 0; border-top: 1px solid #4a4a47; font-size: 17px; line-height: 1.4; font-weight: 400">Nos centramos en 3 problemas</li><li style="padding: 12px 0; border-top: 1px solid #4a4a47; font-size: 17px; line-height: 1.4; font-weight: 400">Resultados: el antes y el después</li><li style="padding: 12px 0; border-top: 1px solid #4a4a47; font-size: 17px; line-height: 1.4; font-weight: 400">Un mes más de seguimiento</li></ul></div></div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 20px 32px; margin-top: 48px"><a href="https://wa.me/34624285063?text=Hola%20Carlos%2C%20tengo%20una%20empresa%20de%20reformas%20y%20quiero%20contarte%20mi%20caso" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; box-sizing: border-box; border-radius: 999px; background: #c8371e; color: #ffffff; border: 1.5px solid #c8371e; font-size: 17px; font-weight: 600; text-decoration: none">Cuéntame tu caso</a><p style="margin: 0; font-size: 17px; color: #55554f">Primero hablamos 45 minutos, gratis. Si no te puedo ayudar, te lo digo.</p></div>
+</section>
+<section id="para-quien" class="sec">
+<h2>No es para todo el mundo</h2>
+<div class="columnas">
+<div><h3>Es para ti si…</h3><ul class="lista"><li>Ya tienes una empresa de reformas o construcción con obras en marcha.</li><li>Quieres ordenarla y crecer, aunque haya que cambiar cosas.</li><li>Puedes dedicarle una hora a la semana.</li></ul></div>
+<div><h3>No es para ti si…</h3><ul class="lista"><li>Buscas a alguien que venda o lleve las obras por ti.</li><li>Quieres un truco que lo arregle en una semana.</li><li>Estás empezando: descarga antes la guía, que es gratis.</li></ul></div>
+</div>
+</section>
+<section id="dudas" class="sec dos">
+<h2>Preguntas antes de empezar</h2>
+<div class="dudas">
+<details><summary>¿Me garantizas resultados?</summary><p>No te prometo una cifra, porque también depende de lo que hagas tú. Te prometo el trabajo, el método y estar encima cada semana.</p></details>
+<details><summary>¿Me consigues tú los clientes?</summary><p>Te enseño a conseguirlos con anuncios en redes sociales. En Avance y Completo montamos juntos tu primera campaña, en tu cuenta. Lo que se gasta en anuncios lo pagas tú directamente a la red social. Si quieres que otro la lleve cada mes, se ve aparte.</p></details>
+<details><summary>No tengo tiempo. ¿Cuánto me va a llevar?</summary><p>Cuenta con una hora a la semana. Si no la tienes, mejor no empecemos todavía.</p></details>
+<details><summary>¿Es presencial?</summary><p>Es online, en toda España. Si quieres que vaya a tu empresa, lo hablamos y el desplazamiento se paga aparte.</p></details>
+<details><summary>¿Y si no sé qué programa elegir?</summary><p>Cuéntame tu caso y te digo cuál encaja. Si empiezas con uno y quieres seguir, pagas solo la diferencia.</p></details>
+</div>
+</section>
+<section id="guia" style="background: #f1f1ef; color: #141414; margin-top: 128px">
+<div style="max-width: 1120px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; padding-top: 88px; padding-bottom: 88px; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 32px 64px">
+<div style="flex: 1 1 440px; min-width: 0"><h2 style="margin: 0; font-size: clamp(32px, 4.4cqw, 52px); line-height: 1.08; letter-spacing: -0.025em; font-weight: 600; text-wrap: balance">Los 7 sitios por donde se escapa el margen en una obra</h2><p style="margin: 20px 0 0; font-size: 19px; line-height: 1.5; max-width: 44ch">Una guía gratis para revisar tu próxima obra y ver dónde se te va el dinero. Te la mando por WhatsApp.</p></div>
+<a href="https://wa.me/34624285063?text=Hola%20Carlos%2C%20quiero%20la%20gu%C3%ADa%20de%20las%207%20fugas%20de%20margen" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; box-sizing: border-box; border-radius: 999px; background: #c8371e; color: #ffffff; border: 1.5px solid #c8371e; font-size: 17px; font-weight: 600; text-decoration: none">Quiero la guía</a>
+</div></section>
+</main>
+<footer style="max-width: 1120px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; padding-top: 32px; padding-bottom: 32px; display: flex; flex-wrap: wrap; gap: 4px 28px; font-size: 16px; color: #55554f"><span style="padding: 10px 0; margin-right: auto">© Carlos Vizhñay · Fundador de Grupo Solaso</span><!-- LEGAL: enlaces a aviso legal y privacidad, obligatorios antes de abrir la web --></footer>
+</div>
+<div class="barra"><a href="https://wa.me/34624285063?text=Hola%20Carlos%2C%20tengo%20una%20empresa%20de%20reformas%20y%20quiero%20contarte%20mi%20caso">Cuéntame tu caso</a></div>
+<script>
+// En móvil, el botón fijo aparece al pasar la portada y se quita cuando ya hay otro botón a la vista
+(function(){
+  var barra=document.querySelector(".barra"),vistos=new Set();
+  if(!("IntersectionObserver" in window)){barra.classList.add("ver");return}
+  var o=new IntersectionObserver(function(es){
+    es.forEach(function(e){e.isIntersecting?vistos.add(e.target):vistos.delete(e.target)});
+    barra.classList.toggle("ver",vistos.size===0);
+  });
+  document.querySelectorAll('#inicio a[href^="https://wa.me"]').forEach(function(a){o.observe(a)});
+})();
+</script>
+</body>
+</html>
