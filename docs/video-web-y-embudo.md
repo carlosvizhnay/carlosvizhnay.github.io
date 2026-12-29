@@ -14,7 +14,7 @@
 
 *Mira a cámara y empieza directo, sin «hola».*
 
-> Si tienes una empresa de reformas o de construcción, o quieres dar el salto y montar la tuya, te ayudo en tres cosas: a que te entren más clientes, a firmar más presupuestos y a saber lo que ganas en cada obra. Soy Carlos Vizhñay, y en tres minutos te cuento qué hago, cómo trabajamos y cómo agendar una llamada conmigo.
+> Si te dedicas a la construcción, ya tengas tu empresa o quieras montarla, te ayudo en tres cosas: a que te entren más clientes, a firmar más presupuestos y a saber lo que ganas en cada obra. Soy Carlos Vizhñay, y en tres minutos te cuento qué hago, cómo trabajamos y cómo agendar una llamada conmigo.
 
 ### 2 · Su problema
 
