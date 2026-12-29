@@ -63,7 +63,7 @@
 
 La página de citas del CRM de Vértice (cuenta Vértice), que ya está conectada a su calendario y manda recordatorios. Falta crear en ella la cita de consultoría: hoy solo tiene la demostración del CRM y una llamada de 15 minutos.
 
-**WhatsApp (decidido el 29/12/2026):** el 624 28 50 63 pasa a ser solo de la consultoría. Vértice deja de usarlo y atiende por correo. Hasta que se haga el cambio lo sigue atendiendo el asistente de Vértice, así que la web no se abre antes.
+**WhatsApp (decidido el 29/12/2026, cambia lo anterior):** la consultoría tendrá un número nuevo, solo para ella. El 624 28 50 63 se queda en Vértice. Cuando esté el número nuevo hay que cambiarlo en la web (`web/`), la firma del correo y los enlaces de `docs/`.
 
 | Ajuste | Valor |
 |---|---|
