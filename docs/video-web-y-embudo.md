@@ -1,6 +1,6 @@
 # Vídeo de la web (3 minutos) y embudo
 
-**Para qué sirve:** es lo primero que ve todo el mundo. Tiene un solo objetivo: que quien encaja **agende la llamada**. Por el camino deja claro qué hacemos y qué no.
+**Para qué sirve:** es lo primero que ve todo el mundo. Tiene un solo objetivo: que quien encaja **agende la llamada**. La idea fuerte: ayudamos a crear sistemas en su empresa. Lo que no incluye la consultoría se explica en la llamada y en la propuesta, no en el vídeo.
 
 **Dónde va:** en la portada de la web, visible sin bajar en móvil y en ordenador. **Se graba:** el 30 de diciembre, al terminar la sesión B, en horizontal y en la oficina.
 
@@ -14,7 +14,7 @@
 
 *Mira a cámara y empieza directo, sin «hola».*
 
-> Si tienes una empresa de reformas o de construcción, te ayudo a tres cosas: a que te entren más clientes, a firmar más presupuestos y a saber lo que ganas en cada obra. Soy Carlos Vizhñay, y en tres minutos te cuento qué hago, qué no hago y cómo agendar una llamada conmigo.
+> Si tienes una empresa de reformas o de construcción, te ayudo a tres cosas: a que te entren más clientes, a firmar más presupuestos y a saber lo que ganas en cada obra. Soy Carlos Vizhñay, y en tres minutos te cuento qué hago, cómo trabajamos y cómo agendar una llamada conmigo.
 
 ### 2 · Su problema
 
@@ -40,11 +40,11 @@
 
 > ¿Y cómo lo hacemos? Primero miramos tus presupuestos, tus últimas obras y tus números, y vemos por dónde se te va el dinero. Con eso te hago un plan por escrito y arreglamos lo más urgente. Después hablamos cada semana por videollamada y sales con tareas concretas. Y si te surge una duda, me escribes por WhatsApp. No todas las empresas necesitan lo mismo: en la llamada vemos juntos qué te encaja a ti.
 
-### 6 · Qué no haces
+### 6 · Creamos sistemas
 
-*Cercano y seguro, sin ponerte serio.*
+*Con energía: es la idea fuerte del vídeo.*
 
-> Y para que no haya sorpresas: yo no llevo tus obras ni vendo por ti. Te enseño a hacerlo y lo montamos juntos en tu empresa. De los impuestos se sigue ocupando tu gestor. Esto funciona cuando los dos ponemos de nuestra parte. Es para ti si ya tienes obras y quieres crecer con orden. Y si estás empezando, descarga la guía gratis, que ahora mismo te va a servir más.
+> Al final, lo que hacemos es ayudarte a crear sistemas en tu empresa. Un sistema para que te entren clientes. Un sistema para presentar y firmar presupuestos. Y un sistema para controlar cada obra y lo que ganas en ella. Así tu equipo sabe qué hacer y no depende todo de ti. Lo montamos juntos, paso a paso, y se queda funcionando en tu empresa. Si ya tienes obras y quieres crecer con orden, esto es para ti. Y si estás empezando, descarga la guía gratis, que es el mejor primer paso.
 
 ### 7 · Agendar la llamada
 
