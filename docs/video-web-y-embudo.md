@@ -10,33 +10,47 @@
 
 ## Guion
 
-### 1 · Qué hago y para quién
+### 1 · Qué haces y para quién
 
-> «Ayudo a empresas de reformas y construcción a conseguir más clientes, cerrar más obras y saber lo que ganan en cada una. Soy Carlos Vizhñay, y en tres minutos te cuento qué hago, qué no hago y cómo agendar una llamada conmigo.»
+*Mira a cámara y empieza directo, sin «hola».*
+
+> Si tienes una empresa de reformas o de construcción, te ayudo a tres cosas: a que te entren más clientes, a firmar más presupuestos y a saber lo que ganas en cada obra. Soy Carlos Vizhñay, y en tres minutos te cuento qué hago, qué no hago y cómo agendar una llamada conmigo.
 
 ### 2 · Su problema
 
-> «Seguramente te suena: trabajas todo el día, tienes obras, y llega final de mes y no sabes dónde está el dinero. Hay meses sin clientes nuevos. Haces presupuestos y nadie te contesta. Y si tú no estás encima, todo se para. No es que trabajes mal. Es que nadie te enseñó a llevar una empresa.»
+*Más despacio, como si se lo contaras a un compañero.*
 
-### 3 · Por qué yo
+> Seguro que esto te suena. Trabajas todo el día, tienes obras, y llega final de mes y no sabes dónde está el dinero. Hay meses que no entra ningún cliente nuevo. Haces presupuestos y no te contestan. Y si tú no estás encima, todo se para. Trabajar, sabes. Lo que nadie te enseñó es a llevar una empresa.
 
-> «A mí tampoco. Empecé de ayudante de Pladur, pasé a oficial y hoy tengo mi propia empresa de reformas, Grupo Solaso. Mi primera obra fue un local para una óptica. Hice el trabajo, cobré, y el dinero se me fue en impuestos, porque estaba mal organizado y no lo sabía. Ahí entendí que saber trabajar no es lo mismo que saber llevar una empresa. Lo que te enseño es lo que uso yo en la mía.»
+### 3 · Por qué tú
 
-### 4 · Qué hacemos
+*Pausa después de «cobré».*
 
-> «¿Qué hacemos juntos? Tres cosas. Primero, clientes: que te lleguen con anuncios en redes sociales, sin depender solo del boca a boca. Segundo, ventas: qué preguntar en la visita, cómo presentar el presupuesto y cuándo volver a llamar, para firmar más. Y tercero, orden: controlar los plazos, los extras y el margen, para saber lo que ganas mientras la obra está en marcha, no cuando ya ha terminado.»
+> A mí tampoco me lo enseñó nadie. Empecé de ayudante de Pladur, pasé a oficial y hoy tengo mi propia empresa de reformas, Grupo Solaso. Mi primera obra fue un local para una óptica. Hice el trabajo, cobré, y el dinero se me fue en impuestos. Estaba mal colocado fiscalmente y no lo sabía. Ahí entendí que una cosa es saber trabajar y otra saber llevar una empresa. Todo lo que te voy a enseñar lo uso yo en la mía.
 
-### 5 · Cómo trabajamos
+### 4 · Qué hacéis juntos
 
-> «¿Y cómo lo hacemos? Empezamos por un diagnóstico: miramos tus presupuestos, tus últimas obras y tus números, y vemos por dónde se te va el dinero. Con eso te hago un plan por escrito y arreglamos primero lo más urgente. Después hablamos cada semana por videollamada, sales con tareas concretas, y si te surge una duda, me escribes por WhatsApp. Hay tres programas, de 30 días a 12 semanas. Los tienes en esta misma página, con su precio.»
+*Cuenta con los dedos: uno, dos y tres.*
 
-### 6 · Qué no hacemos
+> ¿Qué hacemos juntos? Uno, clientes: que te lleguen con anuncios en redes sociales, y no solo por el boca a boca. Dos, ventas: qué preguntar en la visita, cómo presentar el presupuesto y cuándo volver a llamar. Y tres, orden: controlar los plazos, los extras y el margen, para que sepas lo que ganas con la obra en marcha, y no cuando ya la has terminado.
 
-> «Ahora, lo que no hago. No llevo tus obras ni vendo por ti: te enseño a hacerlo y lo montamos en tu empresa. No sustituyo a tu gestor. Y no te prometo milagros: si no pones de tu parte, esto no funciona. Esto es para ti si ya tienes obras y quieres crecer con orden. Si estás empezando, descarga la guía gratis, que ahora mismo te va a servir más.»
+### 5 · Cómo trabajáis
 
-### 7 · Cómo empezamos
+*Tranquilo, paso a paso.*
 
-> «Si te has visto reflejado, el siguiente paso es agendar una llamada conmigo. Son 45 minutos, es gratis y no te compromete a nada. Me cuentas cómo está tu empresa y sales sabiendo por dónde empezaría yo. Pulsa el botón "Agenda tu llamada". Se abre WhatsApp, te hago un par de preguntas y eliges el día y la hora que mejor te vengan. Agenda tu llamada y hablamos.»
+> ¿Y cómo lo hacemos? Primero miramos tus presupuestos, tus últimas obras y tus números, y vemos por dónde se te va el dinero. Con eso te hago un plan por escrito y arreglamos lo más urgente. Después hablamos cada semana por videollamada y sales con tareas concretas. Y si te surge una duda, me escribes por WhatsApp. Hay tres programas, de 30 días a 12 semanas. Los tienes en esta misma página, con su precio.
+
+### 6 · Qué no haces
+
+*Serio y seguro, sin pedir perdón.*
+
+> Ahora, lo que no hago. No llevo tus obras ni vendo por ti: te enseño a hacerlo y lo montamos en tu empresa. No sustituyo a tu gestor. Y no te prometo milagros: si tú no pones de tu parte, esto no funciona. Es para ti si ya tienes obras y quieres crecer con orden. Y si estás empezando, descarga la guía gratis, que ahora mismo te va a servir más.
+
+### 7 · Agendar la llamada
+
+*Sonríe y señala hacia abajo al decir «pulsa el botón».*
+
+> Si te has visto reflejado, vamos a hablar. Son 45 minutos, es gratis y no te compromete a nada. Me cuentas cómo está tu empresa y te digo por dónde empezaría yo. Pulsa el botón «Agenda tu llamada». Se abre WhatsApp, contestas un par de preguntas y eliges el día y la hora. Agenda tu llamada, y nos vemos ahí.
 
 **Reglas:** subtítulos siempre, que no arranque solo y ninguna promesa de cifras. Los precios no se dicen en el vídeo: están en la página, y así se pueden cambiar sin volver a grabar. Primera pantalla: tú, mirando a cámara.
 
