@@ -98,3 +98,23 @@ El asistente contesta cuando le escriben, pero no se entera solo de que alguien 
 ## Qué se mira cada semana
 
 Escriben → agendan → contestan las preguntas → se presentan → reciben propuesta → firman.
+
+## Lo que ya está creado en el CRM (29/12/2026, todo apagado)
+
+Esta lista manda sobre la sección anterior de flujos.
+
+**Seis flujos en borrador:**
+1. Al reservar: preguntas para la llamada.
+2. El día antes (24 h): prepara la llamada.
+3. Una hora después: tarea para apuntar cómo fue.
+4. Al día siguiente: qué tal la llamada.
+5. No vino a la llamada (se mete a mano).
+6. Propuesta enviada: seguimiento a los dos días (se mete a mano).
+
+**Plantillas:** 11 en el borrador del CRM, que es su máximo. Se mandan a Meta cuando esté conectado el número nuevo. `guia_gratis` no se usa hasta que la web esté publicada.
+
+**Segunda tanda** (se añade cuando la primera esté en Meta; la necesitan los flujos 2, 5 y 6):
+
+- **El día antes de la llamada** (`manana_llamada`, aviso): "Hola {{1}}, te escribe el asistente de Carlos Vizhñay. Mañana tienes tu llamada con Carlos por videollamada. Ten a mano tus dos últimos presupuestos, si los tienes: ayudan mucho. Si no puedes venir, dímelo y la cambiamos."
+- **No vino a la llamada** (`no_vino_llamada`, aviso): "Hola {{1}}, te escribe el asistente de Carlos Vizhñay. Teníamos una llamada con Carlos y no hemos podido hablar contigo. ¿Quieres que busquemos otro día?" Botones: Quiero otra fecha, Ahora no.
+- **Seguimiento de la propuesta** (`seguimiento_propuesta`, comercial): "Hola {{1}}, te escribe el equipo de Carlos Vizhñay. Hace un par de días te mandamos la propuesta para trabajar juntos. ¿Has podido verla? Si tienes alguna duda, contéstame por aquí y Carlos te la resuelve." Botones: Tengo una duda, Quiero hablarlo, No me escribáis más.
