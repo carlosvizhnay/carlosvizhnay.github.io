@@ -42,9 +42,9 @@
 
 ### 6 · Qué no haces
 
-*Serio y seguro, sin pedir perdón.*
+*Cercano y seguro, sin ponerte serio.*
 
-> Ahora, lo que no hago. No llevo tus obras ni vendo por ti: te enseño a hacerlo y lo montamos en tu empresa. No sustituyo a tu gestor. Y no te prometo milagros: si tú no pones de tu parte, esto no funciona. Es para ti si ya tienes obras y quieres crecer con orden. Y si estás empezando, descarga la guía gratis, que ahora mismo te va a servir más.
+> Y para que no haya sorpresas: yo no llevo tus obras ni vendo por ti. Te enseño a hacerlo y lo montamos juntos en tu empresa. De los impuestos se sigue ocupando tu gestor. Esto funciona cuando los dos ponemos de nuestra parte. Es para ti si ya tienes obras y quieres crecer con orden. Y si estás empezando, descarga la guía gratis, que ahora mismo te va a servir más.
 
 ### 7 · Agendar la llamada
 
