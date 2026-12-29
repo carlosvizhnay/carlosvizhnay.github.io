@@ -8,7 +8,7 @@
 | **2. Agenda** | Manda el enlace del calendario | Elige día y hora |
 | **3. Prepara la llamada** | En las 24-48 horas de antes, saca la información, de una en una | Tiene lo imprescindible |
 | **4. Clasifica** | Verde, ámbar o rojo, con el motivo | Siempre: es para Carlos |
-| **5. Recuerda** | El día antes y una hora antes. Si no puede, ofrece cambiar la hora | Confirma |
+| **5. Recuerda** | El día antes y 2 horas antes. Si no puede, ofrece cambiar la hora | Confirma |
 | **6. Llamada** | Se calla. Carlos tiene la ficha | Carlos apunta el resultado |
 | **7. Propuesta** | Carlos la presenta en 48 horas. El asistente hace el seguimiento | Sí, no o más adelante |
 
@@ -87,11 +87,12 @@ El asistente contesta cuando le escriben, pero no se entera solo de que alguien 
 | Flujo | Cuándo | Mensaje |
 |---|---|---|
 | **1. Preparar la llamada** | Al dar la cita | «¡Listo, ya tienes tu llamada con Carlos! Para que la aproveches desde el primer minuto, te hago unas preguntas cortas. Puedes contestar con audios. La primera: ¿a qué tipo de obras te dedicas, o quieres dedicarte, y en qué zona?» |
-| **2. Una hora antes** | 1 hora antes de la cita | «En una hora hablas con Carlos por videollamada. Ten a mano tus dos últimos presupuestos, si los tienes: ayudan mucho.» |
+| **2. El día antes** | 24 horas antes de la cita | «Mañana hablas con Carlos por videollamada. Ten a mano tus dos últimos presupuestos, si los tienes: ayudan mucho.» |
 
 - El flujo 1 no espera respuesta: lo que conteste lo atiende el asistente, que sigue con las demás preguntas.
 - El flujo 2 necesita una plantilla aprobada por Meta, por si han pasado más de 24 horas desde su último mensaje.
-- El recordatorio del día antes ya lo manda el CRM: no se crea otro, para que no lleguen dos.
+- El recordatorio de 2 horas antes ya lo manda el CRM, con botones para confirmar o cambiar la hora.
+- Quien reserva con menos de 24 horas no recibe el aviso del día antes. El CRM deja reservar con solo 2 horas de margen.
 
 ## Qué se mira cada semana
 
