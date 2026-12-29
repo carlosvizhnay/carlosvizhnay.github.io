@@ -15,11 +15,11 @@ h1{font-weight:800;font-size:84px;line-height:1.03;letter-spacing:-1.5px;margin-
 .sub{font-weight:500;font-size:34px;margin-top:22px}
 svg.art{position:absolute}
 
-/* A · Blanco con plano técnico */
+/* A · Blanco con plano técnico en turquesa: el elegido */
 .a{background:#f7f5f2;color:#141210}
 .a .grid{position:absolute;inset:0;background-image:linear-gradient(#e4dfd8 2px,transparent 2px),linear-gradient(90deg,#e4dfd8 2px,transparent 2px);background-size:80px 80px}
-.a .bar{position:absolute;left:507px;top:560px;width:12px;height:320px;background:#c8371e}
-.a .name{color:#c8371e}.a .sub{color:#4a443e}.a .sub b{color:#141210}
+.a .bar{position:absolute;left:507px;top:560px;width:12px;height:320px;background:#0a7c88}
+.a .name{color:#0a7c88}.a .sub{color:#4a443e}.a .sub b{color:#141210}
 
 /* B · Plano azul (blueprint) */
 .b{background:#163a5f;color:#fff}
@@ -73,7 +73,7 @@ if (v === 'a') {
   bg.className = 'grid';
   art.setAttribute('style','left:1930px;top:520px');
   art.setAttribute('width','760'); art.setAttribute('height','624'); art.setAttribute('viewBox','0 0 1000 820');
-  art.innerHTML = plan('#c8371e', 6) + label('#c8371e', 30);
+  art.innerHTML = plan('#0a7c88', 6) + label('#0a7c88', 30);
   art.style.opacity = .9;
 }
 if (v === 'b') {
