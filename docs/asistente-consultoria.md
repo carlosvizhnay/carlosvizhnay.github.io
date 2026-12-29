@@ -86,9 +86,10 @@ El asistente contesta cuando le escriben, pero no se entera solo de que alguien 
 
 | Flujo | Cuándo | Mensaje |
 |---|---|---|
-| **1. Preparar la llamada** | Al dar la cita | «¡Listo, ya tienes tu llamada con Carlos! Para que la aproveches desde el primer minuto, te hago unas preguntas cortas. Puedes contestar con audios. La primera: ¿a qué tipo de obras te dedicas, o quieres dedicarte, y en qué zona?» |
-| **2. El día antes** | 24 horas antes de la cita | «Mañana hablas con Carlos por videollamada. Ten a mano tus dos últimos presupuestos, si los tienes: ayudan mucho.» |
+| **1. Preparar la llamada** | Al dar la cita | «¡Listo, ya tienes tu llamada con Carlos! Para que la aproveches desde el primer minuto, te hago unas preguntas cortas. Puedes contestar con audios. Te conectas aquí: [enlace fijo de Meet]. La primera pregunta: ¿a qué tipo de obras te dedicas, o quieres dedicarte, y en qué zona?» |
+| **2. El día antes** | 24 horas antes de la cita | «Mañana hablas con Carlos por videollamada. Ten a mano tus dos últimos presupuestos, si los tienes: ayudan mucho. Te conectas aquí: [enlace fijo de Meet]» |
 
+- **El enlace de la videollamada:** el CRM no lo crea. Se usa una sala fija de Google Meet de Carlos, siempre la misma, y va en los dos mensajes. Carlos da paso a cada persona al entrar.
 - El flujo 1 no espera respuesta: lo que conteste lo atiende el asistente, que sigue con las demás preguntas.
 - El flujo 2 necesita una plantilla aprobada por Meta, por si han pasado más de 24 horas desde su último mensaje.
 - El recordatorio de 2 horas antes ya lo manda el CRM, con botones para confirmar o cambiar la hora.
