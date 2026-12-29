@@ -14,13 +14,13 @@
 
 *Mira a cámara y empieza directo, sin «hola».*
 
-> Si tienes una empresa de reformas o de construcción, te ayudo en tres cosas: a que te entren más clientes, a firmar más presupuestos y a saber lo que ganas en cada obra. Soy Carlos Vizhñay, y en tres minutos te cuento qué hago, cómo trabajamos y cómo agendar una llamada conmigo.
+> Si tienes una empresa de reformas o de construcción, o quieres dar el salto y montar la tuya, te ayudo en tres cosas: a que te entren más clientes, a firmar más presupuestos y a saber lo que ganas en cada obra. Soy Carlos Vizhñay, y en tres minutos te cuento qué hago, cómo trabajamos y cómo agendar una llamada conmigo.
 
 ### 2 · Su problema
 
 *Más despacio, como si se lo contaras a un compañero.*
 
-> Seguro que esto te suena. Trabajas todo el día, tienes obras, y llega final de mes y no sabes dónde está el dinero. Hay meses que no entra ningún cliente nuevo. Haces presupuestos y no te contestan. Y si tú no estás encima, todo se para. Trabajar ya sabes. Lo que nadie te enseñó es a llevar una empresa.
+> Seguro que esto te suena. Trabajas todo el día, tienes obras, y llega final de mes y no sabes dónde está el dinero. Hay meses que no entra ningún cliente nuevo. Haces presupuestos y no te contestan. Y si tú no estás encima, todo se para. O a lo mejor trabajas para otros, quieres montar tu empresa y no sabes por dónde empezar. Trabajar ya sabes. Lo que nadie te enseñó es a llevar una empresa.
 
 ### 3 · Por qué tú
 
@@ -38,13 +38,13 @@
 
 *Tranquilo, paso a paso.*
 
-> ¿Cómo lo hacemos? Primero miramos tus presupuestos, tus últimas obras y tus números, y vemos por dónde se te va el dinero. Con eso te hago un plan por escrito y lo montamos juntos en tu empresa, empezando por lo más urgente. Después hablamos cada semana por videollamada y sales con tareas concretas. Y si te surge una duda, me escribes por WhatsApp. No todas las empresas necesitan lo mismo: en la llamada vemos juntos qué te encaja a ti.
+> ¿Cómo lo hacemos? Si ya tienes empresa, miramos tus presupuestos, tus últimas obras y tus números, y vemos por dónde se te va el dinero. Si vas a empezar, vemos de dónde partes y qué necesitas para arrancar bien. Con eso te hago un plan por escrito y lo montamos juntos en tu empresa, empezando por lo más urgente. Después hablamos cada semana por videollamada y sales con tareas concretas. Y si te surge una duda, me escribes por WhatsApp. No todas las empresas necesitan lo mismo: en la llamada vemos juntos qué te encaja a ti.
 
 ### 6 · Agendar la llamada
 
 *Sonríe y señala hacia abajo al decir «pulsa el botón».*
 
-> Si ya tienes obras, quieres crecer con orden y te has visto reflejado, vamos a hablar. Son 45 minutos, es gratis y no te compromete a nada. Me cuentas cómo está tu empresa y te digo por dónde empezaría yo. Pulsa el botón «Agenda tu llamada». Se abre WhatsApp, contestas un par de preguntas y eliges el día y la hora. Agenda tu llamada, y nos vemos ahí.
+> Si ya tienes obras o quieres montar tu empresa con buen pie, y te has visto reflejado, vamos a hablar. Son 45 minutos, es gratis y no te compromete a nada. Me cuentas en qué punto estás y te digo por dónde empezaría yo. Pulsa el botón «Agenda tu llamada». Se abre WhatsApp, contestas un par de preguntas y eliges el día y la hora. Agenda tu llamada, y nos vemos ahí.
 
 **Reglas:** subtítulos siempre, que no arranque solo y ninguna promesa de cifras. Ni los programas ni los precios se dicen en el vídeo: están en la página, y así se pueden cambiar sin volver a grabar. La guía gratis no se menciona: está en la página, y el vídeo pide una sola cosa, agendar la llamada. Primera pantalla: tú, mirando a cámara.
 
