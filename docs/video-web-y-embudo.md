@@ -1,38 +1,40 @@
-# Vídeo de la web (3 minutos) y embudo
+# Vídeo de la web (2 minutos) y embudo
 
-**Para qué sirve:** que el dueño de una empresa sepa de qué hablamos, qué hacemos y en qué le podemos ayudar, y que solo escriba quien encaja.
+**Para qué sirve:** es lo primero que ve todo el mundo. Al terminar, quien lo vea tiene que saber qué hacemos, qué no hacemos y qué hacer ahora.
 
-**Dónde va:** en la portada de la web, visible sin bajar en móvil y en ordenador. Su imagen de portada es la foto de Carlos con los edificios detrás. **Se graba:** el 30 de diciembre, al terminar la sesión B, en horizontal y en la oficina.
+**Dónde va:** en la portada de la web, visible sin bajar en móvil y en ordenador. **Se graba:** el 30 de diciembre, al terminar la sesión B, en horizontal y en la oficina.
+
+**Dónde se aloja:** en la propia web, como `web/video.mp4` (MP4 H.264, 720p o 1080p, menos de 40 MB, con los subtítulos ya dentro de la imagen). La portada, en `web/portada.jpg`. No depende de YouTube ni de otra plataforma.
 
 ---
 
 ## Guion
 
-### 0:00 – 0:20 · Su problema
+### 1 · Qué hago y para quién
 
-> «Tienes una empresa de reformas. Tienes obras, tienes gente y trabajas todo el día. Pero llega final de mes y no sabes dónde está el dinero. Si te suena, quédate tres minutos. Y si al terminar ves que esto no es para ti, también te habrá servido.»
+> «Ayudo a empresas de reformas y construcción a conseguir más clientes, cerrar más obras y saber lo que ganan en cada una. Soy Carlos Vizhñay, y en dos minutos te cuento qué hago, qué no hago y cómo empezamos.»
 
-### 0:20 – 0:50 · Quién soy
+### 2 · Su problema
 
-> «Soy Carlos Vizhñay, fundador de Grupo Solaso. Hacemos reformas integrales. En mi primera obra, el dinero se me fue en impuestos, porque estaba mal colocado y no lo sabía. Aprendí a conseguir clientes, a cerrar obras y a controlar los números en mi propia empresa. Lo que te voy a contar lo uso yo.»
+> «Seguramente te suena: trabajas todo el día, tienes obras, y llega final de mes y no sabes dónde está el dinero. Hay meses sin clientes nuevos, presupuestos que nadie te contesta, y si tú no estás, todo se para.»
 
-### 0:50 – 1:35 · En qué te ayudo
+### 3 · Por qué yo
 
-> «Miro cinco cosas, en este orden. Una: que te entren clientes con anuncios en redes sociales, que es como me entran a mí, sin depender del boca a boca. Dos: que firmes más de los presupuestos que haces. Tres: que las obras no se te alarguen. Cuatro: que tu empresa funcione con un sistema, y no todo en tu cabeza. Y cinco: que sepas lo que ganas en cada obra mientras está en marcha, no cuando ya ha terminado.»
+> «Yo he pasado por ahí. Empecé de ayudante de Pladur y hoy tengo mi propia empresa de reformas, Grupo Solaso. En mi primera obra cobré y el dinero se me fue en impuestos, porque estaba mal organizado y no lo sabía. Ahí entendí que saber trabajar no es lo mismo que saber llevar una empresa.»
 
-### 1:35 – 2:15 · Para quién es y para quién no
+### 4 · Qué hacemos
 
-> «Esto es para ti si ya tienes una empresa de reformas o construcción, con obras en marcha, y quieres ordenarla y crecer. No es para ti si buscas a alguien que venda por ti o que te lleve las obras: eso lo sigues haciendo tú, y yo te ayudo a hacerlo mejor. Tampoco si buscas un truco para la semana que viene. Y si estás empezando, descarga primero la guía gratis: te va a venir mejor.»
+> «¿Qué hacemos juntos? Primero, clientes: que te lleguen con anuncios, sin depender solo del boca a boca. Segundo, ventas: cómo hacer la visita, el presupuesto y el seguimiento para firmar más. Y tercero, orden: controlar tus obras, tu equipo y tu margen, para saber lo que ganas antes de que termine la obra.»
 
-### 2:15 – 2:45 · Cómo trabajamos
+### 5 · Qué no hacemos
 
-> «Primero te escucho, 45 minutos. Si los dos lo vemos claro, empezamos con un diagnóstico de tu empresa y te digo qué arreglar primero. Después lo ponemos en marcha en tu empresa y hablamos cada semana. Tienes tres programas. Arranque, 30 días, para arreglar lo más urgente: 1.800 euros. Avance, ocho semanas, para conseguir más clientes, cerrar más obras y controlar el margen: 3.200. Y Completo, doce semanas, para que tu empresa no dependa de ti: 4.500. Todo más IVA. Te lo digo ya, para que ninguno de los dos pierda el tiempo.»
+> «¿Y qué no hago? No llevo tus obras ni vendo por ti: te enseño a hacerlo y lo montamos en tu empresa. No sustituyo a tu gestor. Y no te prometo milagros: si no pones de tu parte, esto no funciona.»
 
-### 2:45 – 3:00 · Qué hacer ahora
+### 6 · Cómo empezamos
 
-> «Si encaja contigo, pulsa el botón de aquí abajo y escríbeme por WhatsApp. Te haré cinco preguntas rápidas y vemos si te puedo ayudar.»
+> «Empezamos con una llamada de 45 minutos, gratis. Me cuentas cómo está tu empresa y te digo si te puedo ayudar. Si no puedo, también te lo digo. Pulsa el botón "Cuéntame tu caso" y escríbeme por WhatsApp.»
 
-**Reglas:** subtítulos siempre, que no arranque solo con sonido y ninguna promesa de cifras. Primera pantalla del vídeo: tú, mirando a cámara.
+**Reglas:** subtítulos siempre, que no arranque solo y ninguna promesa de cifras. Los precios no se dicen en el vídeo: están en la página, y así se pueden cambiar sin volver a grabar. Primera pantalla: tú, mirando a cámara.
 
 ---
 
@@ -73,7 +75,8 @@ La página principal hace de landing: vídeo, método, los tres paquetes y el bo
 | Momento | Qué se dice |
 |---|---|
 | Reels, historias y YouTube | Nada de precios. Se manda a la web o a WhatsApp |
-| Vídeo de la web y página | Los tres paquetes con su precio |
+| Vídeo de la web | Nada de precios. Se manda al botón de WhatsApp |
+| Página de la web | Los tres paquetes con su precio |
 | WhatsApp | Si pregunta, se le contesta claro y se le mandan las cinco preguntas |
 | Reunión de escucha | Se escucha. Al final se le dice qué paquete encaja |
 | Propuesta, en 48 horas y por llamada | Los tres, con uno recomendado. **Aquí se cierra** |
