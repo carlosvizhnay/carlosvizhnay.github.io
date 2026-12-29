@@ -38,7 +38,7 @@
 
 *Tranquilo, paso a paso.*
 
-> ¿Y cómo lo hacemos? Primero miramos tus presupuestos, tus últimas obras y tus números, y vemos por dónde se te va el dinero. Con eso te hago un plan por escrito y arreglamos lo más urgente. Después hablamos cada semana por videollamada y sales con tareas concretas. Y si te surge una duda, me escribes por WhatsApp. Hay tres programas, de 30 días a 12 semanas. Los tienes en esta misma página, con su precio.
+> ¿Y cómo lo hacemos? Primero miramos tus presupuestos, tus últimas obras y tus números, y vemos por dónde se te va el dinero. Con eso te hago un plan por escrito y arreglamos lo más urgente. Después hablamos cada semana por videollamada y sales con tareas concretas. Y si te surge una duda, me escribes por WhatsApp. No todas las empresas necesitan lo mismo: en la llamada vemos juntos qué te encaja a ti.
 
 ### 6 · Qué no haces
 
@@ -52,7 +52,7 @@
 
 > Si te has visto reflejado, vamos a hablar. Son 45 minutos, es gratis y no te compromete a nada. Me cuentas cómo está tu empresa y te digo por dónde empezaría yo. Pulsa el botón «Agenda tu llamada». Se abre WhatsApp, contestas un par de preguntas y eliges el día y la hora. Agenda tu llamada, y nos vemos ahí.
 
-**Reglas:** subtítulos siempre, que no arranque solo y ninguna promesa de cifras. Los precios no se dicen en el vídeo: están en la página, y así se pueden cambiar sin volver a grabar. Primera pantalla: tú, mirando a cámara.
+**Reglas:** subtítulos siempre, que no arranque solo y ninguna promesa de cifras. Ni los programas ni los precios se dicen en el vídeo: están en la página, y así se pueden cambiar sin volver a grabar. Primera pantalla: tú, mirando a cámara.
 
 ---
 
