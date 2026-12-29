@@ -1,4 +1,4 @@
-# Vídeo de la web (2 minutos) y embudo
+# Vídeo de la web (3 minutos) y embudo
 
 **Para qué sirve:** es lo primero que ve todo el mundo. Al terminar, quien lo vea tiene que saber qué hacemos, qué no hacemos y qué hacer ahora.
 
@@ -12,27 +12,31 @@
 
 ### 1 · Qué hago y para quién
 
-> «Ayudo a empresas de reformas y construcción a conseguir más clientes, cerrar más obras y saber lo que ganan en cada una. Soy Carlos Vizhñay, y en dos minutos te cuento qué hago, qué no hago y cómo empezamos.»
+> «Ayudo a empresas de reformas y construcción a conseguir más clientes, cerrar más obras y saber lo que ganan en cada una. Soy Carlos Vizhñay, y en tres minutos te cuento qué hago, qué no hago y cómo empezamos.»
 
 ### 2 · Su problema
 
-> «Seguramente te suena: trabajas todo el día, tienes obras, y llega final de mes y no sabes dónde está el dinero. Hay meses sin clientes nuevos, presupuestos que nadie te contesta, y si tú no estás, todo se para.»
+> «Seguramente te suena: trabajas todo el día, tienes obras, y llega final de mes y no sabes dónde está el dinero. Hay meses sin clientes nuevos. Haces presupuestos y nadie te contesta. Y si tú no estás encima, todo se para. No es que trabajes mal. Es que nadie te enseñó a llevar una empresa.»
 
 ### 3 · Por qué yo
 
-> «Yo he pasado por ahí. Empecé de ayudante de Pladur y hoy tengo mi propia empresa de reformas, Grupo Solaso. En mi primera obra cobré y el dinero se me fue en impuestos, porque estaba mal organizado y no lo sabía. Ahí entendí que saber trabajar no es lo mismo que saber llevar una empresa.»
+> «A mí tampoco. Empecé de ayudante de Pladur, pasé a oficial y hoy tengo mi propia empresa de reformas, Grupo Solaso. Mi primera obra fue un local para una óptica. Hice el trabajo, cobré, y el dinero se me fue en impuestos, porque estaba mal organizado y no lo sabía. Ahí entendí que saber trabajar no es lo mismo que saber llevar una empresa. Lo que te enseño es lo que uso yo en la mía.»
 
 ### 4 · Qué hacemos
 
-> «¿Qué hacemos juntos? Primero, clientes: que te lleguen con anuncios, sin depender solo del boca a boca. Segundo, ventas: cómo hacer la visita, el presupuesto y el seguimiento para firmar más. Y tercero, orden: controlar tus obras, tu equipo y tu margen, para saber lo que ganas antes de que termine la obra.»
+> «¿Qué hacemos juntos? Tres cosas. Primero, clientes: que te lleguen con anuncios en redes sociales, sin depender solo del boca a boca. Segundo, ventas: qué preguntar en la visita, cómo presentar el presupuesto y cuándo volver a llamar, para firmar más. Y tercero, orden: controlar los plazos, los extras y el margen, para saber lo que ganas mientras la obra está en marcha, no cuando ya ha terminado.»
 
-### 5 · Qué no hacemos
+### 5 · Cómo trabajamos
 
-> «¿Y qué no hago? No llevo tus obras ni vendo por ti: te enseño a hacerlo y lo montamos en tu empresa. No sustituyo a tu gestor. Y no te prometo milagros: si no pones de tu parte, esto no funciona.»
+> «¿Y cómo lo hacemos? Empezamos por un diagnóstico: miramos tus presupuestos, tus últimas obras y tus números, y vemos por dónde se te va el dinero. Con eso te hago un plan por escrito y arreglamos primero lo más urgente. Después hablamos cada semana por videollamada, sales con tareas concretas, y si te surge una duda, me escribes por WhatsApp. Hay tres programas, de 30 días a 12 semanas. Los tienes en esta misma página, con su precio.»
 
-### 6 · Cómo empezamos
+### 6 · Qué no hacemos
 
-> «Empezamos con una llamada de 45 minutos, gratis. Me cuentas cómo está tu empresa y te digo si te puedo ayudar. Si no puedo, también te lo digo. Pulsa el botón "Cuéntame tu caso" y escríbeme por WhatsApp.»
+> «Ahora, lo que no hago. No llevo tus obras ni vendo por ti: te enseño a hacerlo y lo montamos en tu empresa. No sustituyo a tu gestor. Y no te prometo milagros: si no pones de tu parte, esto no funciona. Esto es para ti si ya tienes obras y quieres crecer con orden. Si estás empezando, descarga la guía gratis, que ahora mismo te va a servir más.»
+
+### 7 · Cómo empezamos
+
+> «El primer paso es fácil: una llamada de 45 minutos, gratis. Me cuentas cómo está tu empresa y te digo si te puedo ayudar. Y si no puedo, también te lo digo. Pulsa el botón "Cuéntame tu caso", escríbeme por WhatsApp y hablamos.»
 
 **Reglas:** subtítulos siempre, que no arranque solo y ninguna promesa de cifras. Los precios no se dicen en el vídeo: están en la página, y así se pueden cambiar sin volver a grabar. Primera pantalla: tú, mirando a cámara.
 
