@@ -89,21 +89,13 @@ La página principal hace de landing: vídeo, método, los tres paquetes y el bo
 | Reels, historias y YouTube | Nada de precios. Se manda a la web o a WhatsApp |
 | Vídeo de la web | Nada de precios. Se manda al botón de WhatsApp |
 | Página de la web | Los tres paquetes con su precio |
-| WhatsApp | Si pregunta, se le contesta claro y se le mandan las cinco preguntas |
+| WhatsApp | Si pregunta, se le contesta claro y se le hacen las dos preguntas |
 | Reunión de escucha | Se escucha. Al final se le dice qué paquete encaja |
 | Propuesta, en 48 horas y por llamada | Los tres, con uno recomendado. **Aquí se cierra** |
 
-### Mensaje de WhatsApp con las cinco preguntas
+### Preguntas de WhatsApp
 
-```text
-¡Hola! Soy Carlos. Gracias por escribirme. Para ver si te puedo ayudar, contéstame a esto, con un audio si te va mejor:
-
-1. ¿Qué tipo de obras hacéis y en qué zona?
-2. ¿Cuántas personas sois?
-3. ¿Cuánto facturáis al año, más o menos?
-4. ¿Qué es lo que más te preocupa ahora de tu empresa?
-5. ¿Para cuándo quieres empezar a cambiarlo?
-```
+Las palabras exactas están en [asistente de la consultoría](asistente-consultoria.md): dos preguntas antes de agendar y el resto antes de la llamada.
 
 ### Qué se hace con cada uno
 
@@ -111,9 +103,10 @@ La página principal hace de landing: vídeo, método, los tres paquetes y el bo
 |---|---|
 | Ya factura, tiene equipo y quiere empezar pronto | **Reunión de escucha** esa misma semana |
 | Encaja, pero sin prisa | Guía, y volver a escribirle en 2 o 3 semanas |
-| Está empezando o factura poco | Guía, webinar y comunidad |
+| Quiere montar su empresa, con fecha | **Reunión de escucha** |
+| Tiene curiosidad, sin fecha | Guía, webinar y comunidad |
 | Busca que le vendan o le lleven las obras | Se le agradece y se le dice que no es lo nuestro |
 
 ### Qué se mira cada semana
 
-Personas que escriben → que contestan las cinco preguntas → reuniones hechas → propuestas enviadas → clientes. Donde más gente se pierda es lo que se arregla primero.
+Personas que escriben → que agendan → reuniones hechas → propuestas enviadas → clientes. Donde más gente se pierda es lo que se arregla primero.

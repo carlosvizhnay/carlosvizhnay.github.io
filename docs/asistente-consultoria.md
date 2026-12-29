@@ -4,7 +4,7 @@
 
 | Fase | Qué hace el asistente | Pasa a la siguiente cuando |
 |---|---|---|
-| **1. Entra** | Saluda, dice que es el asistente virtual de Carlos y hace 2 preguntas | Tiene una empresa del sector en marcha |
+| **1. Entra** | Saluda, dice que es el asistente virtual de Carlos y hace 2 preguntas | Tiene empresa, o quiere montarla en serio |
 | **2. Agenda** | Manda el enlace del calendario | Elige día y hora |
 | **3. Prepara la llamada** | En las 24-48 horas de antes, saca la información, de una en una | Tiene lo imprescindible |
 | **4. Clasifica** | Verde, ámbar o rojo, con el motivo | Siempre: es para Carlos |
@@ -14,17 +14,22 @@
 
 ## Fase 1 · Dos preguntas para entrar
 
-1. ¿Tienes ya una empresa de reformas o construcción, o estás empezando?
-2. ¿Qué es lo que más te preocupa ahora de tu empresa?
+**Llega con este mensaje, ya escrito al pulsar el botón:** «Hola Carlos, he visto el vídeo y quiero agendar una llamada».
 
-- **Empresa en marcha:** a la fase 2.
-- **Está empezando:** guía gratis. No se le ofrece la llamada.
+1. «¡Hola! Soy el asistente virtual de Carlos. Para preparar bien tu llamada, dime: ¿ya tienes tu empresa o quieres montarla?»
+2. Según lo que conteste:
+   - **Ya la tiene:** «¿Qué es lo que más te preocupa ahora: conseguir clientes, firmar presupuestos o saber lo que ganas?»
+   - **Quiere montarla:** «¿Para cuándo quieres empezar, y tienes ya alguna obra a la vista?»
+
+- **Tiene empresa, o quiere montarla en serio:** a la fase 2.
+- **Solo tiene curiosidad, sin fecha:** guía gratis, y se le deja la puerta abierta.
 - **Particular que quiere una reforma:** se le pasa a Grupo Solaso.
-- **Busca que le vendan o le lleven las obras:** se le dice con amabilidad que no es lo nuestro.
+- **Busca que le vendan o le lleven las obras:** se le explica con amabilidad que Carlos ayuda a montar los sistemas en su empresa.
+- **Escribe otra cosa:** se le contesta y se vuelve a la primera pregunta.
 
 ## Fase 2 · Mensaje para agendar
 
-> «Por lo que me cuentas, Carlos te puede ayudar. Son 45 minutos por videollamada, gratis. Elige aquí el día y la hora que te vengan bien: [enlace]»
+> «Perfecto. Son 45 minutos por videollamada, gratis. Elige aquí el día y la hora que te vengan bien: [enlace]»
 
 ## Fase 3 · Lo que averigua antes de la llamada
 
@@ -45,6 +50,14 @@
 8. ¿Has probado ya algo para arreglarlo?
 9. ¿Las decisiones las tomas tú o con un socio? Si hay socio, que venga a la llamada.
 
+**Si va a montar su empresa,** se cambian por estas:
+
+1. ¿En qué trabajas ahora y cuántos años llevas en la construcción?
+2. ¿Qué tipo de obras quieres hacer y en qué zona?
+3. ¿Estás ya dado de alta o tienes la sociedad hecha?
+4. ¿Lo montas solo o con alguien?
+5. ¿Qué es lo que más te frena?
+
 **Reglas:** una pregunta por mensaje; no repetir lo que ya ha dicho; si deja de contestar, un solo recordatorio; si no quiere decir un dato, se sigue sin él. No da consejos de consultoría ni promete resultados. Si pide hablar con una persona, avisa a Carlos y se calla.
 
 ## Fase 4 · Clasificación
@@ -52,8 +65,9 @@
 | Color | Cuándo | Qué se hace |
 |---|---|---|
 | **Verde** | Factura, tiene equipo o subcontratas, un problema que sabemos arreglar, decide y quiere empezar pronto | Carlos prepara la llamada y piensa qué programa le encaja |
+| **Verde, empieza** | Tiene oficio, fecha y alguna obra a la vista | Carlos prepara la llamada. **Pendiente:** decidir qué programa se le ofrece |
 | **Ámbar** | Falta información, no tiene prisa o decide otra persona | Se mantiene la llamada. Carlos pregunta primero lo que falta |
-| **Rojo** | No tiene empresa, busca que le lleven las obras o quiere una reforma | Aviso a Carlos, que decide si la mantiene |
+| **Rojo** | Ni tiene empresa ni piensa montarla pronto, busca que le lleven las obras o quiere una reforma | Aviso a Carlos, que decide si la mantiene |
 
 **El asistente nunca anula una llamada por su cuenta:** propone el color y decide Carlos.
 
