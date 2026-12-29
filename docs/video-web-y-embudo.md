@@ -28,29 +28,23 @@
 
 > A mí tampoco me lo enseñó nadie. Empecé de ayudante de Pladur, pasé a oficial y hoy tengo mi propia empresa de reformas, Grupo Solaso. Mi primera obra fue un local para una óptica. Hice el trabajo, cobré, y el dinero se me fue en impuestos. Estaba mal colocado fiscalmente y no lo sabía. Ahí entendí que una cosa es saber trabajar y otra saber llevar una empresa. Todo lo que te voy a enseñar lo uso yo en la mía.
 
-### 4 · Qué hacéis juntos
+### 4 · Creamos sistemas
 
-*Cuenta con los dedos: uno, dos y tres.*
+*Con energía y contando con los dedos: es la idea fuerte.*
 
-> ¿Qué hacemos juntos? Uno, clientes: que te lleguen con anuncios en redes sociales, y no solo por el boca a boca. Dos, ventas: qué preguntar en la visita, cómo presentar el presupuesto y cuándo volver a llamar. Y tres, orden: controlar los plazos, los extras y el margen, para que sepas lo que ganas con la obra en marcha, y no cuando ya la has terminado.
+> ¿Y qué hacemos? Te ayudo a crear sistemas en tu empresa. Uno, para que te entren clientes con anuncios en redes sociales, y no solo por el boca a boca. Dos, para vender: qué preguntar en la visita, cómo presentar el presupuesto y cuándo volver a llamar. Y tres, para controlar cada obra: los plazos, los extras y lo que ganas, con la obra en marcha y no cuando ya la has terminado. Así tu equipo sabe qué hacer y no depende todo de ti.
 
 ### 5 · Cómo trabajáis
 
 *Tranquilo, paso a paso.*
 
-> ¿Y cómo lo hacemos? Primero miramos tus presupuestos, tus últimas obras y tus números, y vemos por dónde se te va el dinero. Con eso te hago un plan por escrito y arreglamos lo más urgente. Después hablamos cada semana por videollamada y sales con tareas concretas. Y si te surge una duda, me escribes por WhatsApp. No todas las empresas necesitan lo mismo: en la llamada vemos juntos qué te encaja a ti.
+> ¿Cómo lo hacemos? Primero miramos tus presupuestos, tus últimas obras y tus números, y vemos por dónde se te va el dinero. Con eso te hago un plan por escrito y lo montamos juntos en tu empresa, empezando por lo más urgente. Después hablamos cada semana por videollamada y sales con tareas concretas. Y si te surge una duda, me escribes por WhatsApp. No todas las empresas necesitan lo mismo: en la llamada vemos juntos qué te encaja a ti. Y si todavía estás empezando, descarga la guía gratis, que es el mejor primer paso.
 
-### 6 · Creamos sistemas
-
-*Con energía: es la idea fuerte del vídeo.*
-
-> Al final, lo que hacemos es ayudarte a crear sistemas en tu empresa. Un sistema para que te entren clientes. Un sistema para presentar y firmar presupuestos. Y un sistema para controlar cada obra y lo que ganas en ella. Así tu equipo sabe qué hacer y no depende todo de ti. Lo montamos juntos, paso a paso, y se queda funcionando en tu empresa. Si ya tienes obras y quieres crecer con orden, esto es para ti. Y si estás empezando, descarga la guía gratis, que es el mejor primer paso.
-
-### 7 · Agendar la llamada
+### 6 · Agendar la llamada
 
 *Sonríe y señala hacia abajo al decir «pulsa el botón».*
 
-> Si te has visto reflejado, vamos a hablar. Son 45 minutos, es gratis y no te compromete a nada. Me cuentas cómo está tu empresa y te digo por dónde empezaría yo. Pulsa el botón «Agenda tu llamada». Se abre WhatsApp, contestas un par de preguntas y eliges el día y la hora. Agenda tu llamada, y nos vemos ahí.
+> Si ya tienes obras, quieres crecer con orden y te has visto reflejado, vamos a hablar. Son 45 minutos, es gratis y no te compromete a nada. Me cuentas cómo está tu empresa y te digo por dónde empezaría yo. Pulsa el botón «Agenda tu llamada». Se abre WhatsApp, contestas un par de preguntas y eliges el día y la hora. Agenda tu llamada, y nos vemos ahí.
 
 **Reglas:** subtítulos siempre, que no arranque solo y ninguna promesa de cifras. Ni los programas ni los precios se dicen en el vídeo: están en la página, y así se pueden cambiar sin volver a grabar. Primera pantalla: tú, mirando a cámara.
 
