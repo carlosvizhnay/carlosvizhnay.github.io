@@ -80,6 +80,19 @@
 - **Tras la propuesta:** a los 2 días, si tiene dudas. A los 5, si seguimos o lo dejamos para más adelante. Después, Carlos.
 - **Más de 24 horas sin escribirnos:** solo se le puede escribir con plantillas aprobadas por Meta. Hay que prepararlas antes.
 
+## Flujos que hay que crear en el CRM
+
+El asistente contesta cuando le escriben, pero no se entera solo de que alguien ha elegido hora. Estos flujos le dan pie. Hace falta el módulo Flujos en la cuenta.
+
+| Flujo | Cuándo | Mensaje |
+|---|---|---|
+| **1. Preparar la llamada** | Al dar la cita | «¡Listo, ya tienes tu llamada con Carlos! Para que la aproveches desde el primer minuto, te hago unas preguntas cortas. Puedes contestar con audios. La primera: ¿a qué tipo de obras te dedicas, o quieres dedicarte, y en qué zona?» |
+| **2. Una hora antes** | 1 hora antes de la cita | «En una hora hablas con Carlos por videollamada. Ten a mano tus dos últimos presupuestos, si los tienes: ayudan mucho.» |
+
+- El flujo 1 no espera respuesta: lo que conteste lo atiende el asistente, que sigue con las demás preguntas.
+- El flujo 2 necesita una plantilla aprobada por Meta, por si han pasado más de 24 horas desde su último mensaje.
+- El recordatorio del día antes ya lo manda el CRM: no se crea otro, para que no lleguen dos.
+
 ## Qué se mira cada semana
 
 Escriben → agendan → contestan las preguntas → se presentan → reciben propuesta → firman.
