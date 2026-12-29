@@ -1,6 +1,6 @@
 # Vídeo de la web (3 minutos) y embudo
 
-**Para qué sirve:** es lo primero que ve todo el mundo. Al terminar, quien lo vea tiene que saber qué hacemos, qué no hacemos y qué hacer ahora.
+**Para qué sirve:** es lo primero que ve todo el mundo. Tiene un solo objetivo: que quien encaja **agende la llamada**. Por el camino deja claro qué hacemos y qué no.
 
 **Dónde va:** en la portada de la web, visible sin bajar en móvil y en ordenador. **Se graba:** el 30 de diciembre, al terminar la sesión B, en horizontal y en la oficina.
 
@@ -12,7 +12,7 @@
 
 ### 1 · Qué hago y para quién
 
-> «Ayudo a empresas de reformas y construcción a conseguir más clientes, cerrar más obras y saber lo que ganan en cada una. Soy Carlos Vizhñay, y en tres minutos te cuento qué hago, qué no hago y cómo empezamos.»
+> «Ayudo a empresas de reformas y construcción a conseguir más clientes, cerrar más obras y saber lo que ganan en cada una. Soy Carlos Vizhñay, y en tres minutos te cuento qué hago, qué no hago y cómo agendar una llamada conmigo.»
 
 ### 2 · Su problema
 
@@ -36,7 +36,7 @@
 
 ### 7 · Cómo empezamos
 
-> «El primer paso es fácil: una llamada de 45 minutos, gratis. Me cuentas cómo está tu empresa y te digo si te puedo ayudar. Y si no puedo, también te lo digo. Pulsa el botón "Cuéntame tu caso", escríbeme por WhatsApp y hablamos.»
+> «Si te has visto reflejado, el siguiente paso es agendar una llamada conmigo. Son 45 minutos, es gratis y no te compromete a nada. Me cuentas cómo está tu empresa y sales sabiendo por dónde empezaría yo. Pulsa el botón "Agenda tu llamada". Se abre WhatsApp, te hago cinco preguntas rápidas para prepararla y buscamos día y hora. Agenda tu llamada y hablamos.»
 
 **Reglas:** subtítulos siempre, que no arranque solo y ninguna promesa de cifras. Los precios no se dicen en el vídeo: están en la página, y así se pueden cambiar sin volver a grabar. Primera pantalla: tú, mirando a cámara.
 
@@ -44,7 +44,7 @@
 
 ## El embudo después del vídeo
 
-1. **Ve el vídeo** y pulsa «Cuéntame tu caso».
+1. **Ve el vídeo** y pulsa «Agenda tu llamada».
 2. **WhatsApp:** le llegan cinco preguntas.
 3. **Se decide** según sus respuestas.
 4. **Reserva** en el calendario, solo si encaja, y **reunión de escucha,** 45 minutos.
