@@ -14,13 +14,13 @@
 
 *Mira a cámara y empieza directo, sin «hola».*
 
-> Si tienes una empresa de reformas o de construcción, te ayudo a tres cosas: a que te entren más clientes, a firmar más presupuestos y a saber lo que ganas en cada obra. Soy Carlos Vizhñay, y en tres minutos te cuento qué hago, cómo trabajamos y cómo agendar una llamada conmigo.
+> Si tienes una empresa de reformas o de construcción, te ayudo en tres cosas: a que te entren más clientes, a firmar más presupuestos y a saber lo que ganas en cada obra. Soy Carlos Vizhñay, y en tres minutos te cuento qué hago, cómo trabajamos y cómo agendar una llamada conmigo.
 
 ### 2 · Su problema
 
 *Más despacio, como si se lo contaras a un compañero.*
 
-> Seguro que esto te suena. Trabajas todo el día, tienes obras, y llega final de mes y no sabes dónde está el dinero. Hay meses que no entra ningún cliente nuevo. Haces presupuestos y no te contestan. Y si tú no estás encima, todo se para. Trabajar, ya sabes. Lo que nadie te enseñó es a llevar una empresa.
+> Seguro que esto te suena. Trabajas todo el día, tienes obras, y llega final de mes y no sabes dónde está el dinero. Hay meses que no entra ningún cliente nuevo. Haces presupuestos y no te contestan. Y si tú no estás encima, todo se para. Trabajar ya sabes. Lo que nadie te enseñó es a llevar una empresa.
 
 ### 3 · Por qué tú
 
@@ -32,7 +32,7 @@
 
 *Con energía y contando con los dedos: es la idea fuerte.*
 
-> ¿Y qué hacemos? Te ayudo a crear sistemas en tu empresa. Uno, para que te entren clientes con anuncios en redes sociales, y no solo por el boca a boca. Dos, para vender: qué preguntar en la visita, cómo presentar el presupuesto y cuándo volver a llamar. Y tres, para controlar cada obra: los plazos, los extras y lo que ganas, con la obra en marcha y no cuando ya la has terminado. Así tu equipo sabe qué hacer y no depende todo de ti.
+> ¿Y qué hacemos juntos? Crear sistemas en tu empresa. Uno, para que te entren clientes con anuncios en redes sociales, y no solo por el boca a boca. Dos, para vender: qué preguntar en la visita, cómo presentar el presupuesto y cuándo volver a llamar. Y tres, para controlar cada obra: los plazos, los extras y lo que ganas, con la obra en marcha y no cuando ya la has terminado. Así tu equipo sabe qué hacer y no depende todo de ti.
 
 ### 5 · Cómo trabajáis
 
