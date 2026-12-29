@@ -36,7 +36,7 @@
 
 ### 7 · Cómo empezamos
 
-> «Si te has visto reflejado, el siguiente paso es agendar una llamada conmigo. Son 45 minutos, es gratis y no te compromete a nada. Me cuentas cómo está tu empresa y sales sabiendo por dónde empezaría yo. Pulsa el botón "Agenda tu llamada". Se abre WhatsApp, te hago cinco preguntas rápidas para prepararla y buscamos día y hora. Agenda tu llamada y hablamos.»
+> «Si te has visto reflejado, el siguiente paso es agendar una llamada conmigo. Son 45 minutos, es gratis y no te compromete a nada. Me cuentas cómo está tu empresa y sales sabiendo por dónde empezaría yo. Pulsa el botón "Agenda tu llamada". Se abre WhatsApp, te hago un par de preguntas y eliges el día y la hora que mejor te vengan. Agenda tu llamada y hablamos.»
 
 **Reglas:** subtítulos siempre, que no arranque solo y ninguna promesa de cifras. Los precios no se dicen en el vídeo: están en la página, y así se pueden cambiar sin volver a grabar. Primera pantalla: tú, mirando a cámara.
 
@@ -45,9 +45,9 @@
 ## El embudo después del vídeo
 
 1. **Ve el vídeo** y pulsa «Agenda tu llamada».
-2. **WhatsApp:** le llegan cinco preguntas.
-3. **Se decide** según sus respuestas.
-4. **Reserva** en el calendario, solo si encaja, y **reunión de escucha,** 45 minutos.
+2. **WhatsApp:** dos preguntas para saber si encaja.
+3. **Agenda** en el calendario, solo si encaja.
+4. **Antes de la llamada,** en esas 24-48 horas, el asistente averigua el resto y lo clasifica. Detalle: [asistente de la consultoría](asistente-consultoria.md). Después, **llamada de escucha,** 45 minutos.
 5. **Propuesta** con los tres paquetes y uno recomendado.
 6. **Consultoría.**
 
@@ -68,7 +68,7 @@ La página de citas del CRM de Vértice (cuenta Vértice), que ya está conectad
 | Formulario | El del CRM |
 | Recordatorios | 1 día antes y 1 hora antes |
 
-**El enlace no va en un botón de la web.** Se manda por WhatsApp a quien ya ha contestado las cinco preguntas y encaja. Así no se llena la agenda de particulares que buscan una reforma. Enlace corto previsto: `carlosvizhnay.pro/llamada`.
+**El enlace no va en un botón de la web.** Se manda por WhatsApp a quien ya ha contestado las dos primeras preguntas y encaja. Así no se llena la agenda de particulares que buscan una reforma. Enlace corto previsto: `carlosvizhnay.pro/llamada`.
 
 ### Una sola página
 
