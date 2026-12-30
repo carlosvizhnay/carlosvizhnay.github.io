@@ -2,7 +2,7 @@
 
 **Para qué sirve:** es lo primero que ve todo el mundo. Tiene un solo objetivo: que quien encaja **agende la llamada**. La idea fuerte: ayudamos a crear sistemas en su empresa. Lo que no incluye la consultoría se explica en la llamada y en la propuesta, no en el vídeo.
 
-**Dónde va:** en la portada de la web, visible sin bajar en móvil y en ordenador. **Se graba:** el 30 de diciembre, al terminar la sesión B, en horizontal y en la oficina.
+**Dónde va:** en el centro de la portada, estilo VSL, con el botón «Agenda tu llamada» justo debajo; se ve sin bajar en móvil y en ordenador. **Se graba:** el 30 de diciembre, al terminar la sesión B, en horizontal y en la oficina.
 
 **Dónde se aloja:** en la propia web, como `web/video.mp4` (MP4 H.264, 720p o 1080p, menos de 40 MB, con los subtítulos ya dentro de la imagen). La portada, en `web/portada.jpg`. No depende de YouTube ni de otra plataforma.
 
