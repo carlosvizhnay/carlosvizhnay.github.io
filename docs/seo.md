@@ -27,3 +27,10 @@ Elegidas el 30/12/2026 mirando resultados de búsqueda, **sin datos de volumen**
 - Una guía nueva, sacada de un vídeo ya publicado. Siguientes: extras que no se cobran, planificar una reforma, cobros por fases.
 - Añadir ejemplos y fotos de obras reales: es lo que no puede copiar un portal.
 - Revisar los datos legales de «montar una empresa» cada enero.
+
+## Textos de la página principal (diciembre de 2026)
+
+- La página principal es para agendar: vídeo, frases cortas y el botón. El texto largo va en las guías.
+- «Consultoría para empresas de reformas» va en el título de Google y en la línea pequeña de encima del titular. El titular habla a la persona.
+- Se ha pasado de unas 900 palabras a unas 560, de las que 450 están a la vista y el resto, plegado en las preguntas. Los estudios que se han visto son correlaciones (en su mayoría, resúmenes de buscador): el titular no está probado con visitas reales.
+- Preguntar en cada llamada qué frase les hizo escribir. Con eso se decide el siguiente cambio.
